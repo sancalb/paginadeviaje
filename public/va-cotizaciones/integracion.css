@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #16212c;
+  background: #f4f6f8;
+  line-height: 1.65;
+}
+
+body {
+  margin: 0;
+  padding: clamp(1rem, 5vw, 4rem);
+}
+
+main {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 49rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 5vw, 3rem);
+  border: 1px solid #dce2e8;
+  border-top: 0.25rem solid #ff5c34;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.brand {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
+h1,
+h2 {
+  color: #061b2f;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.85rem, 5vw, 2.75rem);
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+.intro {
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+}
+
+section {
+  margin-top: 1.75rem;
+}
+
+a {
+  color: #074c78;
+  overflow-wrap: anywhere;
+  text-underline-offset: 0.18em;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 0.2em;
+}
+
+nav {
+  margin-top: 1.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #dce2e8;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+  padding-block: 0.625rem;
+  font-weight: 600;
+}

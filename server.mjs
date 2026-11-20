@@ -11,6 +11,11 @@ const host = process.env.HOST || "0.0.0.0";
 const allowedRootFiles = new Set(["index.html", "styles.css", "script.js"]);
 const allowedPublicPath = /^public[/\\]/;
 const allowedDataPath = /^data[/\\].+\.json$/;
+const quoteIntegrationPages = new Map([
+  ["va-cotizaciones", "public/va-cotizaciones/index.html"],
+  ["va-cotizaciones/aviso-de-privacidad", "public/va-cotizaciones/aviso-de-privacidad.html"],
+  ["va-cotizaciones/terminos-de-uso", "public/va-cotizaciones/terminos-de-uso.html"],
+]);
 
 const mimeTypes = {
   ".html": "text/html; charset=utf-8",
@@ -40,7 +45,8 @@ function canServeStaticFile(filePath) {
 function resolveRequestPath(url) {
   const requestUrl = new URL(url, "http://localhost");
   const cleanPath = decodeURIComponent(requestUrl.pathname).replace(/^\/+/, "");
-  const normalized = normalize(cleanPath || "index.html");
+  const quoteIntegrationPage = quoteIntegrationPages.get(cleanPath.replace(/\/$/, ""));
+  const normalized = normalize(quoteIntegrationPage || cleanPath || "index.html");
   const resolved = resolve(root, normalized);
 
   if (!isWithinRoot(resolved)) {

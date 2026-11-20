@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Aviso de privacidad de VA Cotizaciones | deviaje</title>
+    <link rel="icon" href="/public/assets/brand/mark-orange.png" />
+    <link rel="stylesheet" href="/public/va-cotizaciones/integracion.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <img class="brand" src="/public/assets/brand/logo-black.png" width="128" alt="deviaje" />
+        <h1>Aviso de privacidad</h1>
+        <p class="intro">deviaje es responsable de los datos que utiliza VA Cotizaciones para generar y guardar los PDF solicitados desde AppSheet.</p>
+      </header>
+
+      <section aria-labelledby="datos">
+        <h2 id="datos">Datos y archivos que usa VA</h2>
+        <p>Cuando se solicita un PDF en AppSheet, VA recibe el identificador de la cotización y el correo de la persona que la solicita para comprobar que tiene acceso. Para calcular el importe y preparar el documento, VA lee los datos de la cotización en las hojas de Google de deviaje. Estos pueden incluir el nombre del cliente, los datos del asesor, el destino, las fechas, el número de viajeros, los servicios, las tarifas y las notas de la cotización. También consulta las imágenes de hoteles o tours que se incluyen en el PDF.</p>
+        <p>VA usa el permiso de Drive para archivos autorizados (<code>drive.file</code>) con el fin de crear, actualizar y verificar los PDF en la carpeta de cotizaciones de deviaje. VA usa estos datos para generar el PDF, verificar que se guardó y atender incidencias de la integración.</p>
+      </section>
+
+      <section aria-labelledby="acceso">
+        <h2 id="acceso">Almacenamiento y acceso</h2>
+        <p>Los PDF se guardan en una carpeta privada de Google Drive de deviaje. La persona administradora de deviaje autoriza la conexión con Drive. El equipo puede consultar los PDF conforme a los permisos asignados en AppSheet y Drive. Los archivos se mantienen sin acceso público.</p>
+        <p>VA guarda en una base privada el registro de la solicitud, su estado y los datos utilizados para calcular la cotización. Ese registro permite recuperar el trabajo si se interrumpe. VA cifra la credencial que mantiene la conexión con Google.</p>
+        <p>Los datos de las API de Google se usan para operar esta integración conforme a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos de Usuario de los Servicios de API de Google</a>, incluidos sus requisitos de uso limitado.</p>
+      </section>
+
+      <section aria-labelledby="conservacion">
+        <h2 id="conservacion">Conservación y eliminación</h2>
+        <p>Los PDF se conservan en Drive hasta que la persona administradora de deviaje los elimina. VA no aplica un vencimiento automático. Si un PDF se mueve a la papelera, Google Drive lo elimina después de 30 días, salvo que se elimine de forma definitiva antes.</p>
+        <p>Para solicitar la eliminación de un PDF o de datos tratados por la integración, escribe a <a href="mailto:info@deviaje.mx">info@deviaje.mx</a>. Incluye la referencia de la cotización o su fecha para que deviaje pueda localizarla y responderte.</p>
+        <p>La persona administradora puede revocar el acceso de VA desde las <a href="https://myaccount.google.com/connections">conexiones de su cuenta de Google</a>. Los PDF guardados se eliminan por separado desde Drive.</p>
+      </section>
+
+      <nav aria-label="VA Cotizaciones">
+        <ul><li><a href="/va-cotizaciones">Inicio de VA Cotizaciones</a></li></ul>
+      </nav>
+    </main>
+  </body>
+</html>
