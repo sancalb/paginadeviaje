@@ -1,7 +1,9 @@
 import { createReadStream, existsSync, statSync } from "node:fs";
 import { createServer } from "node:http";
 import { extname, isAbsolute, join, normalize, relative, resolve } from "node:path";
+import { Readable } from "node:stream";
 import { getGoogleReviews, reviewRefreshIntervalDays } from "./lib/google-reviews.mjs";
+import { createContactHandler } from "./discover-mexico/lib/server/contact-request.mjs";
 
 const root = resolve(process.cwd());
 const hasExplicitPort = Boolean(process.env.PORT);
@@ -11,6 +13,8 @@ const host = process.env.HOST || "0.0.0.0";
 const allowedRootFiles = new Set(["index.html", "styles.css", "script.js"]);
 const allowedPublicPath = /^public[/\\]/;
 const allowedDataPath = /^data[/\\].+\.json$/;
+const contactAssets = new Set(["/contact-form.css", "/contact-form.js"]);
+const postContact = createContactHandler({ site: "deviaje" });
 const quoteIntegrationPages = new Map([
   ["va-cotizaciones", "public/va-cotizaciones/index.html"],
   ["va-cotizaciones/aviso-de-privacidad", "public/va-cotizaciones/aviso-de-privacidad.html"],
@@ -44,6 +48,9 @@ function canServeStaticFile(filePath) {
 
 function resolveRequestPath(url) {
   const requestUrl = new URL(url, "http://localhost");
+  if (contactAssets.has(requestUrl.pathname)) {
+    return join(root, "discover-mexico", "public", requestUrl.pathname.slice(1));
+  }
   const cleanPath = decodeURIComponent(requestUrl.pathname).replace(/^\/+/, "");
   const quoteIntegrationPage = quoteIntegrationPages.get(cleanPath.replace(/\/$/, ""));
   const normalized = normalize(quoteIntegrationPage || cleanPath || "index.html");
@@ -83,6 +90,24 @@ function sendJson(response, statusCode, payload) {
 function start(port) {
   const server = createServer(async (request, response) => {
     const requestUrl = new URL(request.url || "/", "http://localhost");
+
+    if (requestUrl.pathname === "/api/contact") {
+      if (request.method !== "POST") {
+        response.setHeader("Allow", "POST");
+        sendJson(response, 405, { error: "METHOD_NOT_ALLOWED" });
+        return;
+      }
+      const contactRequest = new Request(requestUrl, {
+        method: "POST",
+        headers: request.headers,
+        body: Readable.toWeb(request),
+        duplex: "half",
+      });
+      const result = await postContact(contactRequest);
+      response.writeHead(result.status, Object.fromEntries(result.headers));
+      response.end(await result.text());
+      return;
+    }
 
     if (requestUrl.pathname === "/api/google-reviews") {
       if (request.method !== "GET") {

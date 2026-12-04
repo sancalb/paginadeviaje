@@ -22,6 +22,7 @@
     <link rel="preload" as="image" href="public/assets/characters/diego-cutout.webp" type="image/webp" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <link rel="stylesheet" href="styles.css?v=why-deviaje-1" />
+    <link rel="stylesheet" href="/contact-form.css" />
   </head>
   <body>
     <header class="site-header" data-header>
@@ -30,13 +31,7 @@
         <img class="logo-on-light" src="public/assets/brand/logo-black.png" alt="" aria-hidden="true" />
       </a>
 
-      <a
-        class="mobile-quote whatsapp-link"
-        href="#"
-        data-message="Hola deviaje, quiero hablar con mi asesor para planear mi viaje."
-      >
-        Asesor
-      </a>
+      <a class="mobile-quote" href="/#contacto">Asesor</a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-menu-toggle>
         <span></span>
@@ -51,13 +46,7 @@
         <a href="#destinos">Inspiración</a>
         <a href="#promociones">Promociones</a>
         <a href="https://discover.deviaje.mx/en" lang="en">Discover Mexico</a>
-        <a
-          class="nav-cta whatsapp-link"
-          href="#"
-          data-message="Hola deviaje, quiero hablar con mi asesor para planear mi viaje."
-        >
-          Habla con tu asesor
-        </a>
+        <a class="nav-cta" href="/#contacto">Contacto</a>
       </nav>
     </header>
 
@@ -79,14 +68,7 @@
               Cuéntanos qué quieres vivir. Nosotros nos encargamos de convertirlo en un gran viaje.
             </p>
             <div class="hero-actions">
-              <a
-                class="button button-primary whatsapp-link"
-                href="#"
-                data-message="Hola deviaje, quiero hablar con mi asesor para planear mi viaje."
-              >
-                <span class="button-icon icon-whatsapp" aria-hidden="true"></span>
-                Habla con tu asesor
-              </a>
+              <a class="button button-primary" href="/#contacto">Habla con tu asesor</a>
               <a class="button button-ghost" href="#resenas">Conoce lo que piensan los demás</a>
             </div>
           </div>
@@ -545,6 +527,47 @@
           </div>
         </div>
       </section>
+
+      <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+        <div class="section contact-layout">
+          <div class="contact-intro">
+            <p class="eyebrow">Contacto</p>
+            <h2 id="contact-title">Cuéntanos sobre tu viaje</h2>
+            <p>Déjanos tus datos y un asesor se pondrá en contacto para ayudarte a planearlo.</p>
+          </div>
+          <form class="contact-form" action="/api/contact" method="post" data-contact-form aria-labelledby="contact-title">
+            <fieldset class="contact-fields">
+              <input type="hidden" name="locale" value="es" />
+              <input type="text" name="website" hidden tabindex="-1" autocomplete="off" />
+              <label class="contact-field">
+                Nombre completo
+                <input type="text" name="name" autocomplete="name" maxlength="120" required />
+              </label>
+              <p class="contact-help" id="contact-method-help">Deja un correo o teléfono para que podamos responderte.</p>
+              <div class="contact-methods">
+                <label class="contact-field">
+                  Correo electrónico
+                  <input type="email" name="email" autocomplete="email" maxlength="254" aria-describedby="contact-method-help" />
+                </label>
+                <label class="contact-field">
+                  Teléfono o WhatsApp
+                  <input type="tel" name="phone" autocomplete="tel" maxlength="32" aria-describedby="contact-method-help" />
+                </label>
+              </div>
+              <label class="contact-field">
+                Detalles del viaje (opcional)
+                <textarea name="details" rows="4" maxlength="2000" placeholder="Destinos, fechas aproximadas o cuántas personas viajan."></textarea>
+              </label>
+              <label class="contact-permission">
+                <input type="checkbox" name="consent" required />
+                <span>Acepto que me contacten sobre este viaje.</span>
+              </label>
+              <button class="button button-primary" type="submit">Enviar solicitud</button>
+            </fieldset>
+            <p class="contact-status" data-contact-status role="status"></p>
+          </form>
+        </div>
+      </section>
     </main>
 
     <main class="destination-page" data-destination-page hidden>
@@ -714,11 +737,7 @@
 
         <nav class="footer-links footer-contact" aria-label="Contacto">
           <p>Contacto</p>
-          <a
-            class="footer-cta whatsapp-link"
-            href="#"
-            data-message="Hola deviaje, quiero cotizar mi viaje."
-          >
+          <a class="footer-cta" href="/#contacto">
             Cotiza tu viaje →
           </a>
           <a href="https://wa.me/528135294738" target="_blank" rel="noopener">WhatsApp Monterrey</a>
@@ -739,5 +758,6 @@
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="script.js?v=why-deviaje-1"></script>
+    <script src="/contact-form.js" defer></script>
   </body>
 </html>
