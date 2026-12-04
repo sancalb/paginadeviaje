@@ -61,9 +61,14 @@ try {
   for(const locale of ['en','es']) {
     const route=locale==='en'?'tailor-made-trips':'viajes-personalizados';
     await page.goto(`${base}/${locale}/${route}?destination=oaxaca`);
-    await page.getByRole('button',{name:locale==='en'?'Continue':'Continuar',exact:true}).click();
-    const error = await page.locator('.form-error[role="alert"]').textContent();
-    assert.ok(error.includes(locale==='en'?'please complete this field':'completa este campo'));
+    const form=page.locator('form[data-contact-form]');
+    assert.equal(await form.locator('input[name="destination"]').inputValue(),'oaxaca');
+    await form.locator('input[name="name"]').fill('QA Local');
+    await form.locator('input[name="consent"]').check();
+    await form.getByRole('button',{name:locale==='en'?'Send request':'Enviar solicitud'}).click();
+    await form.getByRole('status').getByText(locale==='en'
+      ? 'Enter an email address or phone number.'
+      : 'Escribe un correo electrónico o un número de teléfono.').waitFor();
   }
   assert.equal(report.errors.length,0);
   writeFileSync('storage/qa/final/functional-report.json',JSON.stringify(report,null,2));

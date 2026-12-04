@@ -1,6 +1,7 @@
 import { chromium } from "@playwright/test";
 import { mkdirSync, writeFileSync } from "node:fs";
-const base = "http://localhost:4191";
+const base = process.env.QA_DISCOVER_URL || "http://localhost:4191";
+if (!["localhost", "127.0.0.1"].includes(new URL(base).hostname)) throw Error("Local QA only");
 mkdirSync("storage/qa", { recursive: true });
 const browser = await chromium.launch({
   headless: true,
@@ -134,41 +135,37 @@ try {
         });
     }
   }
-  console.log("Responsive checks passed; testing planner");
+  console.log("Responsive checks passed; testing the contact form");
   await page.setViewportSize({ width: 1440, height: 1000 });
-  await page.goto(base + "/en/tailor-made-trips?destination=oaxaca&origin=JFK");
-  await page.getByRole("button", { name: "Continue", exact: true }).click();
-  for (let i = 0; i < 5; i++)
-    await page.getByRole("button", { name: "Continue", exact: true }).click();
-  await page.getByLabel("Full name", { exact: true }).fill("QA Local Test");
-  await page.getByLabel("Country", { exact: true }).fill("United States");
-  await page
-    .getByLabel("Email", { exact: true })
-    .fill("local-test@example.invalid");
-  await page.getByLabel("WhatsApp with country code").fill("+12125550123");
-  await page.getByLabel(/I agree/).check();
-  await page.waitForTimeout(1600);
+  await page.goto(base + "/en");
+  await page.getByRole("link", { name: "Plan my Mexico trip", exact: true }).first().click();
+  await page.waitForURL("**/en/tailor-made-trips");
+  const contact = page.locator("form[data-contact-form]");
+  await contact.getByLabel("Full name", { exact: true }).fill("QA Local Test");
+  await contact.getByLabel(/I agree/).check();
+  await contact.getByRole("button", { name: "Send request" }).click();
+  await contact.getByRole("status").getByText("Enter an email address or phone number.").waitFor();
+  await contact.getByLabel("Email address", { exact: true }).fill("local-test@example.invalid");
+  await contact.getByLabel("Trip details (optional)").fill("Oaxaca; flexible dates.");
+  await page.route("**/api/contact", (route) => route.fulfill({ status: 202, json: { ok: true } }));
   const responsePromise = page.waitForResponse(
-    (r) =>
-      r.url().endsWith("/api/inquiries") && r.request().method() === "POST",
+    (r) => r.url().endsWith("/api/contact") && r.request().method() === "POST",
   );
-  await page.getByRole("button", { name: "Send my trip request" }).click();
+  await contact.getByRole("button", { name: "Send request" }).click();
   const result = await responsePromise;
   const payload = await result.json();
-  if (result.status() !== 200 || payload.mode !== "development")
+  if (result.status() !== 202 || !payload.ok)
     throw Error(JSON.stringify(payload));
-  report.form = {
-    status: result.status(),
-    mode: payload.mode,
-    whatsappConfigured: !!payload.whatsappUrl,
-  };
+  await contact.getByRole("status").getByText(/We received your request/).waitFor();
+  await page.unroute("**/api/contact");
+  report.form = { status: result.status(), oneStep: true, simulatedDelivery: true };
   await page.screenshot({ path: "storage/qa/form-confirmation.png" });
   const bad = await page.request.post(base + "/api/inquiries", {
     data: {},
     headers: { "Idempotency-Key": crypto.randomUUID() },
   });
   if (bad.status() !== 422) throw Error(`invalid accepted ${bad.status()}`);
-  console.log("Planner passed; testing filters and navigation");
+  console.log("Contact form passed; testing filters and navigation");
   await page.goto(base + "/en/destinations?interest=beach");
   await page
     .getByRole("button", { name: "Beaches & Relaxation", exact: true })

@@ -40,12 +40,14 @@ User-ID ni variables DOM con datos de clientes en esta implementacion.
 | view_package | Visita de una de las seis URLs de paquete | No |
 | select_package | Activacion de enlace de paquete/cotizacion; no cambio de idioma | No |
 | whatsapp_click | Activacion real de un enlace HTTPS wa.me; no iconos con enlaces internos | No |
-| quote_request_validated | Acuse API valido en development o live | No |
-| quote_request_received | API live confirma solicitud recibida; puede estar queued | No |
+| quote_request_validated | Acuse valido del formulario de contacto o de la API anterior | No |
+| quote_request_received | Resend acepta el correo del formulario o la API anterior confirma recepcion | No |
 | generate_lead | HTTP 200, mode live, status delivered y referencia UUID valida | Si |
 
-HTTP 202 queued es un acuse durable con entrega pendiente, no generate_lead. HTTP
-200 development prepara el resumen sin guardar el contacto ni enviarlo a Kommo.
+El formulario emite los dos eventos de solicitud cuando `/api/contact` devuelve
+HTTP 202 con `ok: true`. La entrega al buzon queda pendiente. En la API anterior,
+HTTP 202 queued indica recepcion durable y HTTP 200 development prepara un resumen
+para WhatsApp.
 Errores, respuestas incompletas o resultados desconocidos no generan conversion.
 La referencia del backend se usa solo en memoria para evitar repetir eventos;
 no se envia a Google, no se escriben cookies ni storage de deduplicacion.

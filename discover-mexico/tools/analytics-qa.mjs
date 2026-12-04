@@ -50,13 +50,13 @@ async function privacy() {
     assert.ok(!text.includes(forbidden), "Personal/private data in application events");
   }
 }
-async function fillPlanner(locale) {
-  for (let i = 0; i < 6; i++) await page.getByRole("button", { name: locale === "en" ? "Continue" : "Continuar", exact: true }).click();
-  await page.getByLabel(locale === "en" ? "Full name" : "Nombre completo", { exact: true }).fill(canary);
-  await page.getByLabel(locale === "en" ? "Country" : "País", { exact: true }).fill("Canada");
-  await page.getByLabel(locale === "en" ? "Email" : "Correo electrónico", { exact: true }).fill("private-qa@example.invalid");
-  await page.getByLabel(locale === "en" ? "WhatsApp with country code" : "WhatsApp con código de país").fill("+12125550123");
-  await page.locator("textarea[name=comments]").fill(canary);
+async function fillContact() {
+  const form = page.locator("form[data-contact-form]");
+  await form.locator('input[name="name"]').fill(canary);
+  await form.locator('input[name="email"]').fill("private-qa@example.invalid");
+  await form.locator('input[name="phone"]').fill("+12125550123");
+  await form.locator("textarea").fill(canary);
+  return form;
 }
 try {
   if (realContainer) {
@@ -65,15 +65,12 @@ try {
     await page.evaluate((token) => {
       history.pushState({}, "", `/en/tailor-made-trips?package=MEX-CUN-7D6N&destination=cancun&origin=${token}&email=private-qa%40example.invalid`);
     }, canary);
-    await fillPlanner("en");
-    await page.locator("input[name=consent]").check();
-    await page.route("**/api/inquiries", (route) => route.fulfill({ status: 200, json: {
-      mode: "development", requestId: "aaaabbbb-cccc-4ddd-8eee-ffffffffffff",
-      whatsappUrl: `https://wa.me/528135294738?text=${canary}`,
-    } }));
-    await page.locator("button[type=submit]").click();
-    await page.locator(".planner-result").waitFor();
-    await page.locator(".planner-result a.button").click();
+    const form = await fillContact();
+    await form.locator('input[name="consent"]').check();
+    await page.route("**/api/contact", (route) => route.fulfill({ status: 202, json: { ok: true } }));
+    await form.locator('button[type="submit"]').click();
+    await form.locator('[data-state="success"]').waitFor();
+    await page.locator('a.whatsapp-float[href^="https://wa.me/"]').click();
     await page.waitForTimeout(2500);
     await privacy();
     for (const hit of googleRequests) {
@@ -122,41 +119,31 @@ try {
         report.routes.push(path);
       }
       const plannerPath = locale === "en" ? "/en/tailor-made-trips" : "/es/viajes-personalizados";
-      for (const [mode, status, http, expected] of [
-        ["development", undefined, 200, 0], ["live", "queued", 202, 0], ["live", "delivered", 200, 1],
-        ["live", undefined, 200, 0], ["live", "delivered", 503, 0],
+      for (const [http, ok, accepted] of [
+        [202, true, true], [202, false, false], [200, true, false], [503, true, false],
       ]) {
         await page.goto(base + `${plannerPath}?package=MEX-CUN-7D6N&origin=${canary}&email=private-qa%40example.invalid`);
         await ready();
         let submitted = 0;
-        await page.route("**/api/inquiries", (route) => {
+        await page.route("**/api/contact", (route) => {
           submitted++;
-          return route.fulfill({ status: http, json: {
-            mode, status, requestId: "aaaabbbb-cccc-4ddd-8eee-ffffffffffff",
-            ...(mode === "development" ? { whatsappUrl: `https://wa.me/528135294738?text=${canary}` } : {}),
-          } });
+          return route.fulfill({ status: http, json: { ok } });
         });
-        await fillPlanner(locale);
+        const form = await fillContact();
         const before = await count("page_view");
-        await page.locator("button[type=submit]").click();
+        await form.locator('button[type="submit"]').click();
         assert.equal(submitted, 0, "Invalid form cannot submit or convert");
         assert.equal(await count("generate_lead"), 0);
-        await page.locator("input[name=consent]").check();
-        await page.locator("button[type=submit]").click();
-        if (http === 503) await page.locator(".form-error").filter({ hasText: /\S/ }).waitFor();
-        else await page.locator(".planner-result").waitFor();
-        assert.equal(await count("generate_lead"), expected, `${locale} ${mode} ${status} ${http}`);
-        assert.equal(await count("page_view"), before, "Form steps and receipt do not create virtual pages");
-        if (mode === "development") {
-          assert.equal(await count("quote_request_validated"), 1);
-          assert.equal(await count("whatsapp_click"), 0, "Preparing a link is not a click");
-          await page.locator(".planner-result a.button").click();
-          assert.equal(await count("whatsapp_click"), 1);
-          assert.equal((await events()).find((e) => e.event === "whatsapp_click").interaction_location, "planner_result");
-        }
+        await form.locator('input[name="consent"]').check();
+        await form.locator('button[type="submit"]').click();
+        await form.locator(accepted ? '[data-state="success"]' : '[data-state="error"]').waitFor();
+        assert.equal(await count("quote_request_validated"), Number(accepted));
+        assert.equal(await count("quote_request_received"), Number(accepted));
+        assert.equal(await count("generate_lead"), 0, "Email acceptance is not delivery");
+        assert.equal(await count("page_view"), before, "Form receipts do not create virtual pages");
         await privacy();
-        report.receipts.push({ locale, mode, status, http, leads: expected });
-        await page.unroute("**/api/inquiries");
+        report.receipts.push({ locale, http, accepted, leads: 0 });
+        await page.unroute("**/api/contact");
       }
     }
     for (const width of [375, 768, 1440]) {
@@ -184,7 +171,7 @@ try {
     await page.goto(base + "/en/tours/cancun-all-inclusive");
     await ready();
     assert.equal(await page.locator(".tour-itinerary > details").count(), 7);
-    assert.equal(await page.locator(".planner form").count(), 1);
+    assert.equal(await page.locator("form[data-contact-form]").count(), 1);
     assert.equal(report.errors.length, 0);
   }
   writeFileSync(`${dir}/${realContainer ? "container-privacy" : "report"}.json`, JSON.stringify(report, null, 2));

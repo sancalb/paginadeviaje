@@ -139,14 +139,7 @@ export default async function Page({ params, searchParams }: Props) {
   }
   if (slug) notFound();
   if (section === "plan") {
-    const query = await searchParams;
-    const initial = Object.fromEntries(
-      Object.entries(query).map(([k, v]) => [
-        k,
-        typeof v === "string" ? v : undefined,
-      ]),
-    );
-    return <PlanPage locale={locale} initial={initial} />;
+    return <PlanPage locale={locale} trip={await searchParams} />;
   }
   if (section === "about") return <About locale={locale} />;
   if (section === "contact") return <Contact locale={locale} />;
