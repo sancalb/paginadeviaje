@@ -72,17 +72,20 @@ are reused as copies; originals remain untouched.
 - EN/ES navigation, eight destination pages and three day-by-day journey pages.
 - Destination interest filters, journey duration/destination/interest filters.
 - Budget is a planning preference, not an invented package-price filter.
-- Seven-step planner, dates/adults/child ages, preferences, contact and consent.
-- Server validation, request ID, origin checks, honeypot, rate limit, development
-  idempotency and contextual WhatsApp handoff. No personal contact fields in the URL.
+- Single-page trip request on planning, contact and package pages. It asks for
+  a name, one contact method, optional trip details and consent. Selected package,
+  destination, journey, hotel category or budget can accompany the request.
+- The contact endpoint validates submissions and hands them to the configured
+  Resend account. The origin, sending key, verified sender and team recipient
+  belong in the server environment (`CONTACT_*` in `.env.example`).
 - Existing Google review cache read through `/api/google-reviews`. No new SearchAPI
   requests or refreshes from visitors. Stale metadata is preserved. Real photos are
   shown only when they load; inaccessible photographs leave the text review visible.
 - Real office photographs, supplied addresses/phones and Google Maps links.
 
-Development confirmation means **outline prepared**, not a persisted lead or CRM
-delivery. Contact data are not stored in this mode. Without a configured WhatsApp
-number the server rejects the handoff; the office contact page remains accessible.
+The trip request confirms after the email service accepts the message. The legacy
+`/api/inquiries` endpoint still distinguishes a development WhatsApp handoff from
+a lead received by a configured live gateway.
 
 ## Services and production blockers
 
@@ -174,7 +177,7 @@ Google; `--real-container` also inspects the published container's attempted hit
 `npm run build` and `npm run check` verify production compilation and TypeScript.
 Server contract/security tests use synthetic fixtures and injected transports.
 `node tools/qa.mjs` tests real local pages at 375/430/768/1440, routes, images,
-overflow, planner handoff and failure/404 states. Set `QA_CHROMIUM_PATH` to an
+overflow, the trip contact form and failure/404 states. Set `QA_CHROMIUM_PATH` to an
 installed Chromium executable if the documented local QA default is unavailable.
 QA never sends WhatsApp messages or a real Kommo lead. Screenshots and test reports
 are written under ignored `storage/qa`. Current results are in `docs/TEST-REPORT.md`.

@@ -3,7 +3,7 @@
 import Script from "next/script";
 import { useEffect } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
-import { buildGtmBootstrap, trackLinkActivation, trackPageView, type Placement } from "../lib/analytics";
+import { buildGtmBootstrap, trackInquiryResponse, trackLinkActivation, trackPageView, type Placement } from "../lib/analytics";
 
 export function DiscoverMeasurement() {
   const pathname = usePathname();
@@ -14,6 +14,12 @@ export function DiscoverMeasurement() {
 
   useEffect(() => { trackPageView(); }, [pathname, packageId, destination, journey]);
   useEffect(() => {
+    const contactAccepted = (event: Event) => {
+      if (!(event instanceof CustomEvent) || typeof event.detail?.sourceUrl !== "string") return;
+      const { requestId, sourceUrl } = event.detail;
+      // The email service accepted the message. Delivery to a mailbox is a separate state.
+      trackInquiryResponse({ mode: "live", status: "queued", requestId }, 202, {}, sourceUrl);
+    };
     const activated = (event: MouseEvent) => {
       if (event.type === "click" ? event.button !== 0 : event.button !== 1) return;
       const node = event.target instanceof Element ? event.target : null;
@@ -29,9 +35,11 @@ export function DiscoverMeasurement() {
     };
     document.addEventListener("click", activated);
     document.addEventListener("auxclick", activated);
+    document.addEventListener("contact:accepted", contactAccepted);
     return () => {
       document.removeEventListener("click", activated);
       document.removeEventListener("auxclick", activated);
+      document.removeEventListener("contact:accepted", contactAccepted);
     };
   }, []);
 

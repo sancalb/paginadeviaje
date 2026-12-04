@@ -98,12 +98,7 @@ try {
       assert.equal(chat.hostname, "wa.me");
       assert.equal(chat.searchParams.get("text"), tour.whatsappMessage[locale]);
       assert.equal(
-        await page
-          .getByRole("textbox", {
-            name: locale === "en" ? "Package code" : "Código del paquete",
-            exact: true,
-          })
-          .inputValue(),
+        await page.locator('#quote input[name="package"]').inputValue(),
         tour.id,
       );
       const language = page.locator(".site-header a.language");
@@ -162,133 +157,54 @@ try {
     for (const category of ["comfort", "premium", "luxury"]) {
       const tour = tourPackages[0];
       await page.goto(base + tourQuoteHref(locale, tour, category));
-      assert.equal(
-        await page
-          .getByRole("textbox", {
-            name: locale === "en" ? "Package" : "Paquete",
-            exact: true,
-          })
-          .inputValue(),
-        tour.name[locale],
-      );
-      const next = () =>
-        page
-          .getByRole("button", {
-            name: locale === "en" ? "Continue" : "Continuar",
-            exact: true,
-          })
-          .click();
-      await next();
-      await next();
-      await next();
-      assert.equal(
-        await page
-          .getByRole("button", { name: new RegExp(`^${category}`, "i") })
-          .getAttribute("aria-pressed"),
-        "true",
-      );
+      const contact = page.locator("form[data-contact-form]");
+      assert.equal(await contact.locator('input[name="package"]').inputValue(), tour.id);
+      assert.equal(await contact.locator('input[name="hotelCategory"]').inputValue(), category);
+      assert.equal(await contact.locator("textarea").inputValue(), "");
       report.quotes.push({ locale, category, prefilled: true });
     }
-  const realFormChecks = [];
+  const formChecks = [];
   for (const locale of ["en", "es"]) {
     const tour = tourPackages[1];
     await page.goto(base + tourQuoteHref(locale, tour, "luxury"));
-    const next = () =>
-      page
-        .getByRole("button", {
-          name: locale === "en" ? "Continue" : "Continuar",
-          exact: true,
-        })
-        .click();
-    for (let i = 0; i < 6; i++) await next();
-    await page
-      .getByLabel(locale === "en" ? "Full name" : "Nombre completo", {
-        exact: true,
-      })
-      .fill("QA Tour Local");
-    await page
-      .getByLabel(locale === "en" ? "Country" : "País", { exact: true })
-      .fill("United States");
-    await page
-      .getByLabel(locale === "en" ? "Email" : "Correo electrónico", {
-        exact: true,
-      })
-      .fill("qa-tours@example.invalid");
-    await page
-      .getByLabel(
-        locale === "en"
-          ? "WhatsApp with country code"
-          : "WhatsApp con código de país",
-      )
-      .fill("+12125550123");
-    await page.locator("textarea[name=comments]").fill("QA_PACKAGE_NOTE");
-    await page.locator("button[type=submit]").click();
-    assert.ok((await page.locator(".form-error").textContent()).trim());
-    await page.locator("input[name=consent]").check();
-    await page.waitForTimeout(1600);
+    const contact = page.locator("form[data-contact-form]");
+    await contact.locator('input[name="name"]').fill("QA Tour Local");
+    await contact.locator('input[name="email"]').fill("qa-tours@example.invalid");
+    await contact.locator("textarea").fill("QA_PACKAGE_NOTE");
+    await contact.locator('input[name="consent"]').check();
+    await page.route("**/api/contact", (route) => route.fulfill({ status: 202, json: { ok: true } }));
     const requestPromise = page.waitForRequest(
-      (r) => r.url().endsWith("/api/inquiries") && r.method() === "POST",
+      (r) => r.url().endsWith("/api/contact") && r.method() === "POST",
     );
-    const responsePromise = page.waitForResponse(
-      (r) =>
-        r.url().endsWith("/api/inquiries") && r.request().method() === "POST",
-    );
-    await page.locator("button[type=submit]").click();
+    await contact.locator("button[type=submit]").click();
     const submitted = await requestPromise;
-    const response = await responsePromise;
-    const payload = await response.json();
-    assert.equal(response.status(), 200);
-    assert.equal(payload.mode, "development");
     const body = submitted.postDataJSON();
-    assert.ok(
-      body.comments.includes(tour.id) &&
-        body.comments.includes("luxury") &&
-        body.comments.includes("QA_PACKAGE_NOTE"),
-    );
-    assert.equal(body.style, "premium");
-    const link = page.locator(".planner-result a.button");
-    await link.waitFor();
-    const wa = new URL(await link.getAttribute("href"));
-    assert.equal(wa.hostname, "wa.me");
-    assert.equal(wa.pathname, new URL(payload.whatsappUrl).pathname);
-    const message = wa.searchParams.get("text");
-    assert.ok(message.includes(tour.id) && message.includes("luxury"));
-    for (const pii of [
-      "QA Tour Local",
-      "qa-tours@example.invalid",
-      "+12125550123",
-      "QA_PACKAGE_NOTE",
-    ])
-      assert.ok(!message.includes(pii));
-    realFormChecks.push({
-      locale,
-      mode: payload.mode,
-      contextPreserved: true,
-      privacyConsent: true,
-      contactNotSentToCrm: true,
-      whatsappNoPii: true,
+    assert.deepEqual(body.trip, {
+      package: tour.id, destination: tour.destinationSlug, hotelCategory: "luxury",
     });
+    assert.equal(body.details, "QA_PACKAGE_NOTE");
+    assert.equal(body.consent, true);
+    assert.equal(body.locale, locale);
+    await contact.locator('[data-state="success"]').waitFor();
+    assert.equal(await contact.locator("textarea").inputValue(), "");
+    await page.unroute("**/api/contact");
+    formChecks.push({ locale, contextPreserved: true, simulatedDelivery: true });
   }
-  report.formChecks = realFormChecks;
+  report.formChecks = formChecks;
   await page.goto(base + tourQuoteHref("en", tourPackages[0]));
-  for (let i = 0; i < 6; i++)
-    await page.getByRole("button", { name: "Continue", exact: true }).click();
-  await page.getByLabel("Full name", { exact: true }).fill("QA Tour Failure");
-  await page.getByLabel("Country", { exact: true }).fill("United States");
-  await page
-    .getByLabel("Email", { exact: true })
-    .fill("qa-failure@example.invalid");
-  await page.getByLabel("WhatsApp with country code").fill("+12125550123");
-  await page.locator("input[name=consent]").check();
-  await page.route("**/api/inquiries", (route) =>
+  const contact = page.locator("form[data-contact-form]");
+  await contact.locator('input[name="name"]').fill("QA Tour Failure");
+  await contact.locator('input[name="phone"]').fill("+12125550123");
+  await contact.locator("textarea").fill("QA_NOTE_TO_KEEP");
+  await contact.locator('input[name="consent"]').check();
+  await page.route("**/api/contact", (route) =>
     route.fulfill({ status: 503, json: { error: "SERVICE_UNAVAILABLE" } }),
   );
-  await page.locator("button[type=submit]").click();
-  await page.waitForFunction(() =>
-    document.querySelector(".form-error")?.textContent?.includes("couldn’t"),
-  );
-  assert.equal(await page.locator(".planner-result").count(), 0);
-  await page.unroute("**/api/inquiries");
+  await contact.locator("button[type=submit]").click();
+  await contact.locator('[data-state="error"]').waitFor();
+  assert.equal(await contact.locator('[data-state="success"]').count(), 0);
+  assert.equal(await contact.locator("textarea").inputValue(), "QA_NOTE_TO_KEEP");
+  await page.unroute("**/api/contact");
   report.failureDoesNotSimulateSuccess = true;
   const missing = await page.goto(base + "/en/tours/not-a-tour");
   assert.equal(missing.status(), 404);

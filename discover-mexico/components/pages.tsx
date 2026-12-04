@@ -5,7 +5,6 @@ import { href } from "../lib/routes";
 import { Photo, SectionTitle, JourneyCard, FinalCTA } from "./editorial";
 import { DestinationExplorer, TourExplorer } from "./explore";
 import { Reviews } from "./reviews";
-import { Planner } from "./planner";
 import { Hero } from "./hero";
 import { DestinationShowcase } from "./destination-showcase";
 import { Characters } from "./characters";
@@ -13,6 +12,7 @@ import { Offices as OriginalOffices } from "./branches";
 import { WhyTravel } from "./why-travel";
 import { FeaturedExperiences } from "./featured-experiences";
 import { Experts } from "./experts";
+import { ContactForm } from "./contact-form";
 import { MexicoStories, JourneyWorks } from "./mexico-stories";
 export function Home({ locale }: { locale: Locale }) {
   const en = locale === "en";
@@ -101,10 +101,10 @@ export function Listing({
 }
 export function PlanPage({
   locale,
-  initial,
+  trip,
 }: {
   locale: Locale;
-  initial: Record<string, string | undefined>;
+  trip: Record<string, unknown>;
 }) {
   return (
     <section className="wrap section plan-page">
@@ -112,15 +112,15 @@ export function PlanPage({
         <p className="eyebrow">
           {locale === "en" ? "Tailor-made Mexico" : "México a tu manera"}
         </p>
-        <h1>
+        <h1 id="plan-title">
           {locale === "en"
             ? "Your Mexico.\nYour way."
             : "Tu México.\nA tu manera."}
         </h1>
         <p>
           {locale === "en"
-            ? "A few ideas are all we need to start. Share what you have in mind."
-            : "Unas cuantas ideas bastan para empezar. Cuéntanos qué tienes en mente."}
+            ? "Tell us how to reach you and share anything you have in mind for your trip."
+            : "Déjanos tus datos de contacto y cuéntanos qué tienes en mente para tu viaje."}
         </p>
         <img
           className="frida-guide"
@@ -133,7 +133,7 @@ export function PlanPage({
             : "La curiosidad te lleva lejos."}
         </small>
       </div>
-      <Planner locale={locale} initial={initial} />
+      <ContactForm locale={locale} titleId="plan-title" trip={trip} />
     </section>
   );
 }
@@ -197,18 +197,17 @@ export function Contact({ locale }: { locale: Locale }) {
   const en = locale === "en";
   return (
     <>
-      <section className="wrap page-heading">
-        <p className="eyebrow">{en ? "Contact" : "Contacto"}</p>
-        <h1>{en ? "It starts with hello." : "Todo empieza con un hola."}</h1>
-        <p>
-          {en
-            ? "Tell us what you’re dreaming of. Our team will help you work out the details."
-            : "Cuéntanos qué estás imaginando. Nuestro equipo te ayuda con los detalles."}
-        </p>
-        <Link className="button primary" href={href(locale, "plan")}>
-          {en ? "Start my trip request" : "Comenzar mi solicitud"}
-          <ArrowUpRight size={18} />
-        </Link>
+      <section className="contact-section">
+        <div className="wrap page-heading contact-layout">
+          <div className="contact-intro">
+            <p className="eyebrow">{en ? "Contact" : "Contacto"}</p>
+            <h1 id="contact-title">{en ? "Tell us about your trip" : "Cuéntanos sobre tu viaje"}</h1>
+            <p>{en
+              ? "Leave your details and a travel advisor will get in touch to help you plan your trip to Mexico."
+              : "Déjanos tus datos y un asesor se pondrá en contacto para ayudarte a planear tu viaje por México."}</p>
+          </div>
+          <ContactForm locale={locale} titleId="contact-title" />
+        </div>
       </section>
       <section className="wrap section">
         <Offices locale={locale} />

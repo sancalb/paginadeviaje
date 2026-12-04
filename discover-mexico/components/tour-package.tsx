@@ -20,7 +20,7 @@ import { href } from "../lib/routes";
 import { tourHref, tourQuoteHref } from "../lib/tour-routes";
 import { Photo } from "./editorial";
 import { PhotoGallery } from "./photo-gallery";
-import { Planner } from "./planner";
+import { ContactForm } from "./contact-form";
 import { Reviews } from "./reviews";
 import "../app/tour-packages.css";
 
@@ -527,18 +527,15 @@ export async function TourPackagePage({
             </a>
           </div>
           <div>
-            <h3 className="tour-form-heading">
+            <h3 className="tour-form-heading" id="tour-quote-title">
               {en
                 ? "Request a Personalized Quote"
                 : "Solicita una cotización personalizada"}
             </h3>
-            <Planner
+            <ContactForm
               locale={locale}
-              initial={{
-                package: tour.id,
-                destination: tour.destinationSlug,
-                language: locale,
-              }}
+              titleId="tour-quote-title"
+              trip={{ package: tour.id }}
             />
           </div>
         </div>
