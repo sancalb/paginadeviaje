@@ -12,11 +12,11 @@ HTML. El JavaScript publicado de este contenedor si contiene un destino Ads:
 `AW-18562613894`. No se encontro un ID GA4 en ese recurso publico. Esto no sustituye
 una auditoria de la cuenta ni confirma la propiedad de ese destino.
 
-## Accion necesaria en la cuenta de Google
+## Ajustes de privacidad del destino de Google
 
-La version inspeccionada del contenedor tenia deteccion automatica de datos
-personales (email, telefono y direccion) y de formularios, historial y enlaces.
-Antes de habilitar medicion completa:
+La versión publicada desactiva los datos proporcionados por el usuario y la
+detección automática de formularios, clics de salida e historial. Estos son los
+ajustes que conviene comprobar al revisar el destino o incorporar otro flujo.
 
 1. Google Ads > Herramientas > Gestor de datos > Etiqueta de Google > Gestionar.
 2. Verificar el destino `AW-18562613894` y abrir Mostrar todo, si hace falta.
@@ -96,8 +96,20 @@ adicionales/modo basico en las etiquetas. No se afirma cumplimiento legal comple
 
 ## Configurar la conversión en GTM y Google Ads
 
+La versión publicada 3 de `GTM-K45KXVZR` contiene **Google Ads | Discover lead
+confirmado**. La etiqueta de la acción web «Enviar formulario de clientes
+potenciales (1)» se cotejó en Google Ads. El cuarto carácter es una ele minúscula.
+El etiquetado automático está habilitado en Ads y la etiqueta de conversión
+publicada tiene habilitada la vinculación de conversiones. La etiqueta base
+`AW-18562613894` se activa al inicializar todas las páginas.
+
+Tag Assistant registró una sola activación y el hit de la acción en el formulario
+publicado después de un envío de prueba aceptado. Un rechazo del servidor dejó la
+etiqueta sin activar. La atribución de un clic publicitario real sigue pendiente
+de comprobarse en los informes de Google Ads.
+
 1. Abre `GTM-K45KXVZR` en Tag Manager y busca la etiqueta con ID
-   `18562613894` y etiqueta de conversión `rFr1CJu57cQdEIaFrJNF`. Si existe,
+   `18562613894` y etiqueta de conversión `rFrlCJu57cQdEIaFrJNF`. Si existe,
    edítala. Si falta, créala en el mismo contenedor. Reutiliza la etiqueta de
    Google que apunta a `AW-18562613894`.
 2. En **Variables > Nueva > Variable de capa de datos**, crea tres variables de
@@ -123,7 +135,7 @@ adicionales/modo basico en las etiquetas. No se afirma cumplimiento legal comple
    | Campo | Valor |
    | --- | --- |
    | ID de conversión | `18562613894` |
-   | Etiqueta de conversión | `rFr1CJu57cQdEIaFrJNF` |
+   | Etiqueta de conversión | `rFrlCJu57cQdEIaFrJNF` |
    | Valor de conversión | `1` |
    | Código de moneda | `MXN` |
    | ID de transacción | Variable de capa de datos `lead_transaction_id` |
