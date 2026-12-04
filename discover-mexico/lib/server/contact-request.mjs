@@ -1,3 +1,5 @@
+import { createHash } from "node:crypto";
+
 const maxBodyBytes = 16 * 1024;
 const emailPattern = /^[^\s@<>,;"]+@[^\s@<>,;"]+\.[^\s@<>,;"]+$/;
 const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
@@ -123,6 +125,11 @@ export function createContactHandler({ site, env = process.env, transport = fetc
       }
       const result = await upstream.json();
       if (typeof result?.id !== "string" || !result.id) return reply(502, { error: "DELIVERY_UNAVAILABLE" });
+      if (site === "discover") {
+        // Use the provider's idempotent message ID without exposing it or any form field.
+        const conversionId = createHash("sha256").update(`discover-contact-v1:${result.id}`).digest("hex").slice(0, 32);
+        return reply(202, { ok: true, conversionId });
+      }
       return reply(202, { ok: true });
     } catch {
       return reply(502, { error: "DELIVERY_UNAVAILABLE" });

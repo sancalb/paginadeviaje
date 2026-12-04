@@ -20,9 +20,15 @@ type Context = {
 export type Placement = "floating" | "office" | "package" | "planner_result" | "other";
 export type Selection = { packageId?: string; destinations?: string[] };
 type EventName = "page_view" | "view_package" | "select_package" | "whatsapp_click" |
-  "quote_request_validated" | "quote_request_received" | "generate_lead";
+  "email_click" | "instagram_click" | "facebook_click" |
+  "quote_request_validated" | "quote_request_received" | "generate_lead" | "discover_lead_submitted";
 export type AnalyticsEvent = Record<string, string | null> & { event: EventName };
 const routes = new Map<string, Context>();
+const socialEvents = new Map<string, EventName>([
+  ["instagram.com", "instagram_click"], ["www.instagram.com", "instagram_click"],
+  ["facebook.com", "facebook_click"], ["www.facebook.com", "facebook_click"],
+  ["m.facebook.com", "facebook_click"],
+]);
 
 function addRoute(locale: Locale, path: string, type: string, title: string, slugs: string[] = []) {
   const ids = slugs.filter((slug) => destinationIds.has(slug));
@@ -134,7 +140,7 @@ export function createAnalyticsClient(options: {
         page_location: locationFor(url, contextForUrl(url)),
         page_referrer: sourceUrl && sourceUrl !== options.getUrl() ? "" : referrer,
         target_page: null, interaction_location: null, office: null,
-        request_state: null, delivery_status: null, ...extra,
+        request_state: null, delivery_status: null, lead_transaction_id: null, ...extra,
       });
     } catch { /* Tracking must never interrupt navigation or a request. */ }
   }
@@ -158,11 +164,21 @@ export function createAnalyticsClient(options: {
         const current = new URL(options.getUrl());
         const target = new URL(link, current);
         const context = contextForUrl(current.href);
+        if (target.protocol === "mailto:" && target.pathname) {
+          emit("email_click", context, { interaction_location: placement });
+          return;
+        }
         if (target.protocol === "https:" && target.hostname === "wa.me" &&
           !target.username && !target.password && /^\/\d{7,15}\/?$/.test(target.pathname)) {
           const number = target.pathname.replace(/\D/g, "");
           const office = number === "528135294738" ? "monterrey" : number === "523334855963" ? "guadalajara" : null;
           emit("whatsapp_click", context, { interaction_location: placement, office });
+          return;
+        }
+        const socialEvent = target.protocol === "https:" && !target.username && !target.password
+          ? socialEvents.get(target.hostname) : undefined;
+        if (socialEvent) {
+          emit(socialEvent, context, { interaction_location: placement });
           return;
         }
         if (languageSwitch || target.origin !== current.origin) return;
@@ -199,6 +215,21 @@ export function createAnalyticsClient(options: {
         if (result === "delivered") once("generate_lead");
       } catch { /* Do not alter submission success/failure behavior. */ }
     },
+    contactLeadAccepted(conversionId: unknown, sourceUrl: string) {
+      try {
+        if (typeof conversionId !== "string" || !/^[a-f\d]{32}$/.test(conversionId)) return;
+        const current = new URL(options.getUrl());
+        const source = new URL(sourceUrl, current);
+        const context = contextForUrl(source.href);
+        if (source.origin !== current.origin || context.page_type !== "plan") return;
+        const key = `discover_lead_submitted:${conversionId}`;
+        if (receipts.has(key)) return;
+        receipts.add(key);
+        emit("discover_lead_submitted", context, {
+          lead_transaction_id: conversionId, request_state: "received", delivery_status: "queued",
+        }, source.href);
+      } catch { /* Tracking must never change the submission outcome. */ }
+    },
   };
 }
 
@@ -223,6 +254,8 @@ export const trackLinkActivation = (url: string, placement: Placement, languageS
   browserClient.linkActivated(url, placement, languageSwitch);
 export const trackInquiryResponse = (payload: unknown, status: number, selection: Selection, sourceUrl?: string) =>
   browserClient.inquiryResponse(payload, status, selection, sourceUrl);
+export const trackContactLeadAccepted = (conversionId: unknown, sourceUrl: string) =>
+  browserClient.contactLeadAccepted(conversionId, sourceUrl);
 
 export function buildGtmBootstrap(pathname: string): string {
   const context = contextForUrl(pathname);

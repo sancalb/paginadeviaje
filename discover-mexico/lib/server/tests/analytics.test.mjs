@@ -5,6 +5,7 @@ import { destinations, journeys } from "../../../data/content.ts";
 import { tourIdentities } from "../../../data/tour-identities.ts";
 import { href } from "../../routes.ts";
 import { tourHref, tourQuoteHref } from "../../tour-routes.ts";
+import { adLandingPath } from "../../ad-attribution.ts";
 import {
   GTM_CONTAINER_ID,
   buildGtmBootstrap,
@@ -35,7 +36,7 @@ const contextKeys = [
 ];
 const eventKeys = [...contextKeys,
   "event", "measurement_source", "source_page", "page_location", "page_referrer",
-  "target_page", "interaction_location", "office", "request_state", "delivery_status",
+  "target_page", "interaction_location", "office", "request_state", "delivery_status", "lead_transaction_id",
 ].sort();
 
 function assertPrivate(value, extra = []) {
@@ -78,6 +79,59 @@ function clientAt(path = "/en", referrer = "") {
   });
   return { client, events, settings, navigate: (path) => { url = new URL(path, origin).href; } };
 }
+
+test("root redirect retains click attribution fields and discards unrelated query values", () => {
+  const route = new URL(adLandingPath({
+    gclid: "CL1_a-2", gbraid: "0A-BC", wbraid: "W_A", dclid: "D1",
+    gclsrc: "aw.ds", _gl: "1*marker*_gcl_aw*test", email: canaries[1],
+  }), origin);
+  assert.equal(route.pathname, "/en");
+  assert.deepEqual(Object.fromEntries(route.searchParams), {
+    gclid: "CL1_a-2", gbraid: "0A-BC", wbraid: "W_A", dclid: "D1",
+    gclsrc: "aw.ds", _gl: "1*marker*_gcl_aw*test",
+  });
+  assert.equal(adLandingPath({
+    gclid: ["one", "two"], gbraid: canaries[1], wbraid: "x".repeat(1025),
+  }), "/en");
+});
+
+test("a confirmed contact receipt counts once on either Plan your trip route and nowhere else", () => {
+  const { client, events } = clientAt("/en");
+  const first = "a".repeat(32), second = "b".repeat(32);
+  const enSource = `${origin}/en/tailor-made-trips?package=MEX-CUN-7D6N&${privateQuery}`;
+  const esSource = `${origin}/es/viajes-personalizados`;
+  client.contactLeadAccepted(first, `${origin}/en/contact`);
+  client.contactLeadAccepted(first, `${origin}/es/tours/cancun-todo-incluido`);
+  client.contactLeadAccepted(first, "https://unrelated.test/en/tailor-made-trips");
+  client.contactLeadAccepted(canaries[1], enSource);
+  client.contactLeadAccepted(undefined, enSource);
+  assert.equal(events.length, 0);
+  client.contactLeadAccepted(first, enSource);
+  client.contactLeadAccepted(first, enSource);
+  client.contactLeadAccepted(first, esSource);
+  client.contactLeadAccepted(second, esSource);
+  assert.deepEqual(events.map(event => [event.event, event.language, event.lead_transaction_id]), [
+    ["discover_lead_submitted", "en", first],
+    ["discover_lead_submitted", "es", second],
+  ]);
+  assert.equal(events[0].package_id, "MEX-CUN-7D6N");
+  assertEvents(events);
+});
+
+test("email, Instagram, Facebook and WhatsApp clicks retain neither contact values nor destinations", () => {
+  const { client, events } = clientAt("/es/viajes-personalizados");
+  client.linkActivated(`mailto:${canaries[1]}?subject=${canaries[3]}`, "other");
+  client.linkActivated(`https://www.instagram.com/${canaries[0]}`, "other");
+  client.linkActivated(`https://www.facebook.com/${canaries[0]}`, "other");
+  client.linkActivated(`https://wa.me/528135294738?text=${canaries[3]}`, "office");
+  client.linkActivated("https://instagram.com.unrelated.test/", "other");
+  client.linkActivated("mailto:", "other");
+  assert.deepEqual(events.map(event => event.event), [
+    "email_click", "instagram_click", "facebook_click", "whatsapp_click",
+  ]);
+  assert.ok(events.every(event => event.lead_transaction_id === null));
+  assertEvents(events, ["528135294738"]);
+});
 
 test("a delayed receipt keeps the form's original page and language after navigation", () => {
   const source = `${origin}/en/tailor-made-trips?package=MEX-CUN-7D6N&${privateQuery}`;
@@ -290,6 +344,7 @@ test("package and planner links select known packages, excluding locale switches
           destination: tour.destinationSlug, destinations: tour.destinationSlug,
           source_page: `/${locale}`, page_location: `${origin}/${locale}`, page_referrer: "",
           target_page: target, interaction_location: placement, office: null, request_state: null, delivery_status: null,
+          lead_transaction_id: null,
         });
       }
     }

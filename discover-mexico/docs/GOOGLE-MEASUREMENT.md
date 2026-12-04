@@ -39,23 +39,25 @@ User-ID ni variables DOM con datos de clientes en esta implementacion.
 | page_view | Visita de una pagina conocida, inicial, SPA, idioma o Back/Forward | No |
 | view_package | Visita de una de las seis URLs de paquete | No |
 | select_package | Activacion de enlace de paquete/cotizacion; no cambio de idioma | No |
-| whatsapp_click | Activacion real de un enlace HTTPS wa.me; no iconos con enlaces internos | No |
+| whatsapp_click | Activación de un enlace de WhatsApp | No |
+| email_click | Activación de un enlace de correo | No |
+| instagram_click | Activación de un enlace de Instagram | No |
+| facebook_click | Activación de un enlace de Facebook | No |
 | quote_request_validated | Acuse valido del formulario de contacto o de la API anterior | No |
 | quote_request_received | Resend acepta el correo del formulario o la API anterior confirma recepcion | No |
-| generate_lead | HTTP 200, mode live, status delivered y referencia UUID valida | Si |
+| generate_lead | Evento de la API anterior para entrega confirmada | No |
+| discover_lead_submitted | En «Plan your trip», el servidor devuelve HTTP 202 con ok true y un identificador válido después de que Resend acepta la solicitud | Sí |
 
-El formulario emite los dos eventos de solicitud cuando `/api/contact` devuelve
-HTTP 202 con `ok: true`. La entrega al buzon queda pendiente. En la API anterior,
-HTTP 202 queued indica recepcion durable y HTTP 200 development prepara un resumen
-para WhatsApp.
-Errores, respuestas incompletas o resultados desconocidos no generan conversion.
-La referencia del backend se usa solo en memoria para evitar repetir eventos;
-no se envia a Google, no se escriben cookies ni storage de deduplicacion.
+El evento de Ads aplica a `/en/tailor-made-trips` y `/es/viajes-personalizados`.
+La conversión representa la recepción de la solicitud. La entrega al buzón tiene
+su propio estado. Los formularios de contacto general y de las fichas conservan
+sus eventos operativos, y quedan fuera de esta acción de Ads.
 
-No hay polling del estado queued ni integracion nueva con CRM o WhatsApp. Si la
-entrega ocurre despues, no se inventa una conversion en el navegador: hara falta
-un acuse posterior real o una futura medicion server-side/offline. Un clic nunca
-confirma que el usuario envio un mensaje. No se emite purchase ni una venta.
+El servidor devuelve un identificador opaco y estable para cada mensaje aceptado.
+El navegador deduplica el evento en memoria y Google Ads usa el mismo valor como
+ID de transacción para deduplicar la acción. Un intento fallido puede reintentarse
+con la misma clave de idempotencia. La validación, los errores y los clics quedan
+fuera de la conversión.
 
 ## Datos permitidos
 
@@ -66,6 +68,8 @@ Todos los eventos propios llevan `measurement_source=discover_app`. Campos:
 - `package_id`, `package_name`: solamente del catalogo aprobado.
 - `destination`, `destinations`, `journey_id`: slugs conocidos del catalogo.
 - `target_page`, `interaction_location`, `office`, `request_state`, `delivery_status`.
+- `lead_transaction_id`, 32 caracteres hexadecimales. Se usa como ID de
+  transacción de Ads únicamente en `discover_lead_submitted`. Excluirlo de GA4.
 
 Los campos no aplicables se mandan como null para limpiar contexto anterior en
 GTM. Las URLs no incluyen query ni fragmento; las rutas desconocidas se convierten
@@ -90,55 +94,82 @@ Denied no equivale a ausencia de red: el modo avanzado puede enviar pings sin
 cookies. Si se requiere bloqueo completo hasta consentimiento, usar controles
 adicionales/modo basico en las etiquetas. No se afirma cumplimiento legal completo.
 
-## Configuracion en GTM, GA4 y Ads
+## Configurar la conversión en GTM y Google Ads
 
-1. Crear variables de capa de datos version 2 para los campos permitidos anteriores.
-2. Usar activadores Evento personalizado con nombres exactos de la tabla,
-   `measurement_source` igual a `discover_app` y Page Hostname igual a
-   `discover.deviaje.mx`. No combinar con activadores de clic/formulario/historial.
-3. GA4: obtener el ID real G-... del flujo web de Discover. Configurar Google tag
-   sin page_view automatico. Usar las variables saneadas page_location,
-   page_referrer y page_title como parametros de configuracion y de los eventos.
-4. Crear etiqueta(s) de evento GA4 para los eventos de la tabla; no dispararlas
-   de nuevo mediante enhanced measurement. Registrar dimensiones personalizadas
-   de evento para paquete, destino, idioma, placement y delivery_status si se
-   necesitan en informes. No registrar IDs de recibos ni datos de contacto.
-5. Ads: confirmar el ID ya observado y obtener el Conversion Label real de una
-   accion de solicitud confirmada. Activar esa conversion SOLO en generate_lead,
-   contar Una y no asignar importes inventados. No agregar otro AW a la web.
-6. Mantener whatsapp_click como accion secundaria/observacion si se desea medirlo;
-   no convertirlo en lead confirmado ni usarlo como venta.
-7. Elegir un solo origen para la conversion principal: etiqueta nativa Ads
-   (recomendada con el destino ya existente) O importar generate_lead desde GA4.
-   No activar ambas como primarias para la misma solicitud. Verificar vinculacion
-   GA4/Ads y etiquetado automatico de las campanas. El enlace de conversion ya
-   puede estar integrado en el Google tag; no duplicarlo sin revisar.
+1. Abre `GTM-K45KXVZR` en Tag Manager y busca la etiqueta con ID
+   `18562613894` y etiqueta de conversión `rFr1CJu57cQdEIaFrJNF`. Si existe,
+   edítala. Si falta, créala en el mismo contenedor. Reutiliza la etiqueta de
+   Google que apunta a `AW-18562613894`.
+2. En **Variables > Nueva > Variable de capa de datos**, crea tres variables de
+   versión 2 con nombres de campo exactos `measurement_source`, `page_type` y
+   `lead_transaction_id`. Habilita la variable integrada **Page Hostname**.
+3. En **Activadores > Nuevo > Evento personalizado**, pon
+   `discover_lead_submitted` como nombre exacto del evento, con la opción de
+   expresión regular del nombre desactivada. Selecciona **Algunos eventos
+   personalizados** y aplica las cuatro condiciones siguientes.
 
-Los parametros publicitarios originales no se borran de la barra de direcciones:
-Google puede gestionar su atribucion mediante sus etiquetas y consentimiento.
-La app no transmite queries libres como parametros analiticos. La atribucion de
-una conversion real desde un anuncio debe verificarse en la cuenta; los eventos
-locales no prueban una importacion ni una atribucion de Google Ads.
+   | Variable | Operador | Valor |
+   | --- | --- | --- |
+   | Page Hostname | es igual a | `discover.deviaje.mx` |
+   | measurement_source | es igual a | `discover_app` |
+   | page_type | es igual a | `plan` |
+   | lead_transaction_id | coincide con la expresión regular | `^[a-f0-9]{32}$` |
 
-## Comprobar con Tag Assistant
+4. En **Etiquetas > Seguimiento de conversiones de Google Ads**, configura los
+   siguientes campos y asigna únicamente el activador del paso anterior para
+   Discover. Si la etiqueta también atiende otros sitios, conserva sus
+   activadores fuera de Discover y excluye Discover de las reglas genéricas.
 
-Abrir el contenedor en Tag Manager > Vista previa, conectar
-https://discover.deviaje.mx/en y repetir en /es. En cada evento propio revisar
-Data Layer, Variables, Consent y Tags Fired/Not Fired. Confirmar:
+   | Campo | Valor |
+   | --- | --- |
+   | ID de conversión | `18562613894` |
+   | Etiqueta de conversión | `rFr1CJu57cQdEIaFrJNF` |
+   | Valor de conversión | `1` |
+   | Código de moneda | `MXN` |
+   | ID de transacción | Variable de capa de datos `lead_transaction_id` |
+   | Opciones de activación de etiquetas | Una vez por evento |
 
-- Una carga de GTM por documento y un page_view por pagina, no por paso de formulario.
-- Las tres landings en ambos idiomas producen view_package con el mismo ID comercial.
-- Seleccionar paquete produce select_package; cambiar idioma no lo vuelve a seleccionar.
-- WhatsApp de oficinas, flotante, paquete y resultado produce solo whatsapp_click.
-- Validacion fallida no convierte. Development produce validacion, nunca generate_lead.
-- Solo un acuse live/delivered produce generate_lead; queued queda separado.
-- No aparecen datos personales ni URLs con query en los parametros enviados.
+5. En **Google Ads > Objetivos > Conversiones**, verifica la categoría **Enviar
+   formulario de clientes potenciales**, el recuento **Una** y el estado de
+   optimización previsto para esta acción. Conserva un solo origen para estas
+   solicitudes. Excluye de esta acción los disparadores de formularios
+   automáticos, `generate_lead`, `quote_request_*` y las importaciones
+   paralelas de GA4. Mantén desactivadas las conversiones mejoradas y la detección
+   de datos proporcionados por el usuario.
+6. Para informar los clics en un flujo de GA4 ya autorizado, configura
+   activadores de evento personalizado independientes con los nombres exactos
+   `whatsapp_click`, `email_click`, `instagram_click` y `facebook_click`.
+   Aplica `Page Hostname` y `measurement_source` del paso 3 y envía cada uno
+   como evento GA4 con su mismo nombre. Usa solamente campos saneados como
+   `page_path`, `language` e `interaction_location`. Déjalos fuera de la
+   acción de solicitudes de Google Ads.
 
-No enviar solicitudes de prueba a produccion sin coordinarlo con el equipo. Los
-casos delivered/queued se probaron localmente con respuestas interceptadas y
-transporte de gateway simulado, no con leads reales ni confirmaciones inventadas.
-Comprobar DebugView de GA4 y los diagnosticos de Ads despues de configurar sus IDs,
-consentimiento y activadores; GTM instalado no significa conversiones configuradas.
+## Verificar atribución y publicar
+
+- Comprueba el etiquetado automático en Google Ads y la carga de la etiqueta de
+  Google en todas las páginas de entrada. Si esa etiqueta ya gestiona la
+  vinculación de conversiones en todas las rutas, reutilízala. Si falta la
+  cobertura, corrige la etiqueta existente o configura una sola etiqueta
+  **Vinculación de conversiones** con activación **Todas las páginas**. El
+  formulario usa el mismo dominio. La vinculación entre dominios requiere un
+  flujo entre dominios que la justifique.
+- La redirección de `/` a `/en` conserva los parámetros de atribución
+  `gclid`, `gbraid`, `wbraid`, `dclid`, `gclsrc` y `_gl` válidos. El
+  sitio delega el almacenamiento a Google según el consentimiento. En Vista
+  previa y con consentimiento publicitario válido, comprueba el tratamiento de
+  un identificador real desde un anuncio hasta la página del formulario. En el
+  estado denegado, verifica que Google respete la configuración sin almacenamiento
+  publicitario. Revisa los diagnósticos de Ads para confirmar la atribución real.
+- En **Tag Manager > Vista previa**, conecta
+  [«Plan your trip»](https://discover.deviaje.mx/en/tailor-made-trips). Antes de
+  publicar, verifica en **Data Layer**, **Variables**, **Consent** y **Tags**
+  que haya una sola carga de GTM y un evento con su ID tras un envío aceptado.
+  Confirma que esa etiqueta se active solo una vez y que se mantenga sin activar
+  con campos incompletos, errores o clics de contacto. Comprueba que el evento
+  y la etiqueta excluyan datos personales. Repite en la ruta en español.
+- Si pasan las verificaciones, usa **Enviar > Publicar** en el contenedor. Vuelve
+  a conectar Tag Assistant al sitio publicado y revisa los diagnósticos de la
+  acción en Ads. Usa datos ficticios para una solicitud de prueba coordinada.
 
 ## Pruebas locales
 
@@ -156,4 +187,7 @@ a Google. No abre conversaciones reales ni envia mensajes o leads de prueba.
 - https://support.google.com/analytics/answer/6366371
 - https://developers.google.com/tag-platform/security/guides/consent
 - https://support.google.com/google-ads/answer/12131703?hl=es
+- https://support.google.com/tagmanager/answer/6105160?hl=es
+- https://support.google.com/tagmanager/answer/7549390?hl=es
+- https://support.google.com/google-ads/answer/6386790?hl=es
 - https://support.google.com/tagmanager/answer/6107056

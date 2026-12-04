@@ -3,7 +3,7 @@
 import Script from "next/script";
 import { useEffect } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
-import { buildGtmBootstrap, trackInquiryResponse, trackLinkActivation, trackPageView, type Placement } from "../lib/analytics";
+import { buildGtmBootstrap, trackContactLeadAccepted, trackInquiryResponse, trackLinkActivation, trackPageView, type Placement } from "../lib/analytics";
 
 export function DiscoverMeasurement() {
   const pathname = usePathname();
@@ -16,9 +16,10 @@ export function DiscoverMeasurement() {
   useEffect(() => {
     const contactAccepted = (event: Event) => {
       if (!(event instanceof CustomEvent) || typeof event.detail?.sourceUrl !== "string") return;
-      const { requestId, sourceUrl } = event.detail;
+      const { requestId, sourceUrl, conversionId } = event.detail;
       // The email service accepted the message. Delivery to a mailbox is a separate state.
       trackInquiryResponse({ mode: "live", status: "queued", requestId }, 202, {}, sourceUrl);
+      trackContactLeadAccepted(conversionId, sourceUrl);
     };
     const activated = (event: MouseEvent) => {
       if (event.type === "click" ? event.button !== 0 : event.button !== 1) return;
@@ -29,8 +30,8 @@ export function DiscoverMeasurement() {
         anchor.closest(".whatsapp-float") ? "floating" :
         anchor.closest(".branch-feature") ? "office" :
         anchor.closest(".tour-card, .tour-quote-intro, .tour-hero") ? "package" : "other";
-      // Next Link handles internal navigation with preventDefault. Native WhatsApp links must not be cancelled.
-      if (event.defaultPrevented && anchor.hostname === "wa.me") return;
+      // Next Link handles internal navigation with preventDefault. Skip canceled external clicks.
+      if (event.defaultPrevented && anchor.origin !== window.location.origin) return;
       trackLinkActivation(anchor.href, placement, anchor.classList.contains("language"));
     };
     document.addEventListener("click", activated);

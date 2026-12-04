@@ -224,6 +224,7 @@ export function Footer({
             <Link href={href(locale, "contact")}>
               {en ? "Contact" : "Contacto"}
             </Link>
+            <a href="mailto:info@deviaje.mx">{en ? "Email" : "Correo electrónico"}</a>
             <a href="tel:+528135294738">Monterrey · 81 3529 4738</a>
             <a href="tel:+523334855963">Guadalajara · 33 3485 5963</a>
             <a className="parent-site-link" href="https://deviaje.mx" hrefLang="es-MX">

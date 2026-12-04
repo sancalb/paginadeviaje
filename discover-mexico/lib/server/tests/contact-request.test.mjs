@@ -35,10 +35,20 @@ test("both sites send the original notes to the configured inbox and identify th
   };
   for (const site of ["deviaje", "discover"]) {
     const handle = createContactHandler({ site, env, transport });
+    let priorConversionId;
     for (let i = 0; i < 2; i++) {
       const response = await handle(request(input, { key }));
       assert.equal(response.status, 202);
-      assert.deepEqual(await response.json(), { ok: true });
+      const body = await response.json();
+      if (site === "deviaje") {
+        assert.deepEqual(body, { ok: true });
+      } else {
+        assert.equal(body.ok, true);
+        assert.match(body.conversionId, /^[a-f\d]{32}$/);
+        assert.ok(!JSON.stringify(body).includes("synthetic-provider-receipt"));
+        if (priorConversionId) assert.equal(body.conversionId, priorConversionId);
+        priorConversionId = body.conversionId;
+      }
     }
   }
   assert.deepEqual(calls.map(({ init }) => init.headers["Idempotency-Key"]), [

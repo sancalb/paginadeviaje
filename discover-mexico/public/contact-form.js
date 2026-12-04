@@ -75,12 +75,13 @@ document.addEventListener("submit", async (event) => {
       body,
       signal: controller.signal,
     });
-    if (response.status === 202 && (await response.json()).ok === true) {
+    const receipt = response.status === 202 ? await response.json() : null;
+    if (receipt?.ok === true) {
       form.reset();
       contactAttempts.delete(form);
       show("success", message.success);
       document.dispatchEvent(new CustomEvent("contact:accepted", {
-        detail: { requestId: attempt.key, sourceUrl: sourceUrl.href },
+        detail: { requestId: attempt.key, sourceUrl: sourceUrl.href, conversionId: receipt.conversionId },
       }));
     } else {
       const errorMessage = response.status === 422 ? message.invalid :
