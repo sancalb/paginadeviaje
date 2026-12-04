@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
-import { destinations, journeys } from "../data/content";
+import { journeys } from "../data/content";
 import { mexicoExperiences } from "../data/mexico-experiences";
+import { experienceIds, regionIds } from "../data/discover-catalog";
+import { places } from "../data/discover-places";
 import { tourPackages } from "../data/tour-packages";
 import { href, siteUrl, type Section } from "../lib/routes";
 import { tourHref } from "../lib/tour-routes";
@@ -11,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       [
         "destinations",
         "experiences",
+        "packages",
         "tours",
         "plan",
         "about",
@@ -18,9 +21,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
         "travel",
       ] as Section[]
     ).map((s) => [s, undefined] as [Section, undefined]),
-    ...destinations.map((d) => ["destinations", d.slug] as [Section, string]),
+    ...[...regionIds, ...places.map((place) => place.id)].map((slug) => ["destinations", slug] as [Section, string]),
     ...journeys.map((j) => ["tours", j.slug] as [Section, string]),
-    ...mexicoExperiences.map((e) => ["experiences", e.slug] as [Section, string]),
+    ...[...experienceIds, ...mexicoExperiences.map((item) => item.slug)].map((slug) => ["experiences", slug] as [Section, string]),
   ];
   const existingEntries = entries.flatMap(([section, slug]) =>
     (["en", "es"] as const).map((locale) => ({

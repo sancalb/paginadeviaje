@@ -14,7 +14,7 @@ import {
   X,
 } from "lucide-react";
 import { destinations, t, type Locale } from "../data/content";
-import { tourPackages, type TourPackage } from "../data/tour-packages";
+import { publishedTourPrice, tourPackages, type TourPackage } from "../data/tour-packages";
 import gallery from "../data/gallery.json";
 import { href } from "../lib/routes";
 import { tourHref, tourQuoteHref } from "../lib/tour-routes";
@@ -42,30 +42,26 @@ export function TourPackageCards({ locale }: { locale: Locale }) {
           <div>
             <p className="eyebrow">
               {en
-                ? "Featured Mexico Experiences"
-                : "Experiencias destacadas en México"}
+                ? "Mexico itineraries"
+                : "Itinerarios por México"}
             </p>
             <h2>
               {en
-                ? "Your Mexico Adventure Starts Here"
-                : "Tu aventura por México comienza aquí"}
+                ? "Featured trips"
+                : "Viajes destacados"}
             </h2>
           </div>
         </div>
         <div className="tour-home-intro">
           <p>
             {en
-              ? "From breathtaking Caribbean beaches to vibrant cities and centuries-old traditions, discover carefully designed journeys that bring you closer to the best of Mexico."
-              : "Desde las espectaculares playas del Caribe hasta ciudades llenas de historia y tradiciones, descubre viajes diseñados para conocer lo mejor de México."}
-          </p>
-          <p>
-            {en
-              ? "Enjoy unforgettable destinations, comfortable accommodations, authentic local experiences and personalized travel assistance."
-              : "Disfruta destinos inolvidables, hospedaje cómodo, experiencias auténticas y asistencia personalizada durante tu viaje."}
+              ? "Start with one of our published Mexico itineraries. Tell us your dates to confirm the services, availability and price."
+              : "Empieza con uno de nuestros itinerarios publicados por México. Cuéntanos tus fechas para confirmar servicios, disponibilidad y precio."}
           </p>
         </div>
         <div className="tour-cards-grid">
           {tourPackages.map((tour) => {
+            const usd = publishedTourPrice(tour, locale);
             const cover = gallery.find(
               (image) => image.src === tour.gallery[0],
             );
@@ -110,7 +106,7 @@ export function TourPackageCards({ locale }: { locale: Locale }) {
                 </Link>
                 <div className="tour-card-actions">
                   <strong className="tour-quote-label">
-                    {en ? "Personalized Quote" : "Cotización personalizada"}
+                    {usd ? (en ? `From ${usd}` : `Desde ${usd}`) : en ? "Personalized Quote" : "Cotización personalizada"}
                   </strong>
                   <Link
                     className="button button-primary"

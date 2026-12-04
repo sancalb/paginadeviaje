@@ -1,13 +1,9 @@
-# Discover Mexico by deviaje.mx
+# Discover by deviaje.mx
 
-Visual update: Discover now uses the original deviaje.mx logo, stylesheet, hero,
-character system, carousel, offices, buttons and footer. See
-`docs/VISUAL-INTEGRATION.md` for source mappings and side-by-side verification.
-The previous independent wordmark and green editorial design are retired.
-
-Independent Next.js 16 / React / TypeScript application. The original web and the
-scraper source are unchanged. This checkout is for local review; nothing has been
-published or connected to DNS, Render production, Hotelbeds bookings or Kommo.
+Bilingual Next.js storefront focused on tailor-made travel in Mexico, South
+America, Central America and the Caribbean. The existing deviaje.mx brand,
+offices, original Mexico guides, package routes, contact delivery and
+[Google Ads measurement](docs/GOOGLE-MEASUREMENT.md) are part of this application.
 
 ## Start locally
 
@@ -42,9 +38,9 @@ Discover uses `discover-mexico`. Neither application changes `agentes.deviaje.mx
 The Mexican navigation links to Discover in English, with Spanish and English
 entry points after Inspiration and a Spanish footer link. Discover's logo stays
 inside its own locale home; About explains the agency relationship and its footer
-links back to the Spanish main site. Mexico Packages links to the existing
-`#experiences` section; Mexico Journeys retains its existing multi-city routes.
-All three package pages and their localized slugs are preserved.
+links back to the Spanish main site. Travel Packages has an independent
+localized landing page and the Mexico itineraries retain their section links,
+multi-city routes and package slugs.
 
 `node tools/navigation-qa.mjs` checks local cross-site links, metadata, internal
 routes and desktop/tablet/mobile navigation. It expects the main app on port 4180
@@ -54,27 +50,39 @@ canonical URLs; this does not require editing local environment files.
 
 ## Content and routes
 
-`data/content.ts` is the bilingual editorial source for eight destinations, three
-reference itineraries and six experience categories. Shared components render the
-catalogs and detail pages; adding entries does not require another page component.
-English and Spanish use the requested localized section paths. Destination slugs
-stay stable across languages. Root redirects to `/en`; invalid slugs return 404.
-Canonical, hreflang, sitemap, robots and Open Graph metadata are included.
+`data/discover-catalog.ts` holds regions and experience categories.
+`data/discover-places.ts` holds country and destination entries, including
+parent destinations and linked travel styles. Legacy Mexico guides and tours
+continue to draw their longer editorial content from `data/content.ts`.
+The shared templates render new entries from those files in both languages.
 
-Photography is real and place-verified, resized to WebP. Credits and licenses are
-in `data/image-credits.json`, available through the footer and `/en/photo-credits`.
-Each destination currently has one verified image; more authorized photographs are
-needed for rich destination galleries. Original brand, characters and office assets
-are reused as copies; originals remain untouched.
+English paths use `/en/destinations/{slug}` and Spanish paths use
+`/es/destinos/{slug}`. Unlocalized destination paths redirect to English
+and forward their query string. Regional landing pages use `mexico`,
+`south-america`, `central-america` and `caribbean`. Canonical URLs, language
+alternates, the sitemap, Open Graph and breadcrumbs use the catalog routes.
+
+The photography credits page and JSON endpoint include the previous
+`data/image-credits.json` records and the regional images in
+`data/latin-america-image-credits.json`.
+
+`data/tour-packages.ts` is the published itinerary source. A master catalog
+can supply approved records through that contract. The cards display a USD
+price only for a verified rate with a source and a future expiry. The current
+itineraries use personalized quotes. The pricing engine remains separate.
+
+`node tools/catalog-qa.mjs` exercises the four regional routes in both
+languages, verifies attribution redirects and checks rejected, retried and
+deduplicated contact submissions against a local production build.
 
 ## Working now
 
-- EN/ES navigation, eight destination pages and three day-by-day journey pages.
+- EN/ES navigation, regional and destination guides and three day-by-day Mexico journey pages.
 - Destination interest filters, journey duration/destination/interest filters.
 - Budget is a planning preference, not an invented package-price filter.
 - Single-page trip request on planning, contact and package pages. It asks for
   a name, one contact method, optional trip details and consent. Selected package,
-  destination, journey, hotel category or budget can accompany the request.
+  destination, experience, region, journey, hotel category or budget can accompany the request.
 - The contact endpoint validates submissions and hands them to the configured
   Resend account. The origin, sending key, verified sender and team recipient
   belong in the server environment (`CONTACT_*` in `.env.example`).

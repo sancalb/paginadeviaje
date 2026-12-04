@@ -4,6 +4,7 @@ export const experienceSection = { en: "experiences", es: "experiencias" } as co
 export const sections = {
   destinations: { en: "destinations", es: "destinos" },
   experiences: experienceSection,
+  packages: { en: "travel-packages", es: "paquetes-de-viaje" },
   tours: { en: "mexico-tours", es: "circuitos" },
   plan: { en: "tailor-made-trips", es: "viajes-personalizados" },
   about: { en: "about-us", es: "nosotros" },
@@ -15,6 +16,11 @@ export const sections = {
 export type Section = keyof typeof sections;
 export const href = (locale: Locale, section?: Section, slug?: string) =>
   `/${locale}${section ? `/${sections[section][locale]}` : ""}${slug ? `/${slug}` : ""}`;
+export function planHref(locale: Locale, context: { destination?: string; region?: string; experience?: string } = {}) {
+  const params = new URLSearchParams();
+  for (const [key, value] of Object.entries(context)) if (value) params.set(key, value);
+  return href(locale, "plan") + (params.size ? `?${params}` : "");
+}
 export const siteUrl = () =>
   (process.env.SITE_URL || "https://discover.deviaje.mx").replace(/\/$/, "");
 export function alternatePath(path: string) {

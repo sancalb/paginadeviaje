@@ -6,11 +6,12 @@ import {
   mexicoExperiences,
   type MexicoExperience,
 } from "../data/mexico-experiences";
-import { href } from "../lib/routes";
-import { Photo, SectionTitle, FinalCTA } from "./editorial";
+import { href, planHref } from "../lib/routes";
+import { Photo, SectionTitle } from "./editorial";
 import gallery from "../data/gallery.json";
 import { PhotoGallery } from "./photo-gallery";
 import { TourPackageCards } from "./tour-package";
+import { CatalogHeading, QuotePanel, StyleCards } from "./discover-catalog";
 
 export function FeaturedExperiences({ locale }: { locale: Locale }) {
   return <TourPackageCards locale={locale} />;
@@ -98,10 +99,7 @@ export function ExperienceDetail({
   locale: Locale;
 }) {
   const en = locale === "en";
-  const destination = destinations.find(
-    (d) => d.slug === experience.destinationSlug,
-  );
-  const plannerHref = `${href(locale, "plan")}?destination=${experience.destinationSlug}`;
+  const plannerHref = planHref(locale, { destination: experience.destinationSlug, experience: experience.slug });
   const experienceImages =
     experience.destinations.length > 1
       ? experience.destinations.flatMap((slug) =>
@@ -220,38 +218,21 @@ export function ExperienceDetail({
           </div>
         </div>
       </section>
-      <FinalCTA locale={locale} destination={destination} />
+      <div className="discover-catalog"><QuotePanel locale={locale} to={plannerHref} /></div>
     </>
   );
 }
 
 export function ExperienceListing({ locale }: { locale: Locale }) {
   const en = locale === "en";
-  const cover = mexicoExperiences[0];
   return (
     <>
-      <section className="detail-hero experience-hero experience-listing-hero">
-        <Photo
-          slug={cover.imageSlug}
-          alt={t(cover.imageAlt, locale)}
-          priority
-        />
-        <div className="detail-hero-copy wrap">
-          <p className="eyebrow">
-            {en ? "Discover Mexico" : "Descubre México"}
-          </p>
-          <h1>{en ? "Mexico experiences" : "Experiencias en México"}</h1>
-          <p>
-            {en
-              ? "The Caribbean, agave country and the capital. Three ideas with room for your own rhythm."
-              : "El Caribe, la región agavera y la capital. Tres ideas con espacio para tu propio ritmo."}
-          </p>
-          <a className="button primary" href="#experiences">
-            {en ? "Explore the ideas" : "Explora las ideas"}
-            <ArrowRight size={18} aria-hidden="true" />
-          </a>
-        </div>
-      </section>
+      <div className="discover-catalog">
+        <CatalogHeading locale={locale} title={en ? "Travel your way" : "Viaja a tu manera"}
+          description={en ? "Start with the kind of trip you want. We’ll help find the destinations that fit." : "Empieza por el tipo de viaje que quieres. Te ayudamos a encontrar los destinos que encajan."}
+          photo="latin-america/machu-picchu" alt={en ? "Terraces of Machu Picchu in Peru" : "Terrazas de Machu Picchu en Perú"} quote={href(locale, "plan")} />
+        <section className="discover-wrap discover-section" aria-label={en ? "Travel styles" : "Tipos de viaje"}><StyleCards locale={locale} /></section>
+      </div>
       <EditorialExperiences locale={locale} />
       <section className="wrap section experience-listing-note">
         <p>
@@ -260,7 +241,7 @@ export function ExperienceListing({ locale }: { locale: Locale }) {
             : "Puntos de partida editoriales, no salidas programadas. Las visitas y los traslados se organizan y confirman aparte; estas ideas no incluyen servicios."}
         </p>
       </section>
-      <FinalCTA locale={locale} />
+      <div className="discover-catalog"><QuotePanel locale={locale} /></div>
     </>
   );
 }

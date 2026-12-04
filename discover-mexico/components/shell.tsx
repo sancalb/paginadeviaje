@@ -1,9 +1,12 @@
 "use client";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
-import { ChevronDown, ArrowUpRight } from "lucide-react";
+import { usePathname, useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useState } from "react";
+import { ArrowUpRight } from "lucide-react";
 import type { Locale } from "../data/content";
+import { experiences, regions, regionIds } from "../data/discover-catalog";
+import { marketingParams } from "../lib/ad-attribution";
+import { contactTrip } from "../lib/contact-trip";
 import { href, alternatePath } from "../lib/routes";
 export function Brand({ footer = false }: { footer?: boolean }) {
   return (
@@ -23,28 +26,18 @@ export function Brand({ footer = false }: { footer?: boolean }) {
           />
         )}
       </span>
-      <small>Discover Mexico</small>
+      <small>Discover by deviaje.mx</small>
     </span>
   );
 }
 export function Header({ locale }: { locale: Locale }) {
   const path = usePathname();
-  const isHome = path === href(locale);
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const en = locale === "en";
-  useEffect(() => {
-    const update = () => setScrolled(window.scrollY > 20);
-    update();
-    window.addEventListener("scroll", update, { passive: true });
-    return () => window.removeEventListener("scroll", update);
-  }, []);
   useEffect(() => setOpen(false), [path]);
   return (
-    <header
-      className={`site-header ${scrolled || !isHome ? "is-scrolled" : ""}`}
-    >
-      <Link href={href(locale)} aria-label="deviaje.mx · Discover Mexico">
+    <header className="site-header is-scrolled discover-header">
+      <Link href={href(locale)} aria-label="Discover by deviaje.mx">
         <Brand />
       </Link>
       <Link className="mobile-quote" href={href(locale, "plan")}>
@@ -70,48 +63,38 @@ export function Header({ locale }: { locale: Locale }) {
           if ((e.target as HTMLElement).closest("a")) setOpen(false);
         }}
       >
+        <Link href={href(locale)}>{en ? "Home" : "Inicio"}</Link>
         <Link href={href(locale, "destinations")}>
           {en ? "Destinations" : "Destinos"}
         </Link>
-        <Link href={`${href(locale)}#experiences`}>
-          {en ? "Mexico Packages" : "Paquetes por México"}
-        </Link>
-        <Link href={href(locale, "tours")}>
-          {en ? "Mexico Journeys" : "Circuitos"}
-        </Link>
-        <Link href={`${href(locale)}#resenas`}>
-          {en ? "Reviews" : "Reseñas"}
-        </Link>
-        <details className="nav-more">
-          <summary>
-            {en ? "Meet deviaje" : "Conoce deviaje"}
-            <ChevronDown size={14} />
-          </summary>
-          <div>
-            <Link href={`${href(locale)}#expertos`}>
-              {en ? "Our Travel Experts" : "Nuestros asesores"}
-            </Link>
-            <Link href={href(locale, "about")}>
-              {en ? "About Us" : "Nosotros"}
-            </Link>
-            <Link href={href(locale, "contact")}>
-              {en ? "Contact" : "Contacto"}
-            </Link>
-          </div>
-        </details>
-        <Link
-          className="language"
-          href={alternatePath(path)}
-          lang={en ? "es" : "en"}
-        >
-          {en ? "EN / ES" : "ES / EN"}
-        </Link>
+        <Link href={href(locale, "experiences")}>{en ? "Experiences" : "Experiencias"}</Link>
+        <Link href={href(locale, "packages")}>{en ? "Travel Packages" : "Paquetes de viaje"}</Link>
+        <Link href={href(locale, "about")}>{en ? "About Us" : "Nosotros"}</Link>
+        <Suspense fallback={<LanguageLink locale={locale} path={alternatePath(path)} />}>
+          <LocalizedLanguageLink locale={locale} path={path} />
+        </Suspense>
         <Link className="nav-cta" href={href(locale, "plan")}>
           {en ? "Plan My Trip" : "Planea mi viaje"}
         </Link>
       </nav>
     </header>
   );
+}
+
+function LanguageLink({ locale, path }: { locale: Locale; path: string }) {
+  const en = locale === "en";
+  return <Link className="language" href={path} lang={en ? "es" : "en"}>{en ? "EN / ES" : "ES / EN"}</Link>;
+}
+
+function LocalizedLanguageLink({ locale, path }: { locale: Locale; path: string }) {
+  const current = useSearchParams();
+  const params = marketingParams(new URLSearchParams(current.toString()));
+  if (path === href(locale, "plan")) {
+    for (const [key, value] of Object.entries(contactTrip(Object.fromEntries(current)))) {
+      if (value) params.set(key, value);
+    }
+  }
+  return <LanguageLink locale={locale} path={alternatePath(path) + (params.size ? `?${params}` : "")} />;
 }
 export function Footer({
   locale,
@@ -123,7 +106,7 @@ export function Footer({
   const en = locale === "en";
   return (
     <>
-      <footer className="site-footer">
+      <footer className="site-footer discover-footer">
         <div className="footer-main">
           <div className="footer-brand">
             <Link href={href(locale)}>
@@ -159,17 +142,20 @@ export function Footer({
               </a>
             </div>
           </div>
-          <nav className="footer-links" aria-label={en ? "Explore" : "Explora"}>
-            <p>{en ? "Explore" : "Explora"}</p>
-            <Link href={href(locale, "destinations")}>
-              {en ? "Destinations" : "Destinos"}
-            </Link>
-            <Link href={`${href(locale)}#experiences`}>
-              {en ? "Mexico Packages" : "Paquetes por México"}
-            </Link>
+          <nav className="footer-links" aria-label={en ? "Regions" : "Regiones"}>
+            <p>{en ? "Destinations" : "Destinos"}</p>
+            {regionIds.map((id) => <Link key={id} href={href(locale, "destinations", id)}>{regions[id].name[locale]}</Link>)}
+            <Link href={href(locale, "destinations")}>{en ? "All destinations" : "Todos los destinos"}</Link>
+          </nav>
+          <nav className="footer-links" aria-label={en ? "Experiences" : "Experiencias"}>
+            <p>{en ? "Experiences" : "Experiencias"}</p>
+            {(["all-inclusive", "private-tours", "adventure", "multi-country"] as const).map((id) => (
+              <Link key={id} href={href(locale, "experiences", id)}>{experiences[id].name[locale]}</Link>
+            ))}
             <Link href={href(locale, "experiences")}>
-              {en ? "Experiences" : "Experiencias"}
+              {en ? "All experiences" : "Todas las experiencias"}
             </Link>
+            <Link href={href(locale, "packages")}>{en ? "Travel packages" : "Paquetes de viaje"}</Link>
             <Link href={href(locale, "tours")}>
               {en ? "Mexico Journeys" : "Circuitos por México"}
             </Link>
@@ -218,24 +204,25 @@ export function Footer({
           >
             <p>{en ? "Let’s talk" : "Hablemos"}</p>
             <Link className="footer-cta" href={href(locale, "plan")}>
-              {en ? "Plan My Mexico Trip" : "Planea mi viaje"}
+              {en ? "Plan Your Trip" : "Planea tu viaje"}
               <ArrowUpRight size={17} />
             </Link>
             <Link href={href(locale, "contact")}>
               {en ? "Contact" : "Contacto"}
             </Link>
             <a href="mailto:info@deviaje.mx">{en ? "Email" : "Correo electrónico"}</a>
+            {whatsappNumber && <a href={`https://wa.me/${whatsappNumber}`} target="_blank" rel="noopener noreferrer">WhatsApp</a>}
             <a href="tel:+528135294738">Monterrey · 81 3529 4738</a>
             <a href="tel:+523334855963">Guadalajara · 33 3485 5963</a>
             <a className="parent-site-link" href="https://deviaje.mx" hrefLang="es-MX">
               {en
-                ? "Looking for trips beyond Mexico? Visit deviaje.mx (Spanish)"
-                : "¿Buscas otros destinos? Visita deviaje.mx"}
+                ? "Visit deviaje.mx (Spanish)"
+                : "Visita deviaje.mx"}
             </a>
           </nav>
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} deviaje.mx · Discover Mexico</span>
+          <span>© {new Date().getFullYear()} Discover by deviaje.mx</span>
           <span>
             <Link href={href(locale, "privacy")}>
               {en ? "Privacy Policy" : "Aviso de privacidad"}
@@ -290,7 +277,7 @@ function WhatsappFloat({
       className={`whatsapp-float ${visible ? "is-visible" : ""}`}
       href={
         number
-          ? `https://wa.me/${number}?text=${encodeURIComponent(locale === "en" ? "Hello! I’m interested in planning a trip to Mexico. Could you help me?" : "Hola, me gustaría planear un viaje por México. ¿Me ayudan?")}`
+          ? `https://wa.me/${number}?text=${encodeURIComponent(locale === "en" ? "Hello! I’m interested in planning a trip with Discover. Could you help me?" : "Hola, me gustaría planear un viaje con Discover. ¿Me ayudan?")}`
           : href(locale, "plan")
       }
       target={number ? "_blank" : undefined}
@@ -300,7 +287,7 @@ function WhatsappFloat({
       <span>
         <small>
           {locale === "en"
-            ? "Planning your Mexico trip?"
+            ? "Planning your trip?"
             : "¿Planeamos tu viaje?"}
         </small>
         {locale === "en" ? "Plan My Trip" : "Escríbenos"}

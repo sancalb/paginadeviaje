@@ -9,9 +9,9 @@ export type TourPackage = {
   gallery: string[];
   destination: Localized;
   destinations: Localized[];
-  airport: "CUN" | "GDL" | "MEX";
-  days: 7;
-  nights: 6;
+  airport: string;
+  days: number;
+  nights: number;
   experienceType: Localized;
   perfectFor: Localized;
   accommodation: Localized;
@@ -47,10 +47,23 @@ export type TourPackage = {
   whatsappMessage: Localized;
   seo: { title: Localized; description: Localized };
   commercialNotice: Localized;
+  quoteEnabled: true;
+} & ({
   publicationStatus: "quote-only";
   price: { verified: false; confirmedUsd: null; validUntil: null };
-  quoteEnabled: true;
-};
+} | {
+  publicationStatus: "published";
+  price: { verified: true; confirmedUsd: number; validUntil: string; source: string };
+});
+
+export function publishedTourPrice(tour: TourPackage, locale: Locale, now = Date.now()) {
+  if (tour.publicationStatus !== "published" || tour.price.verified !== true) return null;
+  const { confirmedUsd, validUntil, source } = tour.price;
+  if (!source.trim() || !Number.isFinite(confirmedUsd) || confirmedUsd <= 0 || !(Date.parse(validUntil) > now)) return null;
+  return new Intl.NumberFormat(locale === "en" ? "en-US" : "es-MX", {
+    style: "currency", currency: "USD", currencyDisplay: "code",
+  }).format(confirmedUsd);
+}
 
 // Source: the complete launch catalog supplied by the user. All services remain proposed.
 export const tourPackages: TourPackage[] = [

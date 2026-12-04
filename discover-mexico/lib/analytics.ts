@@ -1,11 +1,13 @@
-import { destinations, journeys, type Locale } from "../data/content";
+import { journeys, type Locale } from "../data/content";
 import { mexicoExperiences } from "../data/mexico-experiences";
+import { experiences, experienceIds, regionIds, regions } from "../data/discover-catalog";
+import { places } from "../data/discover-places";
 import { tourIdentities, getTourIdentityById } from "../data/tour-identities";
 import { href, sections } from "./routes";
 
 export const GTM_CONTAINER_ID = "GTM-K45KXVZR";
 const siteOrigin = "https://discover.deviaje.mx";
-const destinationIds = new Set(destinations.map((d) => d.slug));
+const destinationIds = new Set(places.map((place) => place.id));
 type Context = {
   language: Locale | null;
   page_path: string;
@@ -39,12 +41,14 @@ function addRoute(locale: Locale, path: string, type: string, title: string, slu
   });
 }
 for (const locale of ["en", "es"] as const) {
-  addRoute(locale, href(locale), "home", "Discover Mexico by deviaje.mx");
+  addRoute(locale, href(locale), "home", "Discover by deviaje.mx");
   for (const key of Object.keys(sections) as (keyof typeof sections)[]) {
-    addRoute(locale, href(locale, key), key, `Discover Mexico · ${sections[key][locale]}`);
+    addRoute(locale, href(locale, key), key, `Discover by deviaje.mx · ${sections[key][locale]}`);
   }
   addRoute(locale, `/${locale}/photo-credits`, "photo_credits", locale === "en" ? "Photo credits" : "Créditos fotográficos");
-  for (const d of destinations) addRoute(locale, href(locale, "destinations", d.slug), "destination", d.name[locale], [d.slug]);
+  for (const id of regionIds) addRoute(locale, href(locale, "destinations", id), "region", regions[id].name[locale]);
+  for (const place of places) addRoute(locale, href(locale, "destinations", place.id), "destination", place.name[locale], [place.id]);
+  for (const id of experienceIds) addRoute(locale, href(locale, "experiences", id), "experience", experiences[id].name[locale]);
   for (const j of journeys) {
     const path = href(locale, "tours", j.slug);
     addRoute(locale, path, "journey", j.name[locale], j.destinations);

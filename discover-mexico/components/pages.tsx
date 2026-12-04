@@ -1,28 +1,30 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { journeys, type Locale } from "../data/content";
 import { href } from "../lib/routes";
 import { Photo, SectionTitle, JourneyCard, FinalCTA } from "./editorial";
 import { DestinationExplorer, TourExplorer } from "./explore";
 import { Reviews } from "./reviews";
-import { Hero } from "./hero";
 import { DestinationShowcase } from "./destination-showcase";
 import { Characters } from "./characters";
 import { Offices as OriginalOffices } from "./branches";
-import { WhyTravel } from "./why-travel";
 import { FeaturedExperiences } from "./featured-experiences";
 import { Experts } from "./experts";
 import { ContactForm } from "./contact-form";
-import { MexicoStories, JourneyWorks } from "./mexico-stories";
+import { MexicoStories } from "./mexico-stories";
+import { CatalogHero, CatalogHomeSections, CatalogPlanning } from "./discover-catalog";
 export function Home({ locale }: { locale: Locale }) {
   const en = locale === "en";
   return (
     <>
-      <Hero locale={locale} />
-      <Reviews locale={locale} />
-      <WhyTravel locale={locale} />
-      <DestinationShowcase locale={locale} />
+      <CatalogHero locale={locale} />
+      <CatalogHomeSections locale={locale} />
       <FeaturedExperiences locale={locale} />
+      <CatalogPlanning locale={locale} />
+      <Reviews locale={locale} />
+      <Experts locale={locale} />
+      <DestinationShowcase locale={locale} />
       <section className="wrap section" id="grupales">
         <SectionTitle
           locale={locale}
@@ -46,8 +48,6 @@ export function Home({ locale }: { locale: Locale }) {
         </p>
       </section>
       <MexicoStories locale={locale} />
-      <Experts locale={locale} />
-      <JourneyWorks locale={locale} />
       <Characters locale={locale} />
       <FinalCTA locale={locale} />
     </>
@@ -107,31 +107,29 @@ export function PlanPage({
   trip: Record<string, unknown>;
 }) {
   return (
-    <section className="wrap section plan-page">
+    <section className="wrap section plan-page discover-plan">
       <div className="plan-intro">
-        <p className="eyebrow">
-          {locale === "en" ? "Tailor-made Mexico" : "México a tu manera"}
-        </p>
         <h1 id="plan-title">
           {locale === "en"
-            ? "Your Mexico.\nYour way."
-            : "Tu México.\nA tu manera."}
+            ? "Plan your trip"
+            : "Planea tu viaje"}
         </h1>
         <p>
           {locale === "en"
             ? "Tell us how to reach you and share anything you have in mind for your trip."
             : "Déjanos tus datos de contacto y cuéntanos qué tienes en mente para tu viaje."}
         </p>
-        <img
-          className="frida-guide"
-          src="/media/frida-cutout.webp"
-          alt="Frida"
-        />
-        <small>
-          {locale === "en"
-            ? "A little curiosity goes a long way."
-            : "La curiosidad te lleva lejos."}
-        </small>
+        <figure className="discover-plan-figure">
+          <Image
+            className="discover-plan-photo"
+            src="/media/latin-america/patagonia.webp"
+            width={1280}
+            height={960}
+            sizes="(max-width: 820px) 85vw, 38vw"
+            alt=""
+          />
+          <figcaption>Torres del Paine, Chile</figcaption>
+        </figure>
       </div>
       <ContactForm locale={locale} titleId="plan-title" trip={trip} />
     </section>
@@ -166,8 +164,8 @@ export function About({ locale }: { locale: Locale }) {
           </h2>
           <p>
             {en
-              ? "Discover Mexico is the Mexico travel division of deviaje.mx, a Mexican travel agency with offices in Monterrey and Guadalajara. Our work starts by listening: who you travel with, what you enjoy and what would make the trip feel like yours."
-              : "Discover Mexico es la división especializada en viajes por México de deviaje.mx, una agencia de viajes mexicana con oficinas en Monterrey y Guadalajara. Empezamos escuchando: con quién viajas, qué disfrutas y qué haría que el viaje se sienta tuyo."}
+              ? "Discover by deviaje.mx designs journeys in Mexico, South America, Central America and the Caribbean. We’re part of deviaje.mx, a Mexican travel agency with offices in Monterrey and Guadalajara. Our work starts by listening to who you’re traveling with and what you want to experience."
+              : "Discover by deviaje.mx diseña viajes por México, Sudamérica, Centroamérica y el Caribe. Somos parte de deviaje.mx, una agencia de viajes mexicana con oficinas en Monterrey y Guadalajara. Empezamos por escuchar con quién viajas y qué te gustaría vivir."}
           </p>
           <p>
             {en
@@ -203,8 +201,8 @@ export function Contact({ locale }: { locale: Locale }) {
             <p className="eyebrow">{en ? "Contact" : "Contacto"}</p>
             <h1 id="contact-title">{en ? "Tell us about your trip" : "Cuéntanos sobre tu viaje"}</h1>
             <p>{en
-              ? "Leave your details and a travel advisor will get in touch to help you plan your trip to Mexico."
-              : "Déjanos tus datos y un asesor se pondrá en contacto para ayudarte a planear tu viaje por México."}</p>
+              ? "Leave your details and a travel advisor will get in touch to help you plan your trip."
+              : "Déjanos tus datos y un asesor se pondrá en contacto para ayudarte a planear tu viaje."}</p>
           </div>
           <ContactForm locale={locale} titleId="contact-title" />
         </div>
@@ -237,7 +235,7 @@ export function Information({
   };
   return (
     <section className="wrap section information">
-      <p className="eyebrow">Discover Mexico</p>
+      <p className="eyebrow">Discover by deviaje.mx</p>
       <h1>{titles[kind]}</h1>
       {kind === "privacy" ? (
         <>

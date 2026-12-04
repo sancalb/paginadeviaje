@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Script from "next/script";
 import type { Locale } from "../data/content";
-import { contactTrip } from "../lib/contact-trip";
+import { contactTrip, contactTripLabels } from "../lib/contact-trip";
 import { href } from "../lib/routes";
 
 export function ContactForm({ locale, titleId, trip }: {
@@ -11,6 +11,7 @@ export function ContactForm({ locale, titleId, trip }: {
 }) {
   const en = locale === "en";
   const selection = contactTrip(trip);
+  const context = contactTripLabels(trip, locale);
   return (
     <>
       <link rel="stylesheet" href="/contact-form.css" precedence="default" />
@@ -21,13 +22,14 @@ export function ContactForm({ locale, titleId, trip }: {
           {Object.entries(selection).map(([name, value]) =>
             value ? <input type="hidden" key={name} name={name} value={value} data-contact-trip /> : null
           )}
+          {context && <p className="discover-trip-context"><strong>{en ? "Trip interest" : "Interés de viaje"}</strong> <span>{context}</span></p>}
           <input type="text" name="website" hidden tabIndex={-1} autoComplete="off" />
           <label className="contact-field">
             {en ? "Full name" : "Nombre completo"}
             <input type="text" name="name" autoComplete="name" maxLength={120} required />
           </label>
           <p className="contact-help" id="contact-method-help">
-            {en ? "Enter an email address or phone number so we can reply." : "Deja un correo o teléfono para que podamos responderte."}
+            {en ? "Leave an email address or a phone number with country code." : "Deja un correo electrónico o un teléfono con código de país."}
           </p>
           <div className="contact-methods">
             <label className="contact-field">
@@ -36,7 +38,7 @@ export function ContactForm({ locale, titleId, trip }: {
             </label>
             <label className="contact-field">
               {en ? "Phone or WhatsApp" : "Teléfono o WhatsApp"}
-              <input type="tel" name="phone" autoComplete="tel" maxLength={32} aria-describedby="contact-method-help" />
+              <input type="tel" name="phone" autoComplete="tel" maxLength={32} aria-describedby="contact-method-help" placeholder="+1 202 555 0123" />
             </label>
           </div>
           <label className="contact-field">

@@ -10,7 +10,7 @@ import {
   Play,
 } from "lucide-react";
 import type { Locale } from "../data/content";
-import { href } from "../lib/routes";
+import { href, planHref } from "../lib/routes";
 
 const scenes = [
   {
@@ -135,9 +135,8 @@ export function Hero({ locale }: { locale: Locale }) {
   }, [paused, hovered, reduced, show]);
   return (
     <section
-      className="hero cinematic-hero"
-      id="inicio"
-      aria-label="Discover Mexico by deviaje.mx"
+      className="hero cinematic-hero discover-mexico-gallery"
+      aria-label={en ? "Mexico photography" : "Fotografías de México"}
       aria-roledescription={en ? "carousel" : "carrusel"}
     >
       <div className="hero-media is-crossfade" ref={media} aria-hidden="true">
@@ -145,30 +144,29 @@ export function Hero({ locale }: { locale: Locale }) {
           className="is-active"
           src="/media/mexico-city.webp"
           alt=""
-          fetchPriority="high"
+          loading="lazy"
         />
-        <img src="/media/mexico-city.webp" alt="" decoding="async" />
+        <img src="/media/mexico-city.webp" alt="" loading="lazy" decoding="async" />
       </div>
       <div className="hero-overlay" aria-hidden="true" />
       <div className="hero-inner">
         <div className="hero-copy reveal">
-          <p className="eyebrow">Discover Mexico by deviaje.mx</p>
-          <h1>
+          <h2>
             {en
               ? "Discover Mexico.\nMake it yours."
               : "Descubre México.\nHazlo tuyo."}
-          </h1>
+          </h2>
           <p className="hero-lede">
             {en
               ? "The places you’ve dreamed of. The Mexico you haven’t met yet. A local team to help bring it all together."
               : "Los lugares que sueñas. El México que aún no conoces. Un equipo local para ayudarte a conectar todo."}
           </p>
           <div className="hero-actions">
-            <Link className="button button-primary" href={href(locale, "plan")}>
+            <Link className="button button-primary" href={planHref(locale, { region: "mexico" })}>
               {en ? "Plan my Mexico trip" : "Planea mi viaje por México"}
               <ArrowUpRight size={19} />
             </Link>
-            <Link className="hero-explore-link" href="#destinos">
+            <Link className="hero-explore-link" href="#mexico-guides">
               {en ? "Find your inspiration" : "Encuentra tu inspiración"}
               <ArrowDown size={18} />
             </Link>

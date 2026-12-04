@@ -55,7 +55,7 @@ document.addEventListener("submit", async (event) => {
   });
 
   const sourceUrl = new URL(window.location.pathname, window.location.origin);
-  for (const name of ["package", "destination", "journey"]) {
+  for (const name of ["package", "destination", "journey", "region", "experience"]) {
     if (trip[name]) sourceUrl.searchParams.set(name, trip[name]);
   }
   fields.disabled = true;
