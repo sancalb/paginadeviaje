@@ -40,7 +40,7 @@ local .env.local file. Never put credentials in NEXT_PUBLIC variables.
 | NODE_ENV | production |
 | SITE_URL | https://discover.deviaje.mx |
 | APP_ORIGIN | The exact https://...onrender.com URL assigned to the new service |
-| WHATSAPP_NUMBER | 528135294738 |
+| WHATSAPP_NUMBER | 528117803429 |
 | INQUIRIES_MODE | development |
 | GOOGLE_REVIEWS_CONFIG_PATH | ./data/google-reviews-branches.json |
 | GOOGLE_REVIEWS_SERVICE_URL | https://www.deviaje.mx/api/google-reviews |

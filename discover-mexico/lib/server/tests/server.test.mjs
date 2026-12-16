@@ -27,7 +27,7 @@ test('many review images do not discard the actual review; inherited country key
 const origin = "http://localhost:4191";
 const env = {
   INQUIRIES_MODE: "development",
-  WHATSAPP_NUMBER: "528135294738",
+  WHATSAPP_NUMBER: "528117803429",
   APP_ORIGIN: origin,
 };
 const body = (updates = {}) => ({
@@ -99,7 +99,7 @@ test("development returns only truthful handoff and no provider call", async () 
   assert.equal(value.mode, "development");
   const url = new URL(value.whatsappUrl);
   assert.equal(url.host, "wa.me");
-  assert.equal(url.pathname, "/528135294738");
+  assert.equal(url.pathname, "/528117803429");
   const message = url.searchParams.get("text");
   for (const safe of [
     "mexico-city",

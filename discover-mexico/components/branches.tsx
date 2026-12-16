@@ -10,9 +10,9 @@ const branches = [
     image: "/media/mty.avif",
     address:
       "Blvd. Puerta del Sol 1013, Colinas de San Jemo 3er Sector, Monterrey, N.L.",
-    whatsapp: "https://wa.me/528135294738",
-    phone: "81 3529 4738",
-    tel: "+528135294738",
+    whatsapp: "https://wa.me/528117803429",
+    phone: "81 1780 3429",
+    tel: "+528117803429",
     maps: "https://share.google/tX8O89KmEiMsLPtea",
     lat: 25.6934103,
     lng: -100.3696098,

@@ -212,7 +212,7 @@ export function Footer({
             </Link>
             <a href="mailto:info@deviaje.mx">{en ? "Email" : "Correo electrónico"}</a>
             {whatsappNumber && <a href={`https://wa.me/${whatsappNumber}`} target="_blank" rel="noopener noreferrer">WhatsApp</a>}
-            <a href="tel:+528135294738">Monterrey · 81 3529 4738</a>
+            <a href="tel:+528117803429">Monterrey · 81 1780 3429</a>
             <a href="tel:+523334855963">Guadalajara · 33 3485 5963</a>
             <a className="parent-site-link" href="https://deviaje.mx" hrefLang="es-MX">
               {en

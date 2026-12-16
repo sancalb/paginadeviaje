@@ -123,14 +123,14 @@ test("email, Instagram, Facebook and WhatsApp clicks retain neither contact valu
   client.linkActivated(`mailto:${canaries[1]}?subject=${canaries[3]}`, "other");
   client.linkActivated(`https://www.instagram.com/${canaries[0]}`, "other");
   client.linkActivated(`https://www.facebook.com/${canaries[0]}`, "other");
-  client.linkActivated(`https://wa.me/528135294738?text=${canaries[3]}`, "office");
+  client.linkActivated(`https://wa.me/528117803429?text=${canaries[3]}`, "office");
   client.linkActivated("https://instagram.com.unrelated.test/", "other");
   client.linkActivated("mailto:", "other");
   assert.deepEqual(events.map(event => event.event), [
     "email_click", "instagram_click", "facebook_click", "whatsapp_click",
   ]);
   assert.ok(events.every(event => event.lead_transaction_id === null));
-  assertEvents(events, ["528135294738"]);
+  assertEvents(events, ["528117803429"]);
 });
 
 test("a delayed receipt keeps the form's original page and language after navigation", () => {
@@ -306,7 +306,7 @@ test("planner package changes on the same path are distinct page contexts", () =
 test("WhatsApp activation emits only office and placement, not phone, text or target URL", () => {
   const { client, events } = clientAt(`/es?${privateQuery}`);
   const cases = [
-    ["528135294738", "floating", "monterrey"],
+    ["528117803429", "floating", "monterrey"],
     ["523334855963", "office", "guadalajara"],
     [canaries[2], "planner_result", null],
   ];

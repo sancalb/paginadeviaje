@@ -1,3 +1,4 @@
+import { resolveWhatsAppNumber } from "../lib/whatsapp-number";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -164,7 +165,7 @@ export async function TourPackagePage({
     const photo = gallery.find((image) => image.src === src);
     return photo ? [photo] : [];
   });
-  const whatsappNumber = process.env.WHATSAPP_NUMBER || "";
+  const whatsappNumber = resolveWhatsAppNumber(process.env.WHATSAPP_NUMBER);
   const whatsapp = /^\+?[1-9]\d{6,14}$/.test(whatsappNumber)
     ? `https://wa.me/${whatsappNumber.replace(/^\+/, "")}?text=${encodeURIComponent(t(tour.whatsappMessage, locale))}`
     : href(locale, "contact");

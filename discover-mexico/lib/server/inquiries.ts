@@ -1,3 +1,4 @@
+import { resolveWhatsAppNumber } from "../whatsapp-number";
 import { createHmac, randomBytes, randomUUID } from "node:crypto";
 import { z } from "zod";
 import { ApiError, checkOrigin, failure, json, readJson } from "./http";
@@ -119,7 +120,7 @@ export function createInquiryHandler(
         return json(previous.data);
       }
       if (responses.size >= 10000) throw new ApiError(429, "RATE_LIMITED");
-      const number = env.WHATSAPP_NUMBER || "";
+      const number = resolveWhatsAppNumber(env.WHATSAPP_NUMBER);
       if (!/^\+?[1-9]\d{6,14}$/.test(number))
         throw new ApiError(503, "WHATSAPP_NOT_CONFIGURED");
       const whatsappUrl = `https://wa.me/${number.replace(/^\+/, "")}?text=${encodeURIComponent(travelContext(inquiry, requestId))}`;

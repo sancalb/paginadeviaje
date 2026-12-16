@@ -1,8 +1,11 @@
+import { resolveWhatsAppNumber } from "../../lib/whatsapp-number";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Header, Footer, RevealObserver } from "../../components/shell";
 import { DiscoverMeasurement } from "../../components/measurement";
 import { GTM_CONTAINER_ID } from "../../lib/analytics";
+const whatsappPattern = /^\+?[1-9]\d{6,14}$/;
+
 export default async function LocaleLayout({
   children,
   params,
@@ -12,6 +15,7 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
   if (locale !== "en" && locale !== "es") notFound();
+  const whatsappNumber = resolveWhatsAppNumber(process.env.WHATSAPP_NUMBER);
   return (
     <html lang={locale}>
       <body>
@@ -36,11 +40,7 @@ export default async function LocaleLayout({
         </aside>
         <Footer
           locale={locale}
-          whatsappNumber={
-            /^\+?[1-9]\d{6,14}$/.test(process.env.WHATSAPP_NUMBER || "")
-              ? process.env.WHATSAPP_NUMBER!.replace(/^\+/, "")
-              : undefined
-          }
+          whatsappNumber={whatsappPattern.test(whatsappNumber) ? whatsappNumber.replace(/^\+/, "") : undefined}
         />
       </body>
     </html>

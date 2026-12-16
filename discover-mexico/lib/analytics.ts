@@ -175,7 +175,7 @@ export function createAnalyticsClient(options: {
         if (target.protocol === "https:" && target.hostname === "wa.me" &&
           !target.username && !target.password && /^\/\d{7,15}\/?$/.test(target.pathname)) {
           const number = target.pathname.replace(/\D/g, "");
-          const office = number === "528135294738" ? "monterrey" : number === "523334855963" ? "guadalajara" : null;
+          const office = number === "528117803429" ? "monterrey" : number === "523334855963" ? "guadalajara" : null;
           emit("whatsapp_click", context, { interaction_location: placement, office });
           return;
         }

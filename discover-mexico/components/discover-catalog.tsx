@@ -27,6 +27,7 @@ export function CatalogHero({ locale }: { locale: Locale }) {
     "@context": "https://schema.org", "@type": "TravelAgency",
     name: "Discover by deviaje.mx", url: siteUrl(),
     logo: `${siteUrl()}/media/logo-black.png`,
+    telephone: "+528117803429",
     areaServed: regionIds.map((id) => regions[id].name.en),
   };
   return (
