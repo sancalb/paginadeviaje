@@ -212,3 +212,54 @@
 @media (max-width: 620px) {
   .work-role-page .work-application-fields { grid-template-columns: 1fr; }
 }
+
+.work-role-page .work-example {
+  margin-bottom: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1.15rem, 4vw, 2.5rem);
+  color: var(--white);
+  border-radius: 24px;
+  background: linear-gradient(120deg, rgba(6, 27, 47, .98), rgba(6, 27, 47, .8)),
+    var(--navy) var(--work-hero-image) center / cover;
+}
+
+.work-example .eyebrow { color: var(--yellow); }
+
+.work-example h2 {
+  margin: 0;
+  font-size: clamp(1.65rem, 3.4vw, 2.9rem);
+  line-height: 1.1;
+}
+
+.work-example p:last-child { max-width: 64ch; margin-bottom: 0; }
+
+.work-page .work-next-steps .work-options {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 1rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: application-step;
+}
+
+.work-next-steps li {
+  border-top: 4px solid var(--yellow);
+  counter-increment: application-step;
+}
+
+.work-next-steps li::before {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  margin-bottom: .7rem;
+  border-radius: 50%;
+  color: var(--navy);
+  background: var(--yellow);
+  font-weight: 800;
+  content: counter(application-step);
+}
+
+.work-next-steps li p { margin-bottom: 0; }
+
+@media (max-width: 850px) {
+  .work-page .work-next-steps .work-options { grid-template-columns: 1fr; }
+}
