@@ -15,7 +15,8 @@ const allowedPublicPath = /^public[/\\]/;
 const allowedDataPath = /^data[/\\].+\.json$/;
 const contactAssets = new Set(["/contact-form.css", "/contact-form.js"]);
 const postContact = createContactHandler({ site: "deviaje" });
-const quoteIntegrationPages = new Map([
+const staticPageRoutes = new Map([
+  ["cuentas", "public/cuentas/index.html"],
   ["va-cotizaciones", "public/va-cotizaciones/index.html"],
   ["va-cotizaciones/aviso-de-privacidad", "public/va-cotizaciones/aviso-de-privacidad.html"],
   ["va-cotizaciones/terminos-de-uso", "public/va-cotizaciones/terminos-de-uso.html"],
@@ -52,8 +53,8 @@ function resolveRequestPath(url) {
     return join(root, "discover-mexico", "public", requestUrl.pathname.slice(1));
   }
   const cleanPath = decodeURIComponent(requestUrl.pathname).replace(/^\/+/, "");
-  const quoteIntegrationPage = quoteIntegrationPages.get(cleanPath.replace(/\/$/, ""));
-  const normalized = normalize(quoteIntegrationPage || cleanPath || "index.html");
+  const staticPage = staticPageRoutes.get(cleanPath.replace(/\/$/, ""));
+  const normalized = normalize(staticPage || cleanPath || "index.html");
   const resolved = resolve(root, normalized);
 
   if (!isWithinRoot(resolved)) {
