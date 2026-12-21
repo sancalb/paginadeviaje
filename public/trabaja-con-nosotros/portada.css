@@ -1,44 +1,44 @@
-.work-page .work-overview .work-hero {
+.work-page .work-landing .work-hero {
   background: linear-gradient(90deg, rgba(6, 27, 47, .97), rgba(6, 27, 47, .79) 48%, rgba(6, 27, 47, .46)),
-    var(--navy) url("/public/assets/photos/hero-japan.avif") center 55% / cover;
+    var(--navy) var(--work-hero-image, url("/public/assets/photos/hero-japan.avif")) center 55% / cover;
 }
 
-.work-overview .work-hero-copy { min-width: 0; }
+.work-landing .work-hero-copy { min-width: 0; }
 
-.work-page .work-overview .work-hero h1 {
+.work-page .work-landing .work-hero h1 {
   color: var(--white);
   font-size: clamp(2.65rem, 6.1vw, 5.7rem);
   letter-spacing: -.045em;
 }
 
-.work-overview .work-hero h1 span { color: var(--yellow); }
-.work-overview .work-hero .eyebrow { color: var(--yellow); }
+.work-landing .work-hero h1 span { color: var(--yellow); }
+.work-landing .work-hero .eyebrow { color: var(--yellow); }
 
-.work-page .work-overview .work-hero .work-hero-copy > p:last-of-type {
+.work-page .work-landing .work-hero .work-hero-copy > p:last-of-type {
   color: var(--white);
 }
 
-.work-overview .work-hero-actions .button { border: 1px solid transparent; }
+.work-landing .work-hero-actions .button { border: 1px solid transparent; }
 
-.work-overview .work-hero-actions .button + .button {
+.work-landing .work-hero-actions .button + .button {
   color: var(--white);
   background: var(--navy);
   border-color: rgba(255, 255, 255, .65);
 }
 
-.work-overview .work-hero-actions .button + .button:hover {
+.work-landing .work-hero-actions .button + .button:hover {
   background: var(--navy-soft);
   border-color: var(--white);
 }
 
-.work-page .work-overview .work-hero-art {
+.work-page .work-landing .work-hero-art {
   min-height: clamp(310px, 37vw, 520px);
   background: transparent;
   box-shadow: none;
 }
 
-.work-page .work-overview .work-hero-art::after { display: none; }
-.work-overview .work-hero-photo { display: none; }
+.work-page .work-landing .work-hero-art::after { display: none; }
+.work-landing .work-hero-photo { display: none; }
 
 .work-page .work-overview .work-detail > h2 {
   color: var(--navy);
@@ -105,11 +105,11 @@
 .work-resources .work-resource-links .button { gap: .55rem; }
 
 @media (max-width: 760px) {
-  .work-page .work-overview .work-hero-copy {
+  .work-page .work-landing .work-hero-copy {
     padding-top: 6.25rem;
     padding-bottom: 1.4rem;
     background: linear-gradient(128deg, rgba(6, 27, 47, .98), rgba(6, 27, 47, .84)),
-      var(--navy) url("/public/assets/photos/hero-japan.avif") center / cover;
+      var(--navy) var(--work-hero-image, url("/public/assets/photos/hero-japan.avif")) center / cover;
   }
 
   .work-page .work-overview .work-hero-art {
@@ -120,4 +120,95 @@
   .work-overview .work-hero-photo { display: block; }
   .work-page .work-overview .work-hero-art::after { display: block; }
   .work-page .work-overview .work-resources { margin-bottom: 0; }
+}
+
+.work-role-sales { --work-hero-image: url("/public/assets/photos/hero-rome.avif"); }
+.work-role-affiliate { --work-hero-image: url("/public/assets/photos/hero-caribbean.avif"); }
+
+.work-landing .work-hero .eyebrow a { color: var(--yellow); }
+
+.work-page .work-role-page .work-detail > h2,
+.work-role-page .work-application h2 {
+  font-size: clamp(1.85rem, 4vw, 3.25rem);
+  line-height: 1.06;
+  letter-spacing: -.035em;
+}
+
+.work-role-page .work-application {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  padding: clamp(1rem, 4vw, 2.5rem);
+  border-radius: 28px;
+  color: var(--white);
+  background: linear-gradient(122deg, rgba(6, 27, 47, .97), rgba(6, 27, 47, .88)),
+    var(--navy) var(--work-hero-image) center / cover;
+}
+
+.work-role-page .work-application h2 { margin: 0; color: var(--yellow); }
+
+.work-role-page .work-attachments {
+  margin-bottom: 0;
+  color: var(--navy);
+  background: var(--cream);
+}
+
+.work-role-page .work-application-form {
+  min-width: 0;
+  width: 100%;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border-radius: 20px;
+  color: var(--navy);
+  background: var(--paper);
+  box-shadow: var(--soft-shadow);
+}
+
+.work-role-page .work-application-form :is(input, select, textarea) {
+  min-height: 48px;
+  border: 1px solid var(--muted);
+  border-radius: 12px;
+  color: var(--navy);
+  background: var(--white);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.work-role-page .work-application-form select { padding-inline: 12px; }
+
+.work-role-page #application-handoff {
+  margin: .85rem 0;
+  color: var(--navy-soft);
+  font-size: .9rem;
+}
+
+.work-role-page .work-application-form .button {
+  min-height: 52px;
+  gap: .55rem;
+}
+
+@media (max-width: 850px) {
+  .work-role-page .work-application { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .work-page .work-role-page .work-hero {
+    gap: 1rem;
+    padding-top: 6.25rem;
+    padding-bottom: 1.25rem;
+  }
+
+  .work-page .work-role-page .work-hero-copy { padding: 0; background: transparent; }
+
+  .work-page .work-role-page .work-hero-art {
+    min-height: clamp(220px, 60vw, 345px);
+  }
+
+  .work-role-page .work-hero-copy > .button,
+  .work-role-page .work-application-form .button { width: 100%; }
+}
+
+@media (max-width: 620px) {
+  .work-role-page .work-application-fields { grid-template-columns: 1fr; }
 }

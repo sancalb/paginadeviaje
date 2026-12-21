@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/public/cuentas/cuentas.css">
   <link rel="stylesheet" href="/contact-form.css">
+  <link rel="stylesheet" href="/public/trabaja-con-nosotros/portada.css">
   <script src="/public/trabaja-con-nosotros/menu.js" defer></script>
   <script src="/public/trabaja-con-nosotros/postulacion.js" defer></script>
   <title>Afiliado independiente | deviaje.mx</title>
@@ -40,11 +41,11 @@
         <a class="nav-cta" href="/#contacto">Contacto</a>
       </nav>
     </header>
-  <main class="wrap">
+  <main class="wrap work-landing work-role-page work-role-affiliate">
     <section class="intro work-hero" aria-labelledby="work-title">
       <div class="work-hero-copy">
         <p class="eyebrow"><a href="/trabaja-con-nosotros">← Trabaja con nosotros</a></p>
-        <h1 id="work-title">Afiliado independiente</h1>
+        <h1 id="work-title">Afiliado <span>independiente</span></h1>
         <p>Tú eliges cuándo dedicarle tiempo y cómo llegar a tus clientes. Comparte viajes con tus contactos o tu comunidad y envía a deviaje.mx las solicitudes de las personas interesadas en cotizar.</p>
         <a class="button button-primary" href="#postulacion">Postúlate ahora <span aria-hidden="true">↓</span></a>
       </div>
@@ -62,9 +63,11 @@
       <article class="work-option"><h3>Consulta cómo se generan tus ingresos</h3><p>Antes de empezar, pregunta a la agencia qué ventas cuentan, cómo se registran y cómo y cuándo se realizan los pagos.</p></article>
       </div>
     </section>
-    <section class="work-option work-application" id="postulacion" aria-labelledby="work-contact-title">
+    <section class="work-application" id="postulacion" aria-labelledby="work-contact-title">
+      <div class="work-application-intro">
       <h2 id="work-contact-title">Postúlate como afiliado independiente</h2>
       <p>Cuéntanos cómo te gustaría vender viajes en tu tiempo libre y qué canales usarías para llegar a tus clientes.</p>
+      </div>
       <form class="work-application-form" method="post" data-application-role="Afiliado independiente" aria-describedby="application-handoff">
         <div class="work-application-fields">
           <label class="contact-field">Nombre completo
@@ -88,7 +91,7 @@
           </label>
         </div>
         <p id="application-handoff">Al continuar se abrirá WhatsApp con tu mensaje listo. Revísalo y pulsa Enviar en el chat.</p>
-        <button class="button button-primary" type="submit" disabled>Continuar en WhatsApp</button>
+        <button class="button button-primary" type="submit" disabled><img src="/public/assets/icons/whatsapp.svg" alt="" width="21" height="21"> Continuar en WhatsApp</button>
         <noscript><p>Activa JavaScript para preparar tu postulación o escribe al WhatsApp de tu sucursal desde el pie de página.</p></noscript>
       </form>
     </section>

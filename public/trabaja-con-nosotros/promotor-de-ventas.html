@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/public/cuentas/cuentas.css">
   <link rel="stylesheet" href="/contact-form.css">
+  <link rel="stylesheet" href="/public/trabaja-con-nosotros/portada.css">
   <script src="/public/trabaja-con-nosotros/menu.js" defer></script>
   <script src="/public/trabaja-con-nosotros/postulacion.js" defer></script>
   <title>Promotor de ventas | deviaje.mx</title>
@@ -40,11 +41,11 @@
         <a class="nav-cta" href="/#contacto">Contacto</a>
       </nav>
     </header>
-  <main class="wrap">
+  <main class="wrap work-landing work-role-page work-role-sales">
     <section class="intro work-hero" aria-labelledby="work-title">
       <div class="work-hero-copy">
         <p class="eyebrow"><a href="/trabaja-con-nosotros">← Trabaja con nosotros</a></p>
-        <h1 id="work-title">Promotor de ventas</h1>
+        <h1 id="work-title">Promotor de <span>ventas</span></h1>
         <p>Acompaña a tus clientes desde la primera conversación hasta la decisión de compra. Conoce lo que buscan, presenta opciones de viaje y mantén el contacto para resolver dudas y concretar ventas.</p>
         <a class="button button-primary" href="#postulacion">Postúlate ahora <span aria-hidden="true">↓</span></a>
       </div>
@@ -62,7 +63,8 @@
       <article class="work-option"><h3>Construir una cartera de clientes</h3><p>Organiza tus contactos y sus intereses para mantener la relación y detectar nuevas oportunidades de viaje.</p></article>
       </div>
     </section>
-    <section class="work-option work-application" id="postulacion" aria-labelledby="work-contact-title">
+    <section class="work-application" id="postulacion" aria-labelledby="work-contact-title">
+      <div class="work-application-intro">
       <h2 id="work-contact-title">Postúlate como promotor de ventas</h2>
       <p>Cuéntanos sobre tu experiencia en ventas, atención a clientes o turismo.</p>
         <div class="work-attachments">
@@ -70,6 +72,7 @@
           <p>Adjunta tu CV en WhatsApp al enviar tu postulación.</p>
           <p>Para fortalecer tu postulación, puedes adjuntar un video breve en el que cuentes cuál es tu destino favorito, por qué recomendarías visitarlo y cómo armarías un paquete de viaje para ese destino.</p>
         </div>
+      </div>
       <form class="work-application-form" method="post" data-application-role="Promotor de ventas" aria-describedby="application-handoff">
         <div class="work-application-fields">
           <label class="contact-field">Nombre completo
@@ -93,7 +96,7 @@
           </label>
         </div>
         <p id="application-handoff">Al continuar se abrirá WhatsApp con tu mensaje listo. Revísalo y pulsa Enviar en el chat.</p>
-        <button class="button button-primary" type="submit" disabled>Continuar en WhatsApp</button>
+        <button class="button button-primary" type="submit" disabled><img src="/public/assets/icons/whatsapp.svg" alt="" width="21" height="21"> Continuar en WhatsApp</button>
         <noscript><p>Activa JavaScript para preparar tu postulación o escribe al WhatsApp de tu sucursal desde el pie de página.</p></noscript>
       </form>
     </section>
