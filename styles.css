@@ -5669,3 +5669,22 @@ a {
   .work-page .work-hero { grid-template-columns: 1fr; }
   .work-page .work-hero-art { min-height: clamp(205px, 60vw, 350px); }
 }
+
+.work-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+.work-hero-actions .button {
+  justify-content: space-between;
+  min-height: 52px;
+  gap: .75rem;
+}
+
+.work-page .work-overview-options .work-option { border-top: 4px solid var(--yellow); }
+
+@media (max-width: 760px) {
+  .work-hero-actions { flex-direction: column; }
+  .work-hero-actions .button { width: 100%; }
+}
