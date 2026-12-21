@@ -5715,3 +5715,26 @@ a {
 @media (max-width: 850px) {
   .work-overview-options .button { width: 100%; }
 }
+
+@media (max-width: 760px) {
+  .work-overview {
+    display: grid;
+    grid-template-areas: "intro" "comparison" "characters";
+    gap: 1.25rem;
+    padding-bottom: 2rem;
+  }
+
+  .work-page .work-overview .work-hero { display: contents; }
+
+  .work-overview .work-hero-copy {
+    grid-area: intro;
+    margin-inline: -5vw;
+    padding: 6rem 5vw 1.25rem;
+    background: var(--cream);
+  }
+
+  .work-overview .work-detail { grid-area: comparison; }
+  .work-page .work-overview .work-detail > h2 { margin-top: 0; }
+  .work-page .work-overview .work-overview-options { margin-bottom: 0; }
+  .work-overview .work-hero-art { grid-area: characters; }
+}
