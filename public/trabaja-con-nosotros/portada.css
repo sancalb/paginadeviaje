@@ -1,0 +1,123 @@
+.work-page .work-overview .work-hero {
+  background: linear-gradient(90deg, rgba(6, 27, 47, .97), rgba(6, 27, 47, .79) 48%, rgba(6, 27, 47, .46)),
+    var(--navy) url("/public/assets/photos/hero-japan.avif") center 55% / cover;
+}
+
+.work-overview .work-hero-copy { min-width: 0; }
+
+.work-page .work-overview .work-hero h1 {
+  color: var(--white);
+  font-size: clamp(2.65rem, 6.1vw, 5.7rem);
+  letter-spacing: -.045em;
+}
+
+.work-overview .work-hero h1 span { color: var(--yellow); }
+.work-overview .work-hero .eyebrow { color: var(--yellow); }
+
+.work-page .work-overview .work-hero .work-hero-copy > p:last-of-type {
+  color: var(--white);
+}
+
+.work-overview .work-hero-actions .button { border: 1px solid transparent; }
+
+.work-overview .work-hero-actions .button + .button {
+  color: var(--white);
+  background: var(--navy);
+  border-color: rgba(255, 255, 255, .65);
+}
+
+.work-overview .work-hero-actions .button + .button:hover {
+  background: var(--navy-soft);
+  border-color: var(--white);
+}
+
+.work-page .work-overview .work-hero-art {
+  min-height: clamp(310px, 37vw, 520px);
+  background: transparent;
+  box-shadow: none;
+}
+
+.work-page .work-overview .work-hero-art::after { display: none; }
+.work-overview .work-hero-photo { display: none; }
+
+.work-page .work-overview .work-detail > h2 {
+  color: var(--navy);
+  font-size: clamp(1.85rem, 4vw, 3.6rem);
+  line-height: 1.06;
+}
+
+.work-overview .work-role {
+  gap: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.work-role-heading {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 105px;
+  overflow: hidden;
+  padding: 1rem min(31%, 120px) 1rem clamp(1rem, 3vw, 2rem);
+  background: var(--cream);
+}
+
+.work-role + .work-role .work-role-heading {
+  background: var(--navy);
+}
+
+.work-role + .work-role .work-role-heading h3 { color: var(--white); }
+
+.work-role-heading img {
+  position: absolute;
+  right: .75rem;
+  bottom: 0;
+  width: min(31%, 120px);
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.work-role .work-comparison {
+  width: auto;
+  align-self: stretch;
+  margin: .25rem clamp(1rem, 3vw, 2rem) 1rem;
+}
+
+.work-role > .button {
+  width: auto;
+  align-self: stretch;
+  margin: auto clamp(1rem, 3vw, 2rem) clamp(1rem, 3vw, 1.6rem);
+  justify-content: space-between;
+}
+
+.work-page .work-overview .work-resources {
+  margin-bottom: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1rem, 4vw, 2.5rem);
+  border-radius: 28px;
+  background: linear-gradient(115deg, rgba(6, 27, 47, .97), rgba(6, 27, 47, .85)),
+    var(--navy) url("/public/assets/photos/hero-caribbean.avif") center / cover;
+}
+
+.work-page .work-overview .work-resources > h2 { margin-top: 0; color: var(--white); }
+.work-resources .work-option { border-top: 4px solid var(--yellow); }
+.work-resources .work-resource-links .button { gap: .55rem; }
+
+@media (max-width: 760px) {
+  .work-page .work-overview .work-hero-copy {
+    padding-top: 6.25rem;
+    padding-bottom: 1.4rem;
+    background: linear-gradient(128deg, rgba(6, 27, 47, .98), rgba(6, 27, 47, .84)),
+      var(--navy) url("/public/assets/photos/hero-japan.avif") center / cover;
+  }
+
+  .work-page .work-overview .work-hero-art {
+    min-height: clamp(220px, 65vw, 420px);
+    background: var(--navy);
+  }
+
+  .work-overview .work-hero-photo { display: block; }
+  .work-page .work-overview .work-hero-art::after { display: block; }
+  .work-page .work-overview .work-resources { margin-bottom: 0; }
+}
