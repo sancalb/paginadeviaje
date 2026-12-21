@@ -5688,3 +5688,30 @@ a {
   .work-hero-actions { flex-direction: column; }
   .work-hero-actions .button { width: 100%; }
 }
+
+.work-page .work-detail > .work-overview-options { margin-top: 1rem; }
+
+.work-comparison {
+  width: 100%;
+  margin: .85rem 0 1.25rem;
+}
+
+.work-comparison > div {
+  padding-block: .65rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.work-comparison dt {
+  color: var(--navy);
+  font-size: .88rem;
+  font-weight: 800;
+}
+
+.work-comparison dd {
+  margin: .18rem 0 0;
+  color: var(--navy-soft);
+}
+
+@media (max-width: 850px) {
+  .work-overview-options .button { width: 100%; }
+}
