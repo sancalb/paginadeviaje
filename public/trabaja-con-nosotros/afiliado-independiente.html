@@ -9,7 +9,9 @@
   <link rel="icon" href="/public/assets/brand/mark-orange.png">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/public/cuentas/cuentas.css">
+  <link rel="stylesheet" href="/contact-form.css">
   <script src="/public/trabaja-con-nosotros/menu.js" defer></script>
+  <script src="/public/trabaja-con-nosotros/postulacion.js" defer></script>
   <title>Afiliado independiente | deviaje.mx</title>
 </head>
 <body class="accounts-page work-page">
@@ -42,25 +44,45 @@
     <section class="intro" aria-labelledby="work-title">
       <p class="eyebrow"><a href="/trabaja-con-nosotros">← Trabaja con nosotros</a></p>
       <h1 id="work-title">Afiliado independiente</h1>
-      <p>Comparte opciones de viaje con tus contactos o tu comunidad y conecta a quienes quieran cotizar con deviaje.mx. Puedes hacerlo en tu tiempo libre, aprovechando los canales donde ya tienes contacto con tu audiencia.</p>
+      <p>Tú eliges cuándo dedicarle tiempo y cómo llegar a tus clientes. Comparte viajes con tus contactos o tu comunidad y envía a deviaje.mx las solicitudes de las personas interesadas en cotizar.</p>
     </section>
     <section class="work-detail" aria-labelledby="role-details">
       <h2 id="role-details">Cómo puedes empezar</h2>
       <div class="work-options work-steps">
       <article class="work-option"><h3>Comparte viajes con tu comunidad</h3><p>Habla de opciones de viaje con tus contactos o compártelas en tus redes y otros canales propios, según lo que le interese a tu audiencia.</p></article>
-      <article class="work-option"><h3>Conecta a quienes quieran cotizar</h3><p>Cuando alguien se interese, ponte en contacto con la agencia para acordar cómo dar seguimiento a esa oportunidad.</p></article>
+      <article class="work-option"><h3>Envía solicitudes de viaje</h3><p>Cuando alguien quiera cotizar, comparte con la agencia su solicitud con su autorización. Incluye el destino, las fechas y cuántas personas viajan para que podamos darle seguimiento.</p></article>
       <article class="work-option"><h3>Consulta cómo se generan tus ingresos</h3><p>Antes de empezar, pregunta a la agencia qué ventas cuentan, cómo se registran y cómo y cuándo se realizan los pagos.</p></article>
       </div>
     </section>
-    <section class="verification work-contact" aria-labelledby="work-contact-title">
-      <div>
-        <h2 id="work-contact-title">Platiquemos por WhatsApp</h2>
-        <p>Cuéntanos cómo te gustaría vender viajes en tu tiempo libre y qué canales usarías para llegar a tus clientes.</p>
-        <div class="accounts-whatsapp" aria-label="Consulta sobre afiliado independiente">
-          <a class="button button-secondary" href="https://wa.me/528117803429?text=Hola%20deviaje%2C%20me%20interesa%20conocer%20el%20esquema%20de%20afiliado%20independiente.%20%C2%BFMe%20pueden%20compartir%20los%20detalles%3F">WhatsApp Monterrey</a>
-          <a class="button button-secondary" href="https://wa.me/523334855963?text=Hola%20deviaje%2C%20me%20interesa%20conocer%20el%20esquema%20de%20afiliado%20independiente.%20%C2%BFMe%20pueden%20compartir%20los%20detalles%3F">WhatsApp Guadalajara</a>
+    <section class="work-option work-application" id="postulacion" aria-labelledby="work-contact-title">
+      <h2 id="work-contact-title">Postúlate como afiliado independiente</h2>
+      <p>Cuéntanos cómo te gustaría vender viajes en tu tiempo libre y qué canales usarías para llegar a tus clientes.</p>
+      <form class="work-application-form" method="post" data-application-role="Afiliado independiente" aria-describedby="application-handoff">
+        <div class="work-application-fields">
+          <label class="contact-field">Nombre completo
+            <input name="nombre" autocomplete="name" maxlength="120" required>
+          </label>
+          <label class="contact-field">Ciudad
+            <input name="ciudad" autocomplete="address-level2" maxlength="100" required>
+          </label>
+          <label class="contact-field">Teléfono
+            <input name="telefono" type="tel" autocomplete="tel" maxlength="32" required>
+          </label>
+          <label class="contact-field">Sucursal a la que quieres enviar tu postulación
+            <select name="sucursal" required>
+              <option value="">Elige una sucursal</option>
+              <option value="monterrey">Monterrey</option>
+              <option value="guadalajara">Guadalajara</option>
+            </select>
+          </label>
+          <label class="contact-field work-experience">Experiencia
+            <textarea name="experiencia" rows="4" maxlength="700" required></textarea>
+          </label>
         </div>
-      </div>
+        <p id="application-handoff">Al continuar se abrirá WhatsApp con tu mensaje listo. Revísalo y pulsa Enviar en el chat.</p>
+        <button class="button button-primary" type="submit" disabled>Continuar en WhatsApp</button>
+        <noscript><p>Activa JavaScript para preparar tu postulación o escribe al WhatsApp de tu sucursal desde el pie de página.</p></noscript>
+      </form>
     </section>
   </main>
     <footer class="site-footer">

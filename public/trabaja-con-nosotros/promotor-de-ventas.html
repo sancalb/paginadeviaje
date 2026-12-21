@@ -9,7 +9,9 @@
   <link rel="icon" href="/public/assets/brand/mark-orange.png">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/public/cuentas/cuentas.css">
+  <link rel="stylesheet" href="/contact-form.css">
   <script src="/public/trabaja-con-nosotros/menu.js" defer></script>
+  <script src="/public/trabaja-con-nosotros/postulacion.js" defer></script>
   <title>Promotor de ventas | deviaje.mx</title>
 </head>
 <body class="accounts-page work-page">
@@ -52,15 +54,40 @@
       <article class="work-option"><h3>Construir una cartera de clientes</h3><p>Organiza tus contactos y sus intereses para mantener la relación y detectar nuevas oportunidades de viaje.</p></article>
       </div>
     </section>
-    <section class="verification work-contact" aria-labelledby="work-contact-title">
-      <div>
-        <h2 id="work-contact-title">Platiquemos por WhatsApp</h2>
-        <p>Cuéntanos qué experiencia tienes en atención a clientes, ventas o turismo y cómo te gustaría desarrollar tu cartera.</p>
-        <div class="accounts-whatsapp" aria-label="Consulta sobre promotor de ventas">
-          <a class="button button-secondary" href="https://wa.me/528117803429?text=Hola%20deviaje%2C%20me%20interesa%20conocer%20el%20esquema%20de%20promotor%20de%20ventas.%20%C2%BFMe%20pueden%20compartir%20los%20detalles%3F">WhatsApp Monterrey</a>
-          <a class="button button-secondary" href="https://wa.me/523334855963?text=Hola%20deviaje%2C%20me%20interesa%20conocer%20el%20esquema%20de%20promotor%20de%20ventas.%20%C2%BFMe%20pueden%20compartir%20los%20detalles%3F">WhatsApp Guadalajara</a>
+    <section class="work-option work-application" id="postulacion" aria-labelledby="work-contact-title">
+      <h2 id="work-contact-title">Postúlate como promotor de ventas</h2>
+      <p>Cuéntanos sobre tu experiencia en ventas, atención a clientes o turismo.</p>
+        <div class="work-attachments">
+          <h3>Tu CV y un video opcional</h3>
+          <p>Adjunta tu CV en WhatsApp al enviar tu postulación.</p>
+          <p>Para fortalecer tu postulación, puedes adjuntar un video breve en el que cuentes cuál es tu destino favorito, por qué recomendarías visitarlo y cómo armarías un paquete de viaje para ese destino.</p>
         </div>
-      </div>
+      <form class="work-application-form" method="post" data-application-role="Promotor de ventas" aria-describedby="application-handoff">
+        <div class="work-application-fields">
+          <label class="contact-field">Nombre completo
+            <input name="nombre" autocomplete="name" maxlength="120" required>
+          </label>
+          <label class="contact-field">Ciudad
+            <input name="ciudad" autocomplete="address-level2" maxlength="100" required>
+          </label>
+          <label class="contact-field">Teléfono
+            <input name="telefono" type="tel" autocomplete="tel" maxlength="32" required>
+          </label>
+          <label class="contact-field">Sucursal a la que quieres enviar tu postulación
+            <select name="sucursal" required>
+              <option value="">Elige una sucursal</option>
+              <option value="monterrey">Monterrey</option>
+              <option value="guadalajara">Guadalajara</option>
+            </select>
+          </label>
+          <label class="contact-field work-experience">Experiencia
+            <textarea name="experiencia" rows="4" maxlength="700" required></textarea>
+          </label>
+        </div>
+        <p id="application-handoff">Al continuar se abrirá WhatsApp con tu mensaje listo. Revísalo y pulsa Enviar en el chat.</p>
+        <button class="button button-primary" type="submit" disabled>Continuar en WhatsApp</button>
+        <noscript><p>Activa JavaScript para preparar tu postulación o escribe al WhatsApp de tu sucursal desde el pie de página.</p></noscript>
+      </form>
     </section>
   </main>
     <footer class="site-footer">

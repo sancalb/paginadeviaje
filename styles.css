@@ -5563,3 +5563,42 @@ a {
 @media (max-width: 850px) {
   .work-page .work-steps { grid-template-columns: 1fr; }
 }
+
+.work-page .work-application {
+  margin-bottom: clamp(2rem, 6vw, 5rem);
+}
+
+.work-page .work-application-form { width: min(100%, 48rem); }
+
+.work-page .work-application-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.work-page .work-experience { grid-column: 1 / -1; }
+
+.work-page .contact-field select {
+  width: 100%;
+  min-height: 46px;
+  padding: .6rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--navy);
+  background: var(--white);
+  font: inherit;
+}
+
+.work-page .work-attachments {
+  margin-bottom: 1.25rem;
+  padding: 1rem;
+  border-radius: 14px;
+  background: var(--cream);
+}
+
+.work-page .work-attachments h3 { margin: 0; }
+.work-page .work-attachments p:last-child { margin-bottom: 0; }
+
+@media (max-width: 620px) {
+  .work-page .work-application-fields { grid-template-columns: 1fr; }
+}
