@@ -17,6 +17,7 @@ const contactAssets = new Set(["/contact-form.css", "/contact-form.js"]);
 const postContact = createContactHandler({ site: "deviaje" });
 const staticPageRoutes = new Map([
   ["cuentas", "public/cuentas/index.html"],
+  ["trabaja-con-nosotros", "public/trabaja-con-nosotros/index.html"],
   ["va-cotizaciones", "public/va-cotizaciones/index.html"],
   ["va-cotizaciones/aviso-de-privacidad", "public/va-cotizaciones/aviso-de-privacidad.html"],
   ["va-cotizaciones/terminos-de-uso", "public/va-cotizaciones/terminos-de-uso.html"],

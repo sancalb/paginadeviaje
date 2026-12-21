@@ -5498,7 +5498,7 @@ a {
 
 .work-options {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
 }
 
@@ -5513,7 +5513,7 @@ a {
   box-shadow: var(--soft-shadow);
 }
 
-.work-option h3 {
+.work-option h2 {
   margin: 0;
   color: var(--navy);
   font-size: 1.35rem;
@@ -5531,4 +5531,12 @@ a {
 
 @media (max-width: 850px) {
   .work-options { grid-template-columns: 1fr; }
+}
+
+.work-page .work-options {
+  margin-block: clamp(1.5rem, 4vw, 3rem);
+}
+
+.work-page .work-option .accounts-whatsapp {
+  margin-top: auto;
 }
