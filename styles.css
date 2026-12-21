@@ -5719,7 +5719,7 @@ a {
 @media (max-width: 760px) {
   .work-overview {
     display: grid;
-    grid-template-areas: "intro" "comparison" "characters";
+    grid-template-areas: "intro" "comparison" "characters" "resources";
     gap: 1.25rem;
     padding-bottom: 2rem;
   }
@@ -5737,4 +5737,27 @@ a {
   .work-page .work-overview .work-detail > h2 { margin-top: 0; }
   .work-page .work-overview .work-overview-options { margin-bottom: 0; }
   .work-overview .work-hero-art { grid-area: characters; }
+}
+
+.work-resources { scroll-margin-top: 95px; }
+.work-page .work-resources .work-options { margin-top: 1rem; }
+
+.work-resource-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin: auto 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 760px) {
+  .work-overview .work-resources { grid-area: resources; }
+  .work-page .work-overview .work-resources .work-options { margin-bottom: 0; }
+}
+
+@media (max-width: 540px) {
+  .work-resource-links,
+  .work-resource-links li,
+  .work-resource-links .button { width: 100%; }
 }
