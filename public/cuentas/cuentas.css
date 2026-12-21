@@ -131,3 +131,18 @@
 @media (max-width: 850px) {
   .accounts-page .accounts { grid-template-columns: 1fr; }
 }
+
+.accounts-page .bank h2 {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  margin-bottom: 1rem;
+}
+
+.accounts-page .bank h2 img {
+  flex: none;
+  width: 60px;
+  height: 60px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+}
