@@ -157,3 +157,46 @@
   gap: .75rem;
   margin-top: 1rem;
 }
+
+.accounts-page .reservation-help {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.25rem;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border-radius: 24px;
+  color: var(--navy);
+  background: var(--cream);
+}
+
+.accounts-page .reservation-help h2 { margin: 0; }
+.accounts-page .reservation-help p { margin: .65rem 0 0; }
+
+.accounts-page .reservation-example {
+  display: grid;
+  justify-items: center;
+  gap: .75rem;
+  margin: 0;
+  padding: 1.25rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  text-align: center;
+  background: var(--white);
+}
+
+.accounts-page .reservation-example img { height: auto; }
+.accounts-page .reservation-example div { font-weight: 750; }
+.accounts-page .reservation-example mark {
+  display: inline-block;
+  padding: .15rem .45rem;
+  border-radius: .35rem;
+  color: var(--navy);
+  background: var(--yellow);
+  font-family: ui-monospace, Consolas, monospace;
+}
+.accounts-page .reservation-example figcaption { color: var(--navy-soft); font-size: .85rem; }
+
+@media (max-width: 850px) {
+  .accounts-page .reservation-help { grid-template-columns: 1fr; }
+}
