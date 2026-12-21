@@ -263,3 +263,46 @@
 @media (max-width: 850px) {
   .work-page .work-next-steps .work-options { grid-template-columns: 1fr; }
 }
+
+.work-role-page .work-faq {
+  margin-bottom: clamp(2rem, 6vw, 5rem);
+  padding: clamp(1rem, 4vw, 2.5rem);
+  border-radius: 24px;
+  background: var(--cream);
+  scroll-margin-top: 95px;
+}
+
+.work-faq h2 {
+  margin: 0 0 1rem;
+  color: var(--navy);
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  line-height: 1.1;
+}
+
+.work-faq details {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--white);
+}
+
+.work-faq details + details { margin-top: .6rem; }
+
+.work-faq summary {
+  min-height: 52px;
+  padding: .8rem 1rem;
+  border-radius: inherit;
+  color: var(--navy);
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.work-faq summary::marker { color: var(--orange-deep); }
+
+.work-faq details p {
+  max-width: 67ch;
+  margin: 0;
+  padding: 0 1rem 1rem;
+  color: var(--navy-soft);
+  font-size: .96rem;
+}
