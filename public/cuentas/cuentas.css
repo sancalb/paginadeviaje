@@ -146,3 +146,14 @@
   border: 1px solid var(--line);
   border-radius: 15px;
 }
+
+.accounts-page .verification .accounts-after-title {
+  margin-top: 1.5rem;
+}
+
+.accounts-page .accounts-whatsapp {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1rem;
+}

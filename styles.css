@@ -5465,3 +5465,29 @@ a {
     transform: none;
   }
 }
+
+.contact-intro .payment-notice {
+  margin-top: 1.5rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--cream);
+}
+
+.contact-intro .payment-notice h3 {
+  margin: 0;
+  color: var(--navy);
+  font-size: 1.1rem;
+}
+
+.contact-intro .payment-notice p {
+  margin: .35rem 0 .65rem;
+  font-size: .95rem;
+}
+
+.payment-notice a {
+  color: var(--navy);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
