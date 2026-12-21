@@ -5491,3 +5491,44 @@ a {
   text-decoration: underline;
   text-underline-offset: .2em;
 }
+
+.work-section {
+  scroll-margin-top: 95px;
+}
+
+.work-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.work-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--white);
+  box-shadow: var(--soft-shadow);
+}
+
+.work-option h3 {
+  margin: 0;
+  color: var(--navy);
+  font-size: 1.35rem;
+}
+
+.work-option p {
+  margin: .7rem 0 1.2rem;
+  color: var(--navy-soft);
+}
+
+.work-option .button {
+  margin-top: auto;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .work-options { grid-template-columns: 1fr; }
+}
