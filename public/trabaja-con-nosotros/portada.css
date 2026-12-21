@@ -306,3 +306,34 @@
   color: var(--navy-soft);
   font-size: .96rem;
 }
+
+.work-apply-bar { display: none; }
+
+@media (max-width: 760px) {
+  .work-mobile-apply {
+    padding-bottom: calc(70px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .work-apply-bar {
+    position: fixed;
+    z-index: 40;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: block;
+    padding: 9px 5vw calc(9px + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid var(--line);
+    background: var(--paper);
+    box-shadow: 0 -8px 24px rgba(6, 27, 47, .12);
+  }
+
+  .work-apply-bar .button {
+    width: 100%;
+    min-height: 52px;
+    gap: .5rem;
+  }
+
+  .work-mobile-apply:has(.work-application-form :is(input, textarea, select):focus) .work-apply-bar {
+    display: none;
+  }
+}
