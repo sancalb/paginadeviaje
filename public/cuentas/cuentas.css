@@ -1,44 +1,133 @@
-:root {
-  color-scheme: light;
-  font-family: system-ui, sans-serif;
-  color: #172622;
-  background: #f6f7f2;
-  line-height: 1.5;
+.accounts-page .wrap {
+  width: min(var(--max), 90vw);
+  margin-inline: auto;
 }
-* { box-sizing: border-box; }
-body { margin: 0; }
-a { color: inherit; text-underline-offset: .25em; }
-button { font: inherit; }
-:focus-visible { outline: 3px solid #226450; outline-offset: 4px; }
-.wrap { width: min(1120px, calc(100% - 2rem)); margin-inline: auto; }
-.header { background: #fff; border-bottom: 1px solid #dde4db; }
-.bar, .footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
-.bar img { display: block; height: auto; }
-.intro { padding: clamp(2.5rem, 7vw, 5rem) 0 2rem; }
-.eyebrow { margin: 0 0 .4rem; color: #325b4b; font-weight: 700; }
-h1 { margin: 0; font-size: clamp(2rem, 6vw, 4.25rem); line-height: 1.05; letter-spacing: -.05em; }
-.intro > p:last-of-type { max-width: 36rem; color: #44564d; font-size: 1.1rem; }
-.holder { display: inline-flex; flex-wrap: wrap; gap: .3rem 1rem; padding: .65rem 1rem; border-radius: .6rem; background: #e3ede3; }
-.accounts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-.bank { min-width: 0; padding: 1.25rem; background: #fff; border: 1px solid #d9e2db; border-top: 4px solid var(--bank); border-radius: .8rem; }
-.santander { --bank: #b92832; }
-.banregio { --bank: #a84712; }
-.bbva { --bank: #174c87; }
-.bank h2 { color: var(--bank); font-size: 1.45rem; margin: 0 0 .75rem; }
-dl, dd { margin: 0; }
-dl > div { border-top: 1px solid #e2e7e0; padding-block: .75rem; }
-dt { color: #44564d; font-size: .85rem; font-weight: 650; }
-dd { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .65rem; margin-top: .25rem; }
-.number { font-family: ui-monospace, Consolas, monospace; font-size: clamp(.93rem, 2.7vw, 1.04rem); font-weight: 700; user-select: all; }
-button { background: #f2f6f2; border: 1px solid #cfdcd2; color: #214639; border-radius: .4rem; padding: .35rem .65rem; min-height: 36px; cursor: pointer; }
-button:hover { background: #e2eee5; }
-.status { min-height: 1.5em; margin: .45rem 0; font-size: .9rem; color: #325b4b; }
-.verification { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; border-radius: .8rem; background: #193c30; color: #fff; padding: clamp(1.2rem, 4vw, 2rem); }
-.verification h2 { margin: 0; }
-.verification ol { padding-left: 1.25rem; }
-.verification li + li { margin-top: .35rem; }
-.verification p { margin-bottom: 0; max-width: 43rem; }
-.contact { background: #fce185; color: #172622; text-decoration: none; font-weight: 700; padding: .7rem 1rem; border-radius: .45rem; }
-.contact:focus-visible { outline-color: #fce185; }
-.footer { color: #44564d; }
-@media (max-width: 850px) { .accounts { grid-template-columns: 1fr; } }
+
+.accounts-page :focus-visible {
+  outline: 3px solid var(--orange-deep);
+  outline-offset: 4px;
+}
+
+.accounts-page .intro {
+  margin-inline: calc((min(var(--max), 90vw) - 100vw) / 2);
+  padding: clamp(8rem, 13vw, 11rem) max(5vw, calc((100vw - var(--max)) / 2)) clamp(2.5rem, 6vw, 4.5rem);
+  background: var(--cream);
+}
+
+.accounts-page h1 {
+  margin: 0;
+  color: var(--navy);
+  font-size: clamp(2.3rem, 6vw, 4.8rem);
+  line-height: 1;
+}
+
+.accounts-page .intro > p:last-of-type {
+  max-width: 38rem;
+  color: var(--navy-soft);
+}
+
+.accounts-page .holder {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: .3rem .8rem;
+  padding: .65rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--navy);
+  background: var(--paper);
+}
+
+.accounts-page .accounts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+}
+
+.accounts-page .bank {
+  min-width: 0;
+  padding: clamp(1rem, 2.5vw, 1.6rem);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--white);
+  box-shadow: var(--soft-shadow);
+}
+
+.accounts-page .bank h2 {
+  margin: 0 0 .75rem;
+  color: var(--navy);
+  font-size: 1.45rem;
+}
+
+.accounts-page dl,
+.accounts-page dd { margin: 0; }
+
+.accounts-page dl > div {
+  border-top: 1px solid var(--line);
+  padding-block: .75rem;
+}
+
+.accounts-page dt {
+  color: var(--navy-soft);
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.accounts-page dd {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem .65rem;
+  margin-top: .25rem;
+}
+
+.accounts-page .number {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: clamp(.9rem, 2.7vw, 1rem);
+  font-weight: 700;
+  user-select: all;
+}
+
+.accounts-page .bank button {
+  min-height: 36px;
+  padding: .3rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--navy);
+  background: var(--cream);
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.accounts-page .bank button:hover { background: var(--sand); }
+
+.accounts-page .status {
+  min-height: 1.5em;
+  margin: .45rem 0;
+  color: var(--navy-soft);
+  font-size: .9rem;
+}
+
+.accounts-page .verification {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-bottom: clamp(2rem, 6vw, 5rem);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border-radius: 24px;
+  color: var(--white);
+  background: var(--navy);
+}
+
+.accounts-page .verification h2 { margin: 0; }
+.accounts-page .verification ol { padding-left: 1.25rem; }
+.accounts-page .verification li + li { margin-top: .35rem; }
+.accounts-page .verification p { max-width: 43rem; margin-bottom: 0; }
+
+@media (max-width: 850px) {
+  .accounts-page .accounts { grid-template-columns: 1fr; }
+}
