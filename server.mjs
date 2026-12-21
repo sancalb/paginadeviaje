@@ -18,6 +18,8 @@ const postContact = createContactHandler({ site: "deviaje" });
 const staticPageRoutes = new Map([
   ["cuentas", "public/cuentas/index.html"],
   ["trabaja-con-nosotros", "public/trabaja-con-nosotros/index.html"],
+  ["trabaja-con-nosotros/promotor-de-ventas", "public/trabaja-con-nosotros/promotor-de-ventas.html"],
+  ["trabaja-con-nosotros/afiliado-independiente", "public/trabaja-con-nosotros/afiliado-independiente.html"],
   ["va-cotizaciones", "public/va-cotizaciones/index.html"],
   ["va-cotizaciones/aviso-de-privacidad", "public/va-cotizaciones/aviso-de-privacidad.html"],
   ["va-cotizaciones/terminos-de-uso", "public/va-cotizaciones/terminos-de-uso.html"],

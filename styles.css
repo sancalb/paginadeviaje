@@ -5540,3 +5540,26 @@ a {
 .work-page .work-option .accounts-whatsapp {
   margin-top: auto;
 }
+
+.work-page .work-steps {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 1rem;
+}
+
+.work-page .work-detail > h2 {
+  margin: clamp(1.5rem, 4vw, 3rem) 0 0;
+  color: var(--navy);
+}
+
+.work-page .work-steps h3 {
+  margin: 0;
+  color: var(--navy);
+}
+
+.work-page .work-contact .accounts-whatsapp {
+  margin-top: 1rem;
+}
+
+@media (max-width: 850px) {
+  .work-page .work-steps { grid-template-columns: 1fr; }
+}
