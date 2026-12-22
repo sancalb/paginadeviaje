@@ -77,10 +77,11 @@
 
 .destination-editorial .galeria-grid { display: grid; grid-template-columns: 2fr 1fr; align-items: start; gap: 16px; }
 .destination-editorial .galeria-foto { margin: 0; min-width: 0; }
-.destination-editorial .galeria-foto:first-child { grid-row: span 2; }
+.destination-editorial .galeria-grid:has(> :nth-child(3)) .galeria-foto:first-child { grid-row: span 2; }
 .destination-editorial .galeria-foto > a { display: block; overflow: hidden; border-radius: 22px; background: var(--sand); }
 .destination-editorial .galeria-foto img { width: 100%; height: clamp(135px, 16vw, 210px); object-fit: cover; transition: transform .25s ease; }
-.destination-editorial .galeria-foto:first-child img { height: clamp(280px, 33vw, 480px); }
+.destination-editorial .galeria-grid:has(> :nth-child(3)) .galeria-foto:first-child img { height: clamp(280px, 33vw, 480px); }
+.destination-editorial .galeria-grid:not(:has(> :nth-child(3))) img { height: clamp(175px, 26vw, 365px); }
 .destination-editorial .galeria-foto > a:hover img { transform: scale(1.035); }
 .destination-editorial .galeria-foto figcaption { padding: 8px 2px; font-size: .92rem; }
 .destination-editorial .galeria-foto figcaption span { display: block; }
@@ -139,8 +140,10 @@
   .editorial-overview, .editorial-minerva { grid-template-columns: 1fr; }
   .editorial-experience, .editorial-experience.tiene-foto { min-height: 205px; }
   .destination-editorial .galeria-grid, .editorial-related, .editorial-experiences { grid-template-columns: 1fr; }
-  .destination-editorial .galeria-foto:first-child { grid-row: auto; }
-  .destination-editorial .galeria-foto img, .destination-editorial .galeria-foto:first-child img { height: auto; aspect-ratio: 16 / 10; }
+  .destination-editorial .galeria-grid:has(> :nth-child(3)) .galeria-foto:first-child { grid-row: auto; }
+  .destination-editorial .galeria-foto img,
+  .destination-editorial .galeria-grid:has(> :nth-child(3)) .galeria-foto:first-child img,
+  .destination-editorial .galeria-grid:not(:has(> :nth-child(3))) img { height: auto; aspect-ratio: 16 / 10; }
 }
 @media (prefers-reduced-motion: reduce) {
   .destination-editorial .galeria-foto img, .editorial-related-card img { transition: none; }

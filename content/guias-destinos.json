@@ -86,6 +86,12 @@
         "lugar": "Las Vegas",
         "recomendacion": "Reserva un día completo y confirma qué sector del cañón visitarás y qué comidas se incluyen."
       }
+    ],
+    "pais": "Estados Unidos",
+    "temas": [
+      "ciudad",
+      "entretenimiento",
+      "desierto"
     ]
   },
   {
@@ -175,6 +181,12 @@
         "lugar": "Cancun",
         "recomendacion": "Combina arqueología y cenote. Revisa qué entradas y cargos se pagan por separado."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "caribe",
+      "playa",
+      "cultura-maya"
     ]
   },
   {
@@ -268,6 +280,12 @@
         "lugar": "Rio de Janeiro",
         "recomendacion": "Úsalo como alternativa a una mañana de playa. Pregunta qué paradas del bosque se hacen a pie."
       }
+    ],
+    "pais": "Brasil",
+    "temas": [
+      "playa",
+      "ciudad",
+      "naturaleza"
     ]
   },
   {
@@ -376,7 +394,26 @@
         "lugar": "Punta Cana",
         "recomendacion": "Dedica un día a la capital y revisa qué visitas de la Zona Colonial están incluidas."
       }
-    ]
+    ],
+    "pais": "República Dominicana",
+    "temas": [
+      "caribe",
+      "playa",
+      "naturaleza"
+    ],
+    "editorial": {
+      "introduccion": "Entre playas y lagunas de agua dulce.",
+      "titulo": "De la orilla a las lagunas",
+      "recomendacionFrida": "Playa Macao",
+      "fotoComplementaria": "galeria-2.webp",
+      "textoDiego": "Elige entre playa, senderos y una excursión en catamarán.",
+      "tituloRelacionados": "Sigue explorando el Caribe",
+      "relacionados": [
+        "republica-dominicana",
+        "cancun",
+        "riviera-maya"
+      ]
+    }
   },
   {
     "slug": "cuba",
@@ -465,6 +502,12 @@
         "lugar": "La Habana",
         "recomendacion": "Combina la visita al Capitolio con un paseo por el Prado y deja libre el resto de la tarde para el casco antiguo."
       }
+    ],
+    "pais": "Cuba",
+    "temas": [
+      "caribe",
+      "playa",
+      "cultura"
     ]
   },
   {
@@ -554,6 +597,12 @@
         "lugar": "Bogota",
         "recomendacion": "Completa el paseo por el centro de Bogotá con una explicación sobre preparación y aromas del café."
       }
+    ],
+    "pais": "Colombia",
+    "temas": [
+      "caribe",
+      "cultura",
+      "naturaleza"
     ]
   },
   {
@@ -643,6 +692,12 @@
         "lugar": "Medellin",
         "recomendacion": "Separa este paseo de los planes de ciudad. Revisa cuánto tiempo habrá en el pueblo y qué parte se hace en barco."
       }
+    ],
+    "pais": "Colombia",
+    "temas": [
+      "ciudad",
+      "cultura",
+      "naturaleza"
     ]
   },
   {
@@ -736,6 +791,12 @@
         "lugar": "Nueva York",
         "recomendacion": "Comprueba si la modalidad incluye sólo el acceso a las islas o también los recintos que te interesan."
       }
+    ],
+    "pais": "Estados Unidos",
+    "temas": [
+      "ciudad",
+      "cultura",
+      "entretenimiento"
     ]
   },
   {
@@ -825,6 +886,12 @@
         "lugar": "Puerto Vallarta",
         "recomendacion": "Para una jornada activa, confirma el tramo a pie, si se incluye equipo y cómo se organiza el regreso."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "pacifico",
+      "playa",
+      "naturaleza"
     ]
   },
   {
@@ -914,6 +981,12 @@
         "lugar": "Los Cabos",
         "recomendacion": "Combina el centro de San José con una degustación. Deja aparte el tiempo que quieras dedicar a galerías y cena."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "pacifico",
+      "playa",
+      "desierto"
     ]
   },
   {
@@ -1002,6 +1075,12 @@
         "lugar": "Ciudad de Mexico",
         "recomendacion": "Combina barrios del sur y trajinera si quieres concentrar el recorrido en un día. Pregunta cuánto tiempo libre habrá en Coyoacán."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "ciudad",
+      "cultura",
+      "gastronomia"
     ]
   },
   {
@@ -1090,6 +1169,12 @@
         "lugar": "Miami",
         "recomendacion": "Una opción para combinar la ciudad y la bahía. Revisa qué barrios se visitan y cuáles se recorren sólo en vehículo."
       }
+    ],
+    "pais": "Estados Unidos",
+    "temas": [
+      "ciudad",
+      "playa",
+      "caribe"
     ]
   },
   {
@@ -1178,6 +1263,12 @@
         "lugar": "Playa del Carmen",
         "recomendacion": "Combina vestigios costeros y snorkel. Confirma qué equipo, entradas y traslados quedan incluidos."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "caribe",
+      "playa",
+      "cultura-maya"
     ]
   },
   {
@@ -1273,6 +1364,11 @@
         "lugar": "Madrid",
         "recomendacion": "Para tu etapa en Madrid, elige un horario que te deje tiempo para recorrer el Retiro a pie."
       }
+    ],
+    "temas": [
+      "europa",
+      "cultura",
+      "ciudad"
     ]
   },
   {
@@ -1361,6 +1457,12 @@
         "lugar": "Madrid",
         "recomendacion": "Combina la salida con un paseo por la Plaza de Oriente. Confirma el idioma y los espacios que recorre la visita."
       }
+    ],
+    "pais": "España",
+    "temas": [
+      "europa",
+      "cultura",
+      "ciudad"
     ]
   },
   {
@@ -1449,6 +1551,12 @@
         "lugar": "Huatulco",
         "recomendacion": "Elige esta salida si quieres combinar senderos y agua. Consulta cuánto se camina y qué equipo incluye."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "pacifico",
+      "playa",
+      "naturaleza"
     ]
   },
   {
@@ -1541,6 +1649,12 @@
         "lugar": "Mérida, Yucatán",
         "recomendacion": "Si quieres conocer una hacienda además de la zona arqueológica, revisa qué accesos se pagan aparte."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "cultura-maya",
+      "cultura",
+      "gastronomia"
     ]
   },
   {
@@ -1629,6 +1743,12 @@
         "lugar": "Los Angeles",
         "recomendacion": "Agrupa varias paradas de costa en un día. Revisa dónde termina el tour para volver a tu hospedaje."
       }
+    ],
+    "pais": "Estados Unidos",
+    "temas": [
+      "ciudad",
+      "entretenimiento",
+      "pacifico"
     ]
   },
   {
@@ -1717,6 +1837,12 @@
         "lugar": "Monteverde",
         "recomendacion": "Si pasas la noche en Monteverde, consulta el acceso al bosque y el tiempo que toma recorrer los puentes."
       }
+    ],
+    "pais": "Costa Rica",
+    "temas": [
+      "naturaleza",
+      "playa",
+      "pacifico"
     ]
   },
   {
@@ -1805,6 +1931,12 @@
         "lugar": "Mazatlan",
         "recomendacion": "Úsalo para ubicar barrios que quieras recorrer después por tu cuenta."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "pacifico",
+      "playa",
+      "gastronomia"
     ]
   },
   {
@@ -1893,6 +2025,12 @@
         "lugar": "Chicago",
         "recomendacion": "Recorre el corredor de arquitectura desde el agua. Confirma el punto de embarque y el idioma de la narración."
       }
+    ],
+    "pais": "Estados Unidos",
+    "temas": [
+      "ciudad",
+      "cultura",
+      "entretenimiento"
     ]
   },
   {
@@ -1991,6 +2129,12 @@
         "lugar": "Riviera Maya",
         "recomendacion": "Si prefieres tres actividades en un día, revisa qué entradas, equipo y traslados incluye el paquete."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "caribe",
+      "playa",
+      "cultura-maya"
     ]
   },
   {
@@ -2089,6 +2233,12 @@
         "lugar": "Guadalajara",
         "recomendacion": "Una opción si quieres combinar el centro de Guadalajara con un paseo por Tlaquepaque."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "ciudad",
+      "cultura",
+      "gastronomia"
     ]
   },
   {
@@ -2177,6 +2327,12 @@
         "lugar": "Puerto Escondido",
         "recomendacion": "Si prefieres ver la laguna desde el agua, consulta la duración efectiva del remado y si hay guía."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "pacifico",
+      "playa",
+      "naturaleza"
     ]
   },
   {
@@ -2265,6 +2421,12 @@
         "lugar": "Puebla",
         "recomendacion": "Completa el paseo por el centro con una guía y deja tiempo aparte para la Biblioteca Palafoxiana."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "cultura",
+      "gastronomia",
+      "ciudad"
     ]
   },
   {
@@ -2353,6 +2515,12 @@
         "lugar": "Monterrey",
         "recomendacion": "Para una jornada al aire libre, confirma cuánto se camina y qué accesos se visitan en cada parque."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "ciudad",
+      "montana",
+      "naturaleza"
     ]
   },
   {
@@ -2442,6 +2610,12 @@
         "lugar": "Cozumel",
         "recomendacion": "Si llegas en ferry, revisa la distancia entre el muelle de llegada y la salida del catamarán."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "caribe",
+      "playa",
+      "naturaleza"
     ]
   },
   {
@@ -2540,6 +2714,12 @@
         "lugar": "Samana",
         "recomendacion": "Confirma el tiempo que se pasa caminando y remando, y qué equipo se proporciona."
       }
+    ],
+    "pais": "República Dominicana",
+    "temas": [
+      "caribe",
+      "playa",
+      "cultura"
     ]
   },
   {
@@ -2628,6 +2808,12 @@
         "lugar": "Tokio",
         "recomendacion": "Revisa el orden de las paradas y deja margen para el trayecto hasta el punto de inicio."
       }
+    ],
+    "pais": "Japón",
+    "temas": [
+      "ciudad",
+      "cultura",
+      "gastronomia"
     ]
   },
   {
@@ -2720,6 +2906,12 @@
         "lugar": "Bariloche",
         "recomendacion": "Si tu base es Bariloche, pregunta por el tiempo de parada en los miradores y en Colonia Suiza."
       }
+    ],
+    "pais": "Argentina",
+    "temas": [
+      "ciudad",
+      "naturaleza",
+      "montana"
     ]
   },
   {
@@ -2808,6 +3000,12 @@
         "lugar": "Foz de Iguazú",
         "recomendacion": "Para tu parada en Foz, revisa si hay entrada al parque, transporte o ambas cosas."
       }
+    ],
+    "pais": "Brasil",
+    "temas": [
+      "playa",
+      "ciudad",
+      "naturaleza"
     ]
   },
   {
@@ -2896,6 +3094,12 @@
         "lugar": "Roma",
         "recomendacion": "Alternativa para una tarde de comida y paseo. Revisa qué degustaciones incluye y qué opciones hay si tienes preferencias alimentarias."
       }
+    ],
+    "pais": "Italia",
+    "temas": [
+      "europa",
+      "cultura",
+      "ciudad"
     ]
   },
   {
@@ -2984,6 +3188,12 @@
         "lugar": "San Antonio",
         "recomendacion": "Compara el trayecto en barco con caminar el River Walk y confirma dónde se embarca."
       }
+    ],
+    "pais": "Estados Unidos",
+    "temas": [
+      "ciudad",
+      "cultura",
+      "gastronomia"
     ]
   },
   {
@@ -3072,6 +3282,12 @@
         "lugar": "Toronto",
         "recomendacion": "Deja fuera otros planes de Toronto ese día y confirma si el paseo en barco se contrata por separado."
       }
+    ],
+    "pais": "Canadá",
+    "temas": [
+      "ciudad",
+      "cultura",
+      "naturaleza"
     ]
   },
   {
@@ -3160,6 +3376,12 @@
         "lugar": "Vancouver",
         "recomendacion": "Para tu etapa en Vancouver, combina el paseo por la ciudad con la parada en Granville Island."
       }
+    ],
+    "pais": "Canadá",
+    "temas": [
+      "naturaleza",
+      "montana",
+      "ciudad"
     ]
   },
   {
@@ -3248,6 +3470,12 @@
         "lugar": "Tijuana",
         "recomendacion": "Revisa a qué bodegas se entra, si se incluyen degustaciones y cuánto dura el traslado desde la ciudad."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "ciudad",
+      "pacifico",
+      "gastronomia"
     ]
   },
   {
@@ -3336,6 +3564,12 @@
         "lugar": "Puerto Vallarta",
         "recomendacion": "Antes de reservar, pregunta si puedes embarcar cerca de tu hospedaje o debes trasladarte hasta el muelle de salida."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "pacifico",
+      "playa",
+      "naturaleza"
     ]
   },
   {
@@ -3424,6 +3658,12 @@
         "lugar": "Puerto Vallarta",
         "recomendacion": "Sirve para sumar dos pueblos de Nayarit. Confirma si se puede abordar cerca de Punta de Mita o debes ir al punto de salida anunciado."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "pacifico",
+      "playa",
+      "naturaleza"
     ]
   },
   {
@@ -3522,6 +3762,12 @@
         "lugar": "Veracruz",
         "recomendacion": "Dedica otra jornada a la costa de Boca del Río si ya recorriste los portales y el puerto."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "playa",
+      "cultura",
+      "gastronomia"
     ]
   },
   {
@@ -3624,6 +3870,12 @@
         "lugar": "Tulum",
         "recomendacion": "Una alternativa para priorizar agua dulce. Revisa qué accesos y traslados se incluyen."
       }
+    ],
+    "pais": "México",
+    "temas": [
+      "caribe",
+      "playa",
+      "cultura-maya"
     ]
   }
 ]
