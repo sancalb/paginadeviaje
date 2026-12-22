@@ -100,3 +100,16 @@ figcaption { border-bottom: 1px solid var(--borde); padding: 10px clamp(16px, 4v
   .guia-portada { margin-top: 16px; min-height: 160px; padding-right: 27%; }
   .explorador { right: 4px; width: 25%; }
 }
+
+.mas-planes { margin-top: 24px; }
+.mas-planes h2 { margin: 0 0 .75rem; font: 650 1.7rem/1.2 Georgia, serif; }
+.planes-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.plan-personaje { min-width: 0; padding: 16px; border: 1px solid var(--borde); border-radius: 16px; background: #fffefa; }
+.plan-personaje .personaje { align-items: center; }
+.plan-personaje .personaje img { flex: 0 0 54px; width: 54px; height: 62px; }
+.plan-personaje h3 { font-size: 1.18rem; }
+.plan-personaje > p { margin: .65rem 0 0; }
+.plan-personaje a { display: inline-block; padding-block: .2rem; }
+@media (max-width: 750px) {
+  .planes-grid { grid-template-columns: 1fr; }
+}

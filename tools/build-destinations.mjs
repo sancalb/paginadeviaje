@@ -38,8 +38,28 @@ ${cuerpo}
 `;
 }
 
+const personajes = new Map([
+  ["Chente", "chente"],
+  ["Diana", "diana"],
+  ["Tenoch", "tenoch"],
+]);
+
+function planesDePersonajes(recomendaciones) {
+  return recomendaciones.map(({ personaje, titulo, texto, fuente }) => {
+    const imagen = personajes.get(personaje);
+    if (!imagen || !titulo || !texto) throw new Error(`Recomendación inválida: ${personaje}`);
+    return `        <section class="plan-personaje">
+          <div class="personaje">
+            <img src="/public/assets/characters/${imagen}-cutout.webp" alt="" loading="lazy" decoding="async">
+            <div><p class="nota">Con ${esc(personaje)}</p><h3>${esc(titulo)}</h3></div>
+          </div>
+          <p>${esc(texto)}</p>${fuente ? `\n          <p class="nota"><a href="${enlace(fuente.url)}">${esc(fuente.titulo)}</a></p>` : ""}
+        </section>`;
+  }).join("\n");
+}
+
 const slugs = new Set();
-for (const { slug, nombre, alcance, descripcion, secciones, imagen } of guias) {
+for (const { slug, nombre, alcance, descripcion, secciones, imagen, recomendaciones } of guias) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || slugs.has(slug) || !descripcion || !secciones.length) {
     throw new Error(`Ficha inválida o duplicada: ${slug}`);
   }
@@ -76,6 +96,7 @@ for (const { slug, nombre, alcance, descripcion, secciones, imagen } of guias) {
       <a href="/destinos/">← Todos los destinos</a>
       <a href="#guia">Guía del destino</a>
 ${secciones.map(({ titulo }, index) => `      <a href="#seccion-${index + 1}">${esc(titulo)}</a>`).join("\n")}
+      <a href="#mas-planes">Más planes</a>
     </nav>
     <article class="ficha" id="guia" aria-labelledby="guia-titulo">
       <figure class="foto">
@@ -88,7 +109,13 @@ ${credito}
       <div class="guia-contenido">
 ${detalles}
       </div>
-    </article>`;
+    </article>
+    <section class="mas-planes" id="mas-planes" aria-labelledby="mas-planes-titulo">
+      <h2 id="mas-planes-titulo">Más planes para tu viaje</h2>
+      <div class="planes-grid">
+${planesDePersonajes(recomendaciones)}
+      </div>
+    </section>`;
   await mkdir(folder, { recursive: true });
   await writeFile(new URL("index.html", folder), pagina(nombre, descripcion, path, cuerpo));
 }

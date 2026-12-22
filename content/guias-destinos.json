@@ -27,7 +27,28 @@
       "credito": "Las Vegas Strip at night 2023.jpg · YosemiteYamper · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_at_night_2023.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una noche en Fremont East",
+        "texto": "cena en el centro y camina hacia Fremont East para ver los neones y elegir un lugar con música.",
+        "fuente": {
+          "titulo": "Travel Nevada: Fremont East",
+          "url": "https://travelnevada.com/arts-culture/fremont-east-district/"
+        }
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Un espectáculo dentro del presupuesto",
+        "texto": "compara el precio total con cargos y elige una función antes de organizar la cena o pagar traslados."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Medio día en Red Rock",
+        "texto": "si te hospedas en el Strip, deja libre una mañana para la ruta panorámica y elige de antemano un sendero corto o dos miradores."
+      }
+    ]
   },
   {
     "slug": "cancun",
@@ -57,7 +78,28 @@
       "credito": "Playa Delfines.jpg · Pikilita1024 · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Playa_Delfines.jpg",
       "licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Cena en el centro",
+        "texto": "dedica una noche al Parque de las Palapas o busca antojitos yucatecos en el centro después de tu día de playa."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Dos visitas en el mismo traslado",
+        "texto": "consulta el acceso al Museo Maya y a San Miguelito antes de comprar un tour de día completo. Ambos recintos se encuentran en el mismo conjunto.",
+        "fuente": {
+          "titulo": "INAH: Museo Maya de Cancún",
+          "url": "https://lugares.inah.gob.mx/es/node/4284"
+        }
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Un día en Isla Mujeres",
+        "texto": "compara cruzar por tu cuenta para caminar y descansar en Playa Norte con un paseo en barco. Elige según cuánto tiempo quieras pasar en el agua."
+      }
+    ]
   },
   {
     "slug": "rio-de-janeiro",
@@ -87,7 +129,32 @@
       "credito": "Rio-panorama-Botafogo-Sugarloaf.jpg · Acediscovery · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Rio-panorama-Botafogo-Sugarloaf.jpg",
       "licencia": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una tarde en Urca",
+        "texto": "tras la visita al Pan de Azúcar, baja al barrio y toma algo frente a la bahía antes de volver a tu hospedaje.",
+        "fuente": {
+          "titulo": "Riotur: itinerario por Río",
+          "url": "https://www.riotur.rio/colecoes/rio-em-8-dias"
+        }
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Una jornada sin miradores de pago",
+        "texto": "organiza el paseo por el litoral entre Copacabana y Arpoador y reserva el presupuesto para el mirador que más te interese."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "El verde de Río",
+        "texto": "dedica una mañana al Jardín Botánico o busca un recorrido guiado por el bosque de Tijuca si prefieres una caminata.",
+        "fuente": {
+          "titulo": "Riotur: Parque Nacional de Tijuca",
+          "url": "https://www.riotur.rio/o-que-fazer/parquenacionaldatijuca"
+        }
+      }
+    ]
   },
   {
     "slug": "punta-cana",
@@ -119,7 +186,28 @@
       "credito": "Punta Cana Beach 01 · NoonIcarus",
       "fuente": "https://commons.wikimedia.org/wiki/File:Punta_Cana_Beach_01.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una comida en Macao",
+        "texto": "pide pescado de la zona y reserva tiempo para caminar por la orilla después de comer."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Excursión con precio completo",
+        "texto": "para Saona, compara si se incluyen traslado desde el hotel, comida y embarcación. Revisa el importe final junto con las horas efectivas de playa."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Lagunas de Ojos Indígenas",
+        "texto": "elige esta salida si prefieres senderos y agua dulce. Pregunta qué recorrido está disponible y en qué lagunas se permite nadar.",
+        "fuente": {
+          "titulo": "Turismo de República Dominicana: Ojos Indígenas",
+          "url": "https://www.godominicanrepublic.com/things-to-do/parque-ecologico-ojos-indigenas"
+        }
+      }
+    ]
   },
   {
     "slug": "cuba",
@@ -149,7 +237,28 @@
       "credito": "El Capitolio Havana Cuba.jpg · Nigel Pacquette · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:El_Capitolio_Havana_Cuba.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una tarde de plazas y música",
+        "texto": "recorre la Habana Vieja y pregunta en tu alojamiento por una presentación de música en vivo cerca de donde cenas."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Centro a pie",
+        "texto": "agrupa La Habana Vieja y el Prado en un solo recorrido, y separa el presupuesto de los traslados a Trinidad o Viñales."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Mogotes de Viñales",
+        "texto": "busca una visita que combine un mirador y una caminata por el valle. Si viajas desde La Habana, confirma cuánto tiempo se pasa en carretera.",
+        "fuente": {
+          "titulo": "UNESCO: Valle de Viñales",
+          "url": "https://whc.unesco.org/en/list/840/"
+        }
+      }
+    ]
   },
   {
     "slug": "colombia",
@@ -179,7 +288,28 @@
       "credito": "Cartagena old town.JPG · Robert Schediwy · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Cartagena_old_town.JPG",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Plazas de Getsemaní",
+        "texto": "termina un día en Cartagena con un paseo por el barrio y cena cerca de la plaza de la Trinidad."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Entradas para un solo barrio",
+        "texto": "en Bogotá, agrupa el Museo del Oro y La Candelaria. Si tu estancia es corta, compara el gasto de un segundo vuelo con el de quedarte un día más en la misma región."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Palmas del Cocora",
+        "texto": "organiza la salida desde Salento. Aclara si quieres un mirador o un circuito largo antes de contratar transporte y guía.",
+        "fuente": {
+          "titulo": "Colombia Travel: Valle del Cocora",
+          "url": "https://colombia.travel/es/armenia/conoce-el-valle-del-cocora"
+        }
+      }
+    ]
   },
   {
     "slug": "medellin",
@@ -209,7 +339,28 @@
       "credito": "Medellin panorama.jpg · Fabioj · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Medellin_panorama.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Café en Laureles",
+        "texto": "elige una comida o café en el barrio y combina el plan con una caminata cerca de sus parques."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Arte en una misma parada",
+        "texto": "reúne Plaza Botero y Museo de Antioquia en una mañana. Compara el costo con una visita guiada sólo si te interesa profundizar en el centro."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Bosque de Arví",
+        "texto": "dedica medio día y confirma si te conviene llegar en Metrocable o en bus, según tu punto de partida y el horario en que quieras regresar.",
+        "fuente": {
+          "titulo": "Alcaldía de Medellín: planes en la ciudad",
+          "url": "https://www.medellin.gov.co/es/?p=493770"
+        }
+      }
+    ]
   },
   {
     "slug": "nueva-york",
@@ -239,7 +390,32 @@
       "credito": "NYC Manhattan Skyline.JPG · Lesekreis · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:NYC_Manhattan_Skyline.JPG",
       "licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Comida para un grupo en Chelsea",
+        "texto": "elige puestos distintos en Chelsea Market y continúa por High Line si el grupo quiere caminar después."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Bahía sin pagar ferry",
+        "texto": "el servicio público a Staten Island es gratuito. Cuenta el desembarque y la espera de regreso si tienes otra reserva ese día.",
+        "fuente": {
+          "titulo": "NYC DOT: ferry de Staten Island",
+          "url": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml"
+        }
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Bicicleta en Governors Island",
+        "texto": "si quieres pedalear lejos del tráfico de Manhattan, revisa el embarcadero, los días de servicio y el alquiler antes de cruzar.",
+        "fuente": {
+          "titulo": "NYC Ferry: ruta a Governors Island",
+          "url": "https://www.ferry.nyc/routes-and-schedules/governors-island/"
+        }
+      }
+    ]
   },
   {
     "slug": "puerto-vallarta",
@@ -269,7 +445,28 @@
       "credito": "Malecon, Puerto Vallarta (27212709499).jpg · Andrew Milligan sumo · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Malecon%2C_Puerto_Vallarta_(27212709499).jpg",
       "licencia": "https://creativecommons.org/licenses/by/2.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Cena entre el Malecón y el río Cuale",
+        "texto": "cruza hacia la Zona Romántica al atardecer y escoge una mesa en las calles interiores si quieres seguir paseando después."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Un día a pie",
+        "texto": "junta el Malecón, el centro y la isla del río Cuale. Deja el presupuesto de lancha para un día en el que puedas pasar varias horas fuera."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Yelapa por agua",
+        "texto": "pregunta en qué muelle se toma la lancha, si se desembarca directamente en playa y qué hora de regreso te deja tiempo para conocer el pueblo.",
+        "fuente": {
+          "titulo": "Visit Puerto Vallarta: Yelapa",
+          "url": "https://visitpuertovallarta.com/things-to-do/beaches/yelapa"
+        }
+      }
+    ]
   },
   {
     "slug": "los-cabos",
@@ -299,7 +496,28 @@
       "credito": "Cabo San Lucas Rocks.jpg · The Jamoker · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Cabo_San_Lucas_Rocks.jpg",
       "licencia": "https://creativecommons.org/licenses/by/2.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Galerías al atardecer en San José",
+        "texto": "si coincides con el Art Walk, combina el Distrito del Arte con una cena en el centro. Consulta el calendario de esa temporada.",
+        "fuente": {
+          "titulo": "Visit Los Cabos: arte y galerías",
+          "url": "https://www.visitloscabos.travel/blog/post/a-guide-to-los-cabos-art-districts-galleries/"
+        }
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Precio por persona o por lancha",
+        "texto": "para El Arco, compara ambas modalidades según el tamaño del grupo y pregunta si hay cargos de marina."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Snorkel en Santa María",
+        "texto": "compara una salida desde la marina con llegar a la bahía por tierra. Antes de reservar, pregunta si el plan incluye equipo y cuánto tiempo se pasa en el agua."
+      }
+    ]
   },
   {
     "slug": "ciudad-de-mexico",
@@ -328,7 +546,28 @@
       "credito": "Palacio de Bellas Artes México City.jpg · Esparta Palma · Versión WebP de Discover México",
       "fuente": "https://commons.wikimedia.org/wiki/File:Palacio_de_Bellas_Artes_M%C3%A9xico_City.jpg",
       "licencia": "https://creativecommons.org/licenses/by/2.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Antojitos en Coyoacán",
+        "texto": "camina entre el jardín central y el mercado. Deja el café para después del paseo por las calles alrededor de Santa Catarina."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Un museo por zona",
+        "texto": "elige entre el Castillo y Antropología para la mañana de Chapultepec. Si quieres visitar la Casa Azul otro día, revisa disponibilidad antes de cruzar la ciudad."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Chapultepec al aire libre",
+        "texto": "arma una ruta desde la entrada de los Leones hacia el lago y decide si quieres sumar una visita bajo techo en Reforma.",
+        "fuente": {
+          "titulo": "Turismo CDMX: Chapultepec y Reforma",
+          "url": "https://mexicocity.cdmx.gob.mx/category/imperdibles/chapultepec-imperdibles/"
+        }
+      }
+    ]
   },
   {
     "slug": "miami",
@@ -357,7 +596,28 @@
       "credito": "Little Havana Dominos Park.JPG · Infrogmation of New Orleans · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Little_Havana_Dominos_Park.JPG",
       "licencia": "https://creativecommons.org/licenses/by-sa/3.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Café y sobremesa en Calle Ocho",
+        "texto": "detente por un café cubano y camina hacia el Parque del Dominó para ver el ambiente del barrio."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Un día por lado de la bahía",
+        "texto": "reúne Ocean Drive y la playa en una fecha y reserva Little Havana u otros barrios de Miami para otra. Así puedes comparar traslados por jornada."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Everglades desde Shark Valley",
+        "texto": "compara el tranvía con recorrer el circuito en bicicleta. Confirma la entrada al parque y el alquiler o reserva antes de salir.",
+        "fuente": {
+          "titulo": "National Park Service: Shark Valley",
+          "url": "https://www.nps.gov/ever/planyourvisit/svdirections.htm"
+        }
+      }
+    ]
   },
   {
     "slug": "playa-del-carmen",
@@ -386,7 +646,28 @@
       "credito": "PalmTreesWhiteSandPlayadelCarmen.jpg · Amber Funderburk Vyn · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:PalmTreesWhiteSandPlayadelCarmen.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Comer a dos cuadras del paseo principal",
+        "texto": "recorre Quinta Avenida al final del día y explora las calles hacia el centro para elegir dónde cenar."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Compara ferris ida y vuelta",
+        "texto": "verifica si la tarifa incluye todos los cargos y qué cambios admite. Elige el horario de regreso antes de reservar actividades en Cozumel.",
+        "fuente": {
+          "titulo": "Xcaret Xailing: ferry a Cozumel",
+          "url": "https://www.xcaret.com/es/xailing/ferry-cozumel/"
+        }
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Cenote de medio día",
+        "texto": "si ya planeas una excursión al sur, comprueba qué cenotes quedan cerca de tu ruta y cuánto tiempo toma regresar a Playa del Carmen."
+      }
+    ]
   },
   {
     "slug": "europa",
@@ -415,7 +696,28 @@
       "credito": "Colosseo 2020.jpg · FeaturedPics · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Mercados para una pausa entre museos",
+        "texto": "elige un barrio para comer en cada parada, como Las Letras en Madrid o Testaccio en Roma, en vez de encadenar visitas en extremos de la ciudad."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Pase de tren frente a billetes sueltos",
+        "texto": "apunta tus trayectos concretos y suma las reservas de asiento cuando correspondan antes de decidir.",
+        "fuente": {
+          "titulo": "Eurail: condiciones del pase y reservas",
+          "url": "https://www.eurail.com/content/dam/_new-structure/doc/terms/Pass%20Conditions%20of%20Use%20%28updated%2030%20October%202025%29.pdf#page=16"
+        }
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Una excursión desde la ciudad base",
+        "texto": "si tienes varios días en Roma, dedica una mañana a la Vía Apia. Desde Madrid puedes reservar otro día completo para un paseo fuera de la capital."
+      }
+    ]
   },
   {
     "slug": "madrid",
@@ -444,7 +746,28 @@
       "credito": "Madrid Plaza Mayor (48733706273).jpg · Jorge Franganillo · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Madrid_Plaza_Mayor_(48733706273).jpg",
       "licencia": "https://creativecommons.org/licenses/by/2.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Tapas por La Latina",
+        "texto": "después de la Plaza Mayor, sigue hacia Cava Baja y decide si prefieres varias paradas breves o una mesa para todo el grupo."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Prado o Palacio Real",
+        "texto": "consulta primero las entradas y franjas de cada recinto. Si quieres ajustarte a un presupuesto, combina una visita de pago con el Retiro o una caminata por el centro."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Madrid Río y Matadero",
+        "texto": "dedica una tarde al paseo junto al Manzanares. Consulta la programación de Matadero si quieres cerrar el recorrido con una exposición.",
+        "fuente": {
+          "titulo": "Ayuntamiento de Madrid: Madrid Río",
+          "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Infancia-y-familia/Normativa/Parque-Madrid-Rio/?vgnextchannel=c491b7dd3f7fe410VgnVCM1000000b205a0aRCRD&vgnextfmt=default&vgnextoid=4fec1d25e5356310VgnVCM2000000c205a0aRCRD"
+        }
+      }
+    ]
   },
   {
     "slug": "huatulco",
@@ -473,7 +796,28 @@
       "credito": "Bahía Santa Cruz en Huatulco.jpg · Arturo Alcalá Hernández · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Bah%C3%ADa_Santa_Cruz_en_Huatulco.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Sobremesa en La Crucecita",
+        "texto": "dedica una noche a la plaza y pregunta por los platos oaxaqueños que ofrece cada cocina antes de elegir dónde cenar."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Lancha compartida frente a privada",
+        "texto": "compara qué bahías se visitan, cuánto dura cada parada y si el equipo de snorkel está incluido."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Bahías del parque nacional",
+        "texto": "si quieres alternar costa y naturaleza, busca una salida enfocada en el área protegida y pregunta al guía qué sectores se pueden visitar ese día.",
+        "fuente": {
+          "titulo": "CONANP: Parque Nacional Huatulco",
+          "url": "https://descubreanp.conanp.gob.mx/es/conanp/ANP?suri=69"
+        }
+      }
+    ]
   },
   {
     "slug": "merida",
@@ -502,7 +846,32 @@
       "credito": "Catedral de Yucatán.JPG · Nicklasmark · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Catedral_de_Yucat%C3%A1n.JPG",
       "licencia": "https://creativecommons.org/licenses/by-sa/3.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Desayuno yucateco",
+        "texto": "empieza en un mercado del centro y prueba lo que prefieras entre cochinita, panuchos y salbutes. Deja el Paseo de Montejo para la tarde.",
+        "fuente": {
+          "titulo": "Yucatán.Travel: Mérida",
+          "url": "https://yucatan.travel/region/merida/"
+        }
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Tiempo para elegir un museo",
+        "texto": "revisa si te conviene el Museo Regional de Antropología sobre Paseo de Montejo o el Gran Museo del Mundo Maya en el norte antes de sumar otro traslado."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Uxmal y la Puuc",
+        "texto": "si te interesa la arquitectura maya, considera combinar Uxmal con un sitio cercano de la ruta Puuc. Confirma el regreso antes de sumar paradas.",
+        "fuente": {
+          "titulo": "INAH: zona arqueológica de Uxmal",
+          "url": "https://lugares.inah.gob.mx/es/node/4482"
+        }
+      }
+    ]
   },
   {
     "slug": "los-angeles",
@@ -531,7 +900,28 @@
       "credito": "Griffith observatory 2006.jpg · Matthew Field · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg",
       "licencia": "https://creativecommons.org/licenses/by/2.5"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Almuerzo en Grand Central Market",
+        "texto": "buena opción cuando el grupo quiere platos distintos. Después, recorre el centro a pie antes de cambiar de zona.",
+        "fuente": {
+          "titulo": "Grand Central Market: cómo visitar",
+          "url": "https://grandcentralmarket.com/visit-the-market/"
+        }
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Evita pagar dos veces el cruce de la ciudad",
+        "texto": "fija un día para Downtown y otro para la costa. Compara metro, estacionamiento o viaje compartido antes de comprar entradas."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Tarde en Griffith Park",
+        "texto": "reserva tiempo para el trayecto hasta el Observatorio y elige una caminata cercana si tu prioridad es ver la ciudad desde arriba."
+      }
+    ]
   },
   {
     "slug": "costa-rica",
@@ -560,7 +950,28 @@
       "credito": "Arenal volcano from the northeast - Costa Rica - panoramio.jpg · belemita@gmail.com · Versión WebP de Discover México",
       "fuente": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_from_the_northeast_-_Costa_Rica_-_panoramio.jpg",
       "licencia": "https://creativecommons.org/licenses/by/3.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Mesa local en La Fortuna",
+        "texto": "busca una soda y prueba un casado. Es una parada fácil entre el paseo por el pueblo y el regreso al alojamiento."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Termales o senderos",
+        "texto": "decide cuál quieres priorizar en Arenal y compara pases con o sin comida y transporte antes de contratar un paquete."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Bosque nuboso de Monteverde",
+        "texto": "elige una visita guiada si te interesa observar fauna y entender el bosque. Consulta el punto de encuentro y si el guía incluye la entrada a la reserva.",
+        "fuente": {
+          "titulo": "Visit Costa Rica: Reserva de Monteverde",
+          "url": "https://www.visitcostarica.com/blog/visit-monteverde-cloud-forest-biological-reserve"
+        }
+      }
+    ]
   },
   {
     "slug": "mazatlan",
@@ -589,7 +1000,28 @@
       "credito": "MazatlánPanorámica.jpg · Dennis Sylvester Hurd · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Mazatl%C3%A1nPanor%C3%A1mica.jpg",
       "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Cena en la Plazuela Machado",
+        "texto": "recorre las calles cercanas antes de sentarte y consulta si hay función en el Teatro Ángela Peralta.",
+        "fuente": {
+          "titulo": "Visit Mazatlán: Centro Histórico",
+          "url": "https://visitmazatlan.mx/centro-historico/"
+        }
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Centro y costa en una misma tarde",
+        "texto": "planea a pie desde la catedral por el Centro Histórico hasta Olas Altas y reserva el transporte para el regreso si tu hotel queda en la Zona Dorada."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Una salida a Isla de la Piedra",
+        "texto": "pregunta por el cruce y dónde te deja antes de elegir entre ir por tu cuenta o contratar un paseo que incluya playa y comida."
+      }
+    ]
   },
   {
     "slug": "chicago",
@@ -618,7 +1050,28 @@
       "credito": "Chicago Riverwalk (51556708640).jpg · ajay_suresh · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Chicago_Riverwalk_(51556708640).jpg",
       "licencia": "https://creativecommons.org/licenses/by/2.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una tarde de barrio en Lincoln Park",
+        "texto": "combina el paseo por el parque con una comida en las calles residenciales cercanas."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Lincoln Park Zoo y lago",
+        "texto": "el zoológico ofrece acceso general gratuito. Comprueba por separado los eventos, actividades y estacionamiento si piensas usarlos.",
+        "fuente": {
+          "titulo": "Lincoln Park Zoo: visita y entrada",
+          "url": "https://www.lpzoo.org/visit/"
+        }
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Arquitectura desde el agua",
+        "texto": "compara recorridos por el río con un paseo autoguiado por el Riverwalk si quieres dedicar más tiempo a puentes y edificios concretos."
+      }
+    ]
   },
   {
     "slug": "riviera-maya",
@@ -647,7 +1100,28 @@
       "credito": "Tulum - God of the Winds Temple 03.JPG · Martin Falbisoner · Versión WebP de Discover México",
       "fuente": "https://commons.wikimedia.org/wiki/File:Tulum_-_God_of_the_Winds_Temple_03.JPG",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Comida junto al mar",
+        "texto": "para un día con amigos, combina el paseo por el pueblo de Akumal con una comida tranquila y deja la última hora para volver al alojamiento."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Un cenote por ruta",
+        "texto": "compara acceso, equipo y traslado. Aprovecha la cercanía entre tu actividad principal y el cenote antes de elegir un paquete de varias paradas."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Sian Ka’an con un día libre",
+        "texto": "distingue los recorridos de Muyil de los que salen hacia Punta Allen. Pregunta por su punto de encuentro y qué paisaje verás en cada uno.",
+        "fuente": {
+          "titulo": "Visit México: Sian Ka’an",
+          "url": "https://visitmexico.com/en/destino/17918/sian-kaan"
+        }
+      }
+    ]
   },
   {
     "slug": "guadalajara",
@@ -676,7 +1150,28 @@
       "credito": "Catedral de Guadalajara, Jalisco.jpg · Sergio Estrada Flores · Versión WebP de Discover México",
       "fuente": "https://commons.wikimedia.org/wiki/File:Catedral_de_Guadalajara,_Jalisco.jpg",
       "licencia": "https://creativecommons.org/licenses/by/4.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Comida en San Juan de Dios",
+        "texto": "combina el mercado con la visita al Museo Cabañas o dedica otra tarde a comer y pasear por la colonia Americana.",
+        "fuente": {
+          "titulo": "Turismo Guadalajara: guía de barrios",
+          "url": "https://tequiero.guadalajara.gob.mx/planea-tu-viaje/explora/guia-de-barrios"
+        }
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Museo en un día de centro",
+        "texto": "junta el Cabañas con las plazas del centro y deja el transporte para Tlaquepaque o la salida a Tequila."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Agaves y proceso artesanal",
+        "texto": "elige una salida al paisaje agavero que incluya el campo y una explicación del proceso si eso te interesa más que una degustación extensa."
+      }
+    ]
   },
   {
     "slug": "puerto-escondido",
@@ -705,7 +1200,28 @@
       "credito": "Al sur de Zicatela.jpg · aepedraza · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Al_sur_de_Zicatela.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/2.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Atardecer en La Punta",
+        "texto": "organiza la cena cerca de Zicatela si quieres terminar el día sin cruzar de nuevo la ciudad."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Un día de playa por tu cuenta",
+        "texto": "elige Carrizalillo o Zicatela según lo que quieras hacer y reserva el presupuesto de excursión para una salida fuera del centro."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Laguna de Manialtepec",
+        "texto": "compara una salida diurna para observar aves con una nocturna de bioluminiscencia. Pregunta por las condiciones de observación antes de contratar.",
+        "fuente": {
+          "titulo": "Puerto Escondido: laguna de Manialtepec",
+          "url": "https://www.puerto-escondido.mx/es/destinations/laguna-de-maniatepec/"
+        }
+      }
+    ]
   },
   {
     "slug": "puebla",
@@ -734,7 +1250,28 @@
       "credito": "Catedral de Puebla, México, 2013-10-11, DD 03.JPG · Diego Delso · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Catedral_de_Puebla,_M%C3%A9xico,_2013-10-11,_DD_03.JPG",
       "licencia": "https://creativecommons.org/licenses/by-sa/3.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Comida de mercado",
+        "texto": "combina el centro con una visita al Mercado El Carmen y prueba una cemita o elige un sitio para comer mole."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Zócalo, biblioteca y El Parián",
+        "texto": "son paradas que puedes agrupar a pie. Revisa las entradas a la Palafoxiana antes de decidir si sumas otro museo.",
+        "fuente": {
+          "titulo": "Museos Puebla: Biblioteca Palafoxiana",
+          "url": "https://museospuebla.puebla.gob.mx/museos/item/11-biblioteca-palafoxiana"
+        }
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Cholula con tiempo para caminar",
+        "texto": "alterna la zona arqueológica y el santuario con la plaza de San Pedro. Si el grupo tiene ritmos distintos, acuerden dónde encontrarse después."
+      }
+    ]
   },
   {
     "slug": "monterrey",
@@ -763,7 +1300,28 @@
       "credito": "Macroplaza de Monterrey y alrededores - 6.jpg · ProtoplasmaKid · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Macroplaza_de_Monterrey_y_alrededores_-_6.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una noche en Barrio Antiguo",
+        "texto": "busca cena o música después de recorrer la Macroplaza. Deja Fundidora para otra jornada si quieres detenerte en sus museos."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Santa Lucía a pie o en bote",
+        "texto": "si el grupo quiere controlar el gasto, compara el paseo caminando con el recorrido guiado en embarcación y decide en qué tramo subir."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Montaña cerca de la ciudad",
+        "texto": "elige Chipinque o La Huasteca según el tipo de recorrido. Confirma el acceso y la distancia desde tu hospedaje antes de reservar un traslado.",
+        "fuente": {
+          "titulo": "Visit México: Nuevo León, naturaleza y aventura",
+          "url": "https://visitmexico.com/es/itinerario/25/nuevo-leon-naturaleza-y-aventura"
+        }
+      }
+    ]
   },
   {
     "slug": "cozumel",
@@ -793,7 +1351,28 @@
       "credito": "Los Murcielagos, San Gervasio.JPG · Puchku · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Los_Murcielagos,_San_Gervasio.JPG",
       "licencia": "https://creativecommons.org/licenses/by-sa/3.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Comida en San Miguel",
+        "texto": "dedica un rato al centro y al malecón antes de volver al ferry. Si te hospedas en la isla, deja la cena para después del recorrido costero."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Transporte por el sur",
+        "texto": "si viajan varias personas, compara el costo de una excursión, un traslado acordado o un vehículo de alquiler para visitar Punta Sur."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Faro y laguna de Punta Sur",
+        "texto": "pregunta por los tramos que puedes recorrer, el tiempo entre paradas y qué actividades están incluidas en la entrada.",
+        "fuente": {
+          "titulo": "Cozumel Parks: Punta Sur",
+          "url": "https://cozumelparks.com/es/punta-sur"
+        }
+      }
+    ]
   },
   {
     "slug": "republica-dominicana",
@@ -822,7 +1401,28 @@
       "credito": "Calle las Damas, Santo Domingo, Zona Colonial.jpg · Desox7x · Versión WebP de Discover México",
       "fuente": "https://commons.wikimedia.org/wiki/File:Calle_las_Damas,_Santo_Domingo,_Zona_Colonial.jpg",
       "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Sobremesa en la Zona Colonial",
+        "texto": "recorre Calle Las Damas antes de elegir un lugar para cenar cerca de la Plaza de España."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Elige una sola costa si tienes pocos días",
+        "texto": "compara el dinero y el tiempo de los traslados si intentas combinar Punta Cana y Samaná en una estancia corta."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Los Haitises desde Samaná",
+        "texto": "busca un itinerario que indique desde qué muelle sale y qué paradas recorre entre manglares y formaciones rocosas.",
+        "fuente": {
+          "titulo": "Turismo de República Dominicana: Samaná",
+          "url": "https://www.godominicanrepublic.com/destinations/samana"
+        }
+      }
+    ]
   },
   {
     "slug": "tokio",
@@ -851,7 +1451,28 @@
       "credito": "Sensoji 2023.jpg · Akonnchiroll · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg",
       "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Comida entre Asakusa y Ueno",
+        "texto": "recorre Kappabashi si te interesa la cocina japonesa y sigue a Ameyoko para buscar bocados y pequeños restaurantes.",
+        "fuente": {
+          "titulo": "GO TOKYO: itinerario de tres días",
+          "url": "https://www.gotokyo.org/en/story/walks-and-tours/best-of-tokyo/index.html"
+        }
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Compara tarjetas por trayecto",
+        "texto": "un pase de metro puede convenir si casi todo tu itinerario usa la red incluida. Cuantifica por separado los tramos de tren o del aeropuerto."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Un paseo largo por el este de Tokio",
+        "texto": "une Sensō-ji, Kappabashi y el parque Ueno a pie si quieres disfrutar los cambios de barrio sin depender de una visita guiada."
+      }
+    ]
   },
   {
     "slug": "argentina",
@@ -880,7 +1501,32 @@
       "credito": "Puerto Madero, Buenos Aires (40689219792) (cropped).jpg · Deensel · Versión WebP de Discover México",
       "fuente": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg",
       "licencia": "https://creativecommons.org/licenses/by/2.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Pausa en San Telmo",
+        "texto": "combina el Mercado de San Telmo con las calles cercanas a la plaza Dorrego y reserva la noche para un espectáculo si te interesa el tango.",
+        "fuente": {
+          "titulo": "Turismo de Buenos Aires: San Telmo",
+          "url": "https://turismo.buenosaires.gob.ar/es/recorrido/san-telmo"
+        }
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Buenos Aires más una región",
+        "texto": "antes de sumar otro vuelo, compara qué puedes hacer con más noches en una sola base. Revisa qué equipaje permite cada tramo doméstico."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Circuitos de Iguazú",
+        "texto": "averigua qué pasarelas están abiertas el día de tu visita. Deja otra jornada libre si también te interesa ver las cataratas desde Brasil.",
+        "fuente": {
+          "titulo": "Parques Nacionales de Argentina: cómo llegar a Iguazú",
+          "url": "https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/horarios-como-llegar"
+        }
+      }
+    ]
   },
   {
     "slug": "brasil",
@@ -909,7 +1555,28 @@
       "credito": "Aerial Foz de Iguaçu 26 Nov 2005.jpg · Mariordo (Mario Roberto Durán Ortiz) · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Comida bahiana en Salvador",
+        "texto": "si visitas el Pelourinho, reserva tiempo para probar acarajé en el barrio o elegir una comida más larga en otra parte de la ciudad."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Una región con menos vuelos",
+        "texto": "compara quedarte en Río y sus alrededores con sumar Foz o Salvador. Asegúrate de contar el viaje entre el aeropuerto y el hospedaje."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Pasarelas de Iguaçu",
+        "texto": "visita el lado brasileño si buscas la panorámica de las cataratas. Revisa qué incluye la entrada y deja aparte el tiempo si vas a cruzar también al lado argentino.",
+        "fuente": {
+          "titulo": "Visit Brasil: Foz do Iguaçu",
+          "url": "https://visitbrasil.com/location/foz-do-iguacu-pt"
+        }
+      }
+    ]
   },
   {
     "slug": "roma",
@@ -938,7 +1605,28 @@
       "credito": "Pantheon (Rome) - Right side and front.jpg · NikonZ7II · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una parada para comer en Testaccio",
+        "texto": "explora un mercado o una trattoria del barrio en un día en el que no tengas dos visitas con horario fijo."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Entradas por separado o combinadas",
+        "texto": "lee qué circuito ofrece cada boleto del Coliseo y el Foro. Completa el día a pie por las plazas si prefieres limitar el número de entradas."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Vía Apia Antica",
+        "texto": "elige un tramo para caminar o pedalear y reserva por separado los sitios cerrados que quieras visitar en el camino.",
+        "fuente": {
+          "titulo": "Turismo Roma: paseo por la Vía Apia",
+          "url": "https://www.turismoroma.it/it/itinerari/la-appia-antica"
+        }
+      }
+    ]
   },
   {
     "slug": "san-antonio",
@@ -967,7 +1655,28 @@
       "credito": "Riverwalk20.jpg · Kkmd (talk · contribs) · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Riverwalk20.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Un almuerzo en Pearl",
+        "texto": "dedica una tarde al distrito y camina junto al río antes de regresar al tramo central del River Walk."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Caminar o tomar un barco",
+        "texto": "recorre gratis el paseo peatonal y compara el precio de un paseo guiado si prefieres escuchar la historia de la zona."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "La ruta de las misiones",
+        "texto": "empieza en Mission San José y decide cuánto quieres avanzar hacia las otras misiones según el calor y el transporte del que dispongas.",
+        "fuente": {
+          "titulo": "Visit San Antonio: misiones históricas",
+          "url": "https://www.visitsanantonio.com/things-to-do/san-antonio-missions/"
+        }
+      }
+    ]
   },
   {
     "slug": "toronto",
@@ -996,7 +1705,28 @@
       "credito": "Toronto Islands 2026-10-31.jpg · JK Liu · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Toronto_Islands_2026-10-31.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Comida en Kensington Market",
+        "texto": "compara los puestos y pequeños restaurantes del barrio y sigue a Chinatown si quieres recorrer dos zonas a pie."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Escoge un mirador",
+        "texto": "puedes reservar una entrada para subir a la CN Tower o dedicar el gasto al ferry y fotografiar la ciudad desde las islas."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Senderos entre las islas",
+        "texto": "elige el desembarco según lo que vayas a hacer. Centre Island funciona para un primer paseo; Ward’s Island conviene si buscas un recorrido más tranquilo.",
+        "fuente": {
+          "titulo": "Destination Ontario: Toronto Islands",
+          "url": "https://www.destinationontario.com/en-ca/attractions/toronto-islands"
+        }
+      }
+    ]
   },
   {
     "slug": "canada",
@@ -1025,7 +1755,28 @@
       "credito": "Lake Louise - Canada.jpg · David Zhang · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Lake_Louise_-_Canada.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/2.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una tarde en Granville Island",
+        "texto": "si tu ruta pasa por Vancouver, combina el mercado con un paseo por False Creek. Es una parada cómoda si el grupo quiere elegir comidas diferentes."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Compara bases en las Rocosas",
+        "texto": "suma hospedaje, vehículo o transporte y estacionamiento antes de elegir Banff o Lake Louise. Decide con qué excursiones quieres llenar cada día."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Acceso a Lake Louise y Moraine Lake",
+        "texto": "revisa qué opciones de transporte necesitan reserva y desde dónde salen antes de fijar el orden de ambos lagos.",
+        "fuente": {
+          "titulo": "Parks Canada: acceso a Lake Louise y Moraine Lake",
+          "url": "https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/louise"
+        }
+      }
+    ]
   },
   {
     "slug": "tijuana",
@@ -1054,7 +1805,28 @@
       "credito": "Panoramica Paseo Del Rio.jpg · Urbaner44 · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Panoramica_Paseo_Del_Rio.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una vuelta por Mercado Hidalgo",
+        "texto": "dedica tiempo a sus puestos antes o después de recorrer Zona Río. Si se alarga la sobremesa, pasa el paseo de Playas para otro día.",
+        "fuente": {
+          "titulo": "Escape to Mexico: Tijuana",
+          "url": "https://escapetomexico.com/es/tijuana-es/"
+        }
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Entradas del CECUT",
+        "texto": "consulta qué exposición, función o espacio te interesa. Agrúpalo con una parada cerca del mercado para evitar otro traslado."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Costa al final de la tarde",
+        "texto": "combina el paseo por Playas de Tijuana con una parada para observar el Pacífico. Deja margen para volver desde la costa si cenas en el centro."
+      }
+    ]
   },
   {
     "slug": "nuevo-vallarta",
@@ -1083,7 +1855,28 @@
       "credito": "Paisaje de playa.jpg · Emiliano Montufar Tostado · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Paisaje_de_playa.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Comida en Bucerías",
+        "texto": "organiza una salida para pasear por el pueblo y comer frente al mar, y deja el regreso abierto si vas por tu cuenta."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Hotel con playa o salida diaria",
+        "texto": "compara las comidas y actividades incluidas con el costo de moverte a playas o pueblos vecinos varios días.",
+        "fuente": {
+          "titulo": "Turismo de Bahía de Banderas: Playa Nuevo Nayarit",
+          "url": "https://turismo.bahiadebanderas.gob.mx/playas/playa-nuevo-nayarit/"
+        }
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Paseo desde la marina",
+        "texto": "para una salida por Bahía de Banderas, confirma el punto de embarque, cuánto dura la navegación y qué paradas están previstas."
+      }
+    ]
   },
   {
     "slug": "punta-mita",
@@ -1112,7 +1905,28 @@
       "credito": "PLAYA LITIBU (4).jpg · Ferfive · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:PLAYA_LITIBU_%284%29.jpg",
       "licencia": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una tarde en El Anclote",
+        "texto": "combina un paseo por la costa del pueblo con una comida de mar y deja la excursión en barco para una mañana aparte."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Compara el recorrido ofrecido",
+        "texto": "algunas salidas a Marietas se centran en navegación o snorkel. Antes de pagar, confirma si una visita a Playa del Amor está incluida y autorizada."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Islas Marietas con operador autorizado",
+        "texto": "pregunta por el punto de embarque, el tipo de recorrido y las restricciones vigentes según el área que quieras visitar.",
+        "fuente": {
+          "titulo": "CONANP: Parque Nacional Islas Marietas",
+          "url": "https://www.gob.mx/conanp/documentos/parque-nacional-islas-marietas?state=published"
+        }
+      }
+    ]
   },
   {
     "slug": "veracruz",
@@ -1141,7 +1955,28 @@
       "credito": "Veracruz.jpg · Eduardo Pavon · Adaptación a WebP",
       "fuente": "https://commons.wikimedia.org/wiki/File:Veracruz.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/2.0/"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Café y paseo por el puerto",
+        "texto": "después del malecón, busca un café lechero y deja tiempo para recorrer Los Portales o cenar cerca del Zócalo."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Un día por el centro",
+        "texto": "agrupa los portales, el malecón y una comida en el mercado Hidalgo. Deja el traslado a Boca del Río para otra jornada."
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Una visita al fuerte",
+        "texto": "reserva tiempo para llegar a San Juan de Ulúa desde el centro y revisa si quieres hacer el recorrido por tu cuenta o con un guía.",
+        "fuente": {
+          "titulo": "INAH: Fuerte de San Juan de Ulúa",
+          "url": "https://lugares.inah.gob.mx/es/node/4903"
+        }
+      }
+    ]
   },
   {
     "slug": "tulum",
@@ -1170,6 +2005,31 @@
       "credito": "Beach at Tulum Mexico.jpg · Lridgard · Versión WebP de Discover México",
       "fuente": "https://commons.wikimedia.org/wiki/File:Beach_at_Tulum_Mexico.jpg",
       "licencia": "https://creativecommons.org/licenses/by-sa/3.0"
-    }
+    },
+    "recomendaciones": [
+      {
+        "personaje": "Chente",
+        "titulo": "Una comida en el pueblo",
+        "texto": "después de la zona arqueológica, compara dónde comer en el centro según lo que planees hacer por la tarde."
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Separa las entradas y traslados",
+        "texto": "consulta qué acceso necesitas para entrar a la zona arqueológica y qué incluye antes de contratar un traslado o una visita guiada.",
+        "fuente": {
+          "titulo": "INAH: visita a Tulum",
+          "url": "https://lugares.inah.gob.mx/es/node/5786"
+        }
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Paisajes distintos de Sian Ka’an",
+        "texto": "pregunta si el itinerario visita lagunas y canales de Muyil o la costa de Punta Allen. Confirma el lugar de salida y el tiempo real de traslado.",
+        "fuente": {
+          "titulo": "CONANP: Arrecifes de Sian Ka’an",
+          "url": "https://simec.conanp.gob.mx/informacion/ficha/84?reg=9"
+        }
+      }
+    ]
   }
 ]
