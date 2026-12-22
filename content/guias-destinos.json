@@ -1,0 +1,1175 @@
+[
+  {
+    "slug": "las-vegas",
+    "nombre": "Las Vegas",
+    "alcance": "Localidad",
+    "descripcion": "Dedica una noche a Las Vegas Boulevard y reserva otro momento para Fremont Street o para conocer el paisaje del desierto.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "The Strip. Recorre a pie un tramo entre Bellagio, Caesars Palace y The Venetian para ver cómo cambia el ambiente de un hotel a otro.",
+          "Fremont Street. Dedica una noche al centro histórico, con sus marquesinas y la bóveda luminosa de Fremont Street Experience.",
+          "Red Rock Canyon. Si tienes medio día, elige un mirador o un sendero de acuerdo con el tiempo y el calor."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Agrupa tus planes por zona. Las distancias entre hoteles suelen sentirse más largas de lo que parecen en el mapa.",
+          "Si compras entradas para un espectáculo, confirma en qué hotel está el teatro y cuánto tardas en llegar desde tu hospedaje."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Las Vegas Boulevard de noche con luces de tráfico y fachadas iluminadas",
+      "credito": "Las Vegas Strip at night 2023.jpg · YosemiteYamper · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_at_night_2023.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "slug": "cancun",
+    "nombre": "Cancún",
+    "alcance": "Localidad",
+    "descripcion": "Combina las playas de la Zona Hotelera con un día en Isla Mujeres o una visita cultural cerca de la costa.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Playa Delfines. Empieza en el mirador sobre el Caribe y deja tiempo para caminar por la orilla.",
+          "Museo Maya y San Miguelito. Combina la colección arqueológica con el sendero que recorre los vestigios junto al museo.",
+          "Isla Mujeres. Cruza en ferry y dedica unas horas a Playa Norte o a recorrer el centro a pie."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Confirma la terminal de salida y la hora del ferry de vuelta antes de organizar tu día en Isla Mujeres.",
+          "Lleva una bolsa para guardar el teléfono y una muda seca si vas a combinar playa con traslados."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Vista del mar Caribe desde Playa Delfines, en Cancún",
+      "credito": "Playa Delfines.jpg · Pikilita1024 · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Playa_Delfines.jpg",
+      "licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "slug": "rio-de-janeiro",
+    "nombre": "Río de Janeiro",
+    "alcance": "Localidad",
+    "descripcion": "Dedica una mañana a un mirador y otra a recorrer la costa entre Copacabana, Arpoador e Ipanema.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Pan de Azúcar. Sube en teleférico desde Urca para ver cómo se abre la bahía de Guanabara.",
+          "Cristo Redentor. Elige una mañana con buena visibilidad para subir al Corcovado y ver la ciudad desde arriba.",
+          "Arpoador e Ipanema. Camina por el paseo costero y haz una pausa frente al mar al final del día."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Deja margen para mover la visita a los miradores si hay nubes bajas.",
+          "Confirma el punto de embarque o encuentro de cada salida antes de cruzar la ciudad."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Bahía de Botafogo y Pan de Azúcar vistos desde lo alto en Río de Janeiro",
+      "credito": "Rio-panorama-Botafogo-Sugarloaf.jpg · Acediscovery · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rio-panorama-Botafogo-Sugarloaf.jpg",
+      "licencia": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "slug": "punta-cana",
+    "nombre": "Punta Cana",
+    "alcance": "Localidad",
+    "descripcion": "Combina una mañana de playa con una salida al aire libre. Puedes elegir según el ritmo de tu viaje.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Playa Bávaro. Un plan tranquilo para empezar. Pregunta en el hotel cuál es el acceso a pie más cómodo.",
+          "Ojos Indígenas. Recorre senderos y lagunas de agua dulce. Confirma el acceso y qué lagunas se pueden visitar ese día.",
+          "Isla Saona. Si eliges una salida en catamarán, confirma el punto de recogida, qué incluye y la hora estimada de vuelta.",
+          "Playa Macao. Busca pescado al estilo dominicano en la zona. Si te interesa una clase de surf, consulta las condiciones con el operador."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Antes de salir del hotel. Confirma dónde te recoge el transporte y guarda la dirección de regreso. Si tu servicio ya está contratado, lleva una copia del voucher.",
+          "Qué llevar a playa o excursión. Prepara agua, sombrero, protector solar y una bolsa para el celular. Para los senderos, lleva calzado cómodo.",
+          "Cómo elegir una excursión. Pregunta cuánto dura, si incluye transporte y comidas, y qué pasa si cambian las condiciones. Deja margen entre la vuelta y tu siguiente plan."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "/assets/punta-cana.webp",
+      "alt": "Playa de Punta Cana con arena clara y mar turquesa",
+      "credito": "Punta Cana Beach 01 · NoonIcarus",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Punta_Cana_Beach_01.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "slug": "cuba",
+    "nombre": "Cuba",
+    "alcance": "País",
+    "descripcion": "Empieza por La Habana para conocer sus plazas y su malecón. Si tienes más días, combina la capital con el paisaje de Viñales o con las calles de Trinidad.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "La Habana Vieja. Recorre a pie la Plaza de Armas y la Plaza de la Catedral. Puedes seguir hacia el Capitolio y el Paseo del Prado.",
+          "Viñales. Busca un mirador sobre los mogotes o una visita guiada por el valle.",
+          "Trinidad. Camina por las calles empedradas alrededor de la Plaza Mayor y dedica tiempo a sus museos."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Para salir de La Habana, confirma los traslados y si te conviene pasar una noche fuera antes de volver a la capital.",
+          "Guarda la dirección de tu alojamiento y las confirmaciones de transporte para consultarlas sin conexión."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Capitolio de La Habana visto desde una azotea",
+      "credito": "El Capitolio Havana Cuba.jpg · Nigel Pacquette · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:El_Capitolio_Havana_Cuba.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "slug": "colombia",
+    "nombre": "Colombia",
+    "alcance": "País",
+    "descripcion": "Organiza tu viaje según lo que más te interese. Bogotá ofrece museos y barrios históricos, Cartagena combina arquitectura y Caribe, y el Eje Cafetero invita a pasar más tiempo al aire libre.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Bogotá. Dedica una mañana a La Candelaria y al Museo del Oro para conocer el centro histórico.",
+          "Cartagena de Indias. Recorre la ciudad amurallada a pie y sigue hacia las plazas y murales de Getsemaní.",
+          "Eje Cafetero. Combina una visita a una finca con Salento o con una caminata en el valle de Cocora."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Si visitas varias regiones, cuenta el traslado como parte del día al decidir cuántas actividades reservar.",
+          "Empaca pensando en el clima de cada parada. Para Bogotá conviene una capa ligera y para Cartagena ropa fresca."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Calle peatonal del centro histórico de Cartagena de Indias",
+      "credito": "Cartagena old town.JPG · Robert Schediwy · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cartagena_old_town.JPG",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "slug": "medellin",
+    "nombre": "Medellín",
+    "alcance": "Localidad",
+    "descripcion": "Combina una mañana de arte en el centro con una vista del valle desde el Metrocable o una visita guiada en la Comuna 13.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Plaza Botero y Museo de Antioquia. Recorre las esculturas al aire libre y entra al museo si quieres ampliar la visita.",
+          "Comuna 13. Busca un recorrido con guía local para entender la historia del barrio y sus murales.",
+          "Parque Arví. Si buscas un plan al aire libre, dedica medio día al parque y confirma cómo llegar en Metrocable."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Lleva calzado cómodo para las pendientes y escaleras.",
+          "Si planeas visitar Guatapé, reserva un día distinto del que dediques a los recorridos por la ciudad."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Panorámica del nororiente de Medellín",
+      "credito": "Medellin panorama.jpg · Fabioj · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Medellin_panorama.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "slug": "nueva-york",
+    "nombre": "Nueva York",
+    "alcance": "Localidad",
+    "descripcion": "Arma el itinerario por barrios. Puedes dedicar un día a Midtown y Central Park, y otro al sur de Manhattan y Brooklyn.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Central Park y el Met. Combina un paseo por el parque con una visita al Museo Metropolitano de Arte.",
+          "Puente de Brooklyn y DUMBO. Cruza a pie desde Manhattan y termina junto al río con vistas al perfil de la ciudad.",
+          "High Line y Chelsea Market. Recorre el parque elevado y baja a Chelsea para comer o seguir hacia el West Village."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Deja tiempo para caminar entre paradas, incluso cuando el tramo en metro sea corto.",
+          "Si quieres un mirador al atardecer o una función en Broadway, revisa horarios y entradas al ordenar el resto del día."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Rascacielos de Manhattan vistos desde la otra orilla del río",
+      "credito": "NYC Manhattan Skyline.JPG · Lesekreis · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:NYC_Manhattan_Skyline.JPG",
+      "licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "slug": "puerto-vallarta",
+    "nombre": "Puerto Vallarta",
+    "alcance": "Localidad",
+    "descripcion": "Combina un paseo por el centro y el Malecón con una tarde de playa en la Zona Romántica o una salida hacia el sur de la bahía.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Malecón y centro. Recorre las esculturas junto al mar y sube unas cuadras hacia la parroquia de Nuestra Señora de Guadalupe.",
+          "Playa Los Muertos. Camina por el muelle y deja tiempo para comer en la Zona Romántica.",
+          "Yelapa. Si quieres pasar el día fuera, busca una salida en lancha y acuerda el regreso antes de desembarcar."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Confirma el muelle de salida de tu excursión. El punto de embarque puede quedar lejos de tu hotel.",
+          "Si vas a caminar por el centro histórico, lleva calzado cómodo para calles empedradas y pendientes."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Paseo junto al mar en el Malecón de Puerto Vallarta",
+      "credito": "Malecon, Puerto Vallarta (27212709499).jpg · Andrew Milligan sumo · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Malecon%2C_Puerto_Vallarta_(27212709499).jpg",
+      "licencia": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "slug": "los-cabos",
+    "nombre": "Los Cabos",
+    "alcance": "Región",
+    "descripcion": "Combina el paisaje rocoso de Cabo San Lucas con el centro de San José del Cabo y una parada de playa en el corredor turístico.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "El Arco. Sal desde la marina de Cabo San Lucas para ver las formaciones rocosas de Finisterra desde el agua.",
+          "San José del Cabo. Recorre el centro a pie, desde la plaza hasta las galerías del Distrito del Arte.",
+          "Bahía de Santa María. Dedica una mañana a ver la ensenada o consulta las condiciones si quieres hacer snorkel."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Ubica tu hotel respecto a la marina y al centro de San José antes de decidir cómo moverte entre ambos.",
+          "Para una salida en lancha, confirma el punto de embarque y si el itinerario contempla bajar a una playa."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "El Arco y las formaciones rocosas de Cabo San Lucas desde el mar",
+      "credito": "Cabo San Lucas Rocks.jpg · The Jamoker · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cabo_San_Lucas_Rocks.jpg",
+      "licencia": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "slug": "ciudad-de-mexico",
+    "nombre": "Ciudad de México",
+    "alcance": "Localidad",
+    "descripcion": "Alterna el Centro Histórico con una mañana en Chapultepec y otra en Coyoacán.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Bellas Artes y Alameda. Recorre la plaza y las calles que llevan al Zócalo.",
+          "Bosque de Chapultepec. Elige el Museo Nacional de Antropología o el Castillo según lo que quieras conocer.",
+          "Coyoacán. Camina entre el Jardín Centenario, el mercado y la plaza de Santa Catarina."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Agrupa las visitas por zona y revisa los días de cierre de cada museo."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Palacio de Bellas Artes en Ciudad de México",
+      "credito": "Palacio de Bellas Artes México City.jpg · Esparta Palma · Versión WebP de Discover México",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Palacio_de_Bellas_Artes_M%C3%A9xico_City.jpg",
+      "licencia": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "slug": "miami",
+    "nombre": "Miami",
+    "alcance": "Localidad",
+    "descripcion": "Reparte el viaje entre la costa de Miami Beach y los barrios de la ciudad al otro lado de la bahía.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "South Beach. Camina por Ocean Drive y fíjate en las fachadas art déco.",
+          "Little Havana. Recorre la Calle Ocho y haz una pausa para tomar café cubano.",
+          "Wynwood. Busca murales y galerías antes de comer en el barrio."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Cuenta el cruce de la bahía al ordenar las visitas de cada día."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Parque del Dominó en Little Havana, Miami",
+      "credito": "Little Havana Dominos Park.JPG · Infrogmation of New Orleans · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Little_Havana_Dominos_Park.JPG",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "slug": "playa-del-carmen",
+    "nombre": "Playa del Carmen",
+    "alcance": "Localidad",
+    "descripcion": "Usa el centro como base para alternar playa, comidas a pie y una salida por la costa.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Quinta Avenida. Recorre la zona peatonal al final de la tarde.",
+          "Parque Fundadores. Pasa por el Portal Maya y sigue hacia la orilla.",
+          "Cozumel. Dedica un día al paseo en ferry y al malecón de San Miguel."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Confirma el muelle y el último regreso antes de cruzar a Cozumel."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Palmeras junto a la costa de Playa del Carmen",
+      "credito": "PalmTreesWhiteSandPlayadelCarmen.jpg · Amber Funderburk Vyn · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:PalmTreesWhiteSandPlayadelCarmen.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "europa",
+    "nombre": "Europa",
+    "alcance": "Región",
+    "descripcion": "Arma una ruta por pocas ciudades y deja tiempo para pasear entre museos, mercados y barrios históricos.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Madrid. Recorre el Prado y el Retiro en una misma jornada.",
+          "París. Sigue el Sena entre la Île de la Cité y el exterior del Louvre.",
+          "Roma. Reserva una mañana para el Coliseo y el Foro Romano."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Al comparar tren y avión, suma el tiempo de llegar a cada estación o aeropuerto."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Coliseo de Roma visto desde el exterior",
+      "credito": "Colosseo 2020.jpg · FeaturedPics · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "madrid",
+    "nombre": "Madrid",
+    "alcance": "Localidad",
+    "descripcion": "Combina el arte del paseo del Prado con plazas del centro y caminatas por el Retiro.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Museo del Prado. Elige algunas salas antes de la visita para recorrerlas con calma.",
+          "Plaza Mayor y Madrid de los Austrias. Sigue a pie hacia la Plaza de Oriente y el Palacio Real.",
+          "Retiro. Pasea del Estanque Grande al Palacio de Cristal y vuelve por la Puerta de Alcalá."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Revisa si el museo o el palacio ofrecen entradas con hora."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Fachadas y balcones de la Plaza Mayor de Madrid",
+      "credito": "Madrid Plaza Mayor (48733706273).jpg · Jorge Franganillo · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Madrid_Plaza_Mayor_(48733706273).jpg",
+      "licencia": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "slug": "huatulco",
+    "nombre": "Huatulco",
+    "alcance": "Localidad",
+    "descripcion": "Elige una bahía para pasar la mañana y deja tiempo para caminar por La Crucecita al caer la tarde.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Santa Cruz. Pasea junto a la marina y consulta las salidas que recorren las bahías.",
+          "La Entrega. Acércate a la playa desde Santa Cruz y pregunta por las condiciones si quieres hacer snorkel.",
+          "La Crucecita. Recorre la plaza principal y cena en el centro."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Pregunta qué paradas incluye el paseo en lancha y cuánto tiempo tendrás en cada playa."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Vista elevada de la bahía de Santa Cruz, Huatulco",
+      "credito": "Bahía Santa Cruz en Huatulco.jpg · Arturo Alcalá Hernández · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bah%C3%ADa_Santa_Cruz_en_Huatulco.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "merida",
+    "nombre": "Mérida",
+    "alcance": "Localidad",
+    "descripcion": "Dedica tiempo al centro y al Paseo de Montejo antes de salir a conocer los alrededores de Yucatán.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Plaza Grande. Empieza por la catedral y recorre las calles del centro a pie.",
+          "Paseo de Montejo. Camina entre casonas o visita el Museo Regional de Antropología.",
+          "Uxmal. Reserva medio día para recorrer el sitio arqueológico y volver a Mérida."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Deja los trayectos a pie más largos para temprano y combina las horas de calor con una visita bajo techo."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Torres de la catedral de Mérida, Yucatán",
+      "credito": "Catedral de Yucatán.JPG · Nicklasmark · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Catedral_de_Yucat%C3%A1n.JPG",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "slug": "los-angeles",
+    "nombre": "Los Ángeles",
+    "alcance": "Localidad",
+    "descripcion": "Organiza el viaje por zonas. Puedes dedicar un día a Hollywood y Griffith y otro a la costa.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Griffith Observatory. Elige una tarde despejada para ver la ciudad desde la ladera.",
+          "Santa Monica. Recorre el muelle y el paseo costero hacia Venice.",
+          "Getty Center. Alterna salas y jardines para aprovechar la visita."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Comprueba el tiempo de traslado entre barrios antes de comprar entradas para el mismo día."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Cúpulas del Observatorio Griffith de Los Ángeles",
+      "credito": "Griffith observatory 2006.jpg · Matthew Field · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg",
+      "licencia": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "slug": "costa-rica",
+    "nombre": "Costa Rica",
+    "alcance": "País",
+    "descripcion": "Combina un paisaje volcánico con bosque nuboso o costa, según cuántos días tengas.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "La Fortuna. Busca vistas del volcán Arenal y elige un sendero acorde con tu tiempo.",
+          "Monteverde. Dedica una mañana al bosque nuboso y lleva una capa ligera para la lluvia.",
+          "Manuel Antonio. Combina los senderos del parque con un rato cerca del mar."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Revisa cómo reservar los parques y deja margen para los traslados entre regiones."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Volcán Arenal sobre el paisaje verde de Costa Rica",
+      "credito": "Arenal volcano from the northeast - Costa Rica - panoramio.jpg · belemita@gmail.com · Versión WebP de Discover México",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_from_the_northeast_-_Costa_Rica_-_panoramio.jpg",
+      "licencia": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  {
+    "slug": "mazatlan",
+    "nombre": "Mazatlán",
+    "alcance": "Localidad",
+    "descripcion": "Camina por el centro histórico, recorre un tramo del Malecón y deja una tarde para la playa.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Plazuela Machado. Recorre las calles del centro y ubica el Teatro Ángela Peralta.",
+          "Malecón. Elige un tramo para caminar frente al mar al atardecer.",
+          "Olas Altas. Dedica una pausa al paseo junto al agua y vuelve por el centro."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Decide de antemano si quieres hospedarte cerca del centro o de las playas de la Zona Dorada."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Costa y perfil urbano de Mazatlán vistos desde la orilla",
+      "credito": "MazatlánPanorámica.jpg · Dennis Sylvester Hurd · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Mazatl%C3%A1nPanor%C3%A1mica.jpg",
+      "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  {
+    "slug": "chicago",
+    "nombre": "Chicago",
+    "alcance": "Localidad",
+    "descripcion": "Aprovecha el río para conocer la arquitectura y sigue a pie hacia los parques junto al lago Míchigan.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Chicago Riverwalk. Observa los puentes y edificios desde la orilla o desde un recorrido en barco.",
+          "Millennium Park. Pasa por Cloud Gate y sigue por Grant Park.",
+          "Art Institute. Elige las colecciones que más te interesen antes de entrar."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Deja margen para el viento y los cambios de temperatura en el tramo junto al lago."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Edificios junto al Chicago Riverwalk",
+      "credito": "Chicago Riverwalk (51556708640).jpg · ajay_suresh · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Chicago_Riverwalk_(51556708640).jpg",
+      "licencia": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "slug": "riviera-maya",
+    "nombre": "Riviera Maya",
+    "alcance": "Región",
+    "descripcion": "Organiza las salidas por tramos de costa para combinar una zona arqueológica, playa y cenote.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Tulum. Recorre la zona arqueológica frente al Caribe.",
+          "Akumal. Busca un tramo para conocer la bahía y confirma las reglas de acceso al agua.",
+          "Cenotes. Elige uno cerca de tu ruta y pregunta si hay vestidores y equipo de flotación."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Agrupa los planes del sur y evita volver a cruzar el corredor en la misma jornada."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Templo del Dios del Viento frente al Caribe, en Tulum",
+      "credito": "Tulum - God of the Winds Temple 03.JPG · Martin Falbisoner · Versión WebP de Discover México",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Tulum_-_God_of_the_Winds_Temple_03.JPG",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "guadalajara",
+    "nombre": "Guadalajara",
+    "alcance": "Localidad",
+    "descripcion": "Combina el centro histórico con una tarde de artesanías o un recorrido por los paisajes de agave de Jalisco.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Centro. Camina de la catedral al Teatro Degollado y sigue al Hospicio Cabañas.",
+          "Tlaquepaque. Recorre el andador Independencia y busca talleres y galerías.",
+          "Tequila. Elige una visita a una destilería o un recorrido por los campos de agave."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Si vas a Tequila, reserva el traslado de ida y vuelta antes de elegir el recorrido."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Catedral y plaza del centro de Guadalajara",
+      "credito": "Catedral de Guadalajara, Jalisco.jpg · Sergio Estrada Flores · Versión WebP de Discover México",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Catedral_de_Guadalajara,_Jalisco.jpg",
+      "licencia": "https://creativecommons.org/licenses/by/4.0"
+    }
+  },
+  {
+    "slug": "puerto-escondido",
+    "nombre": "Puerto Escondido",
+    "alcance": "Localidad",
+    "descripcion": "Elige la playa según el tipo de visita que quieras y dedica una tarde a caminar o comer junto al mar.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Zicatela. Recorre la orilla para observar el surf y detente en sus cafés.",
+          "Carrizalillo. Baja las escaleras hacia la bahía si te apetece pasar la mañana junto al agua.",
+          "La Punta. Camina por el barrio y busca dónde ver el atardecer."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Consulta las condiciones del mar en la playa que elijas antes de entrar al agua."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Olas y playa en el extremo sur de Zicatela, Puerto Escondido",
+      "credito": "Al sur de Zicatela.jpg · aepedraza · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Al_sur_de_Zicatela.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  {
+    "slug": "puebla",
+    "nombre": "Puebla",
+    "alcance": "Localidad",
+    "descripcion": "Reserva un día para el centro de Puebla y otro para acercarte a Cholula si tu itinerario lo permite.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Zócalo y catedral. Empieza en la plaza y sigue hacia la Biblioteca Palafoxiana.",
+          "Barrio del Artista. Pasea por los talleres y continúa hasta El Parián.",
+          "Cholula. Dedica unas horas a la zona arqueológica y al santuario sobre la pirámide."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Revisa el horario de las visitas bajo techo y deja tiempo para comer en el centro."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Fachada y torres de la catedral de Puebla",
+      "credito": "Catedral de Puebla, México, 2013-10-11, DD 03.JPG · Diego Delso · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Catedral_de_Puebla,_M%C3%A9xico,_2013-10-11,_DD_03.JPG",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "slug": "monterrey",
+    "nombre": "Monterrey",
+    "alcance": "Localidad",
+    "descripcion": "Combina un paseo urbano con una jornada de montaña en los alrededores.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Macroplaza. Recorre sus plazas y elige entre el MARCO y los museos de historia de la zona.",
+          "Paseo Santa Lucía. Sigue el canal hacia Parque Fundidora y recorre sus espacios industriales.",
+          "Chipinque. Escoge un mirador o un sendero según el tiempo y el clima."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Si eliges una salida de montaña, comprueba el acceso y decide cómo regresar a la ciudad."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Macroplaza de Monterrey vista desde lo alto",
+      "credito": "Macroplaza de Monterrey y alrededores - 6.jpg · ProtoplasmaKid · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Macroplaza_de_Monterrey_y_alrededores_-_6.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "cozumel",
+    "nombre": "Cozumel",
+    "alcance": "Localidad",
+    "descripcion": "Dedica tiempo a San Miguel y elige una salida al mar o un recorrido por el extremo sur de la isla.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "San Miguel. Camina por el malecón y la plaza principal durante la tarde.",
+          "Arrecifes. Selecciona un recorrido de snorkel o buceo según tu experiencia.",
+          "San Gervasio. Recorre los conjuntos arqueológicos del interior de la isla, incluido Los Murciélagos.",
+          "Punta Sur. Recorre el parque y ubica el faro de Celarain antes de iniciar la visita."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Confirma dónde inicia la excursión y deja margen entre el regreso y la salida del ferry."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Vestigios del conjunto Los Murciélagos en San Gervasio, Cozumel",
+      "credito": "Los Murcielagos, San Gervasio.JPG · Puchku · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Los_Murcielagos,_San_Gervasio.JPG",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "slug": "republica-dominicana",
+    "nombre": "República Dominicana",
+    "alcance": "País",
+    "descripcion": "Combina la historia de Santo Domingo con una parada de playa o naturaleza en otra región.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Zona Colonial. Recorre la calle Las Damas, la Plaza de España y los alrededores de la catedral.",
+          "Punta Cana. Dedica una jornada a la costa de Bávaro o Macao.",
+          "Samaná. Si tienes más días, explora Las Terrenas y elige una salida según tu punto de hospedaje."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Confirma los traslados entre regiones antes de reservar excursiones en días consecutivos."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Calle Las Damas, en la Zona Colonial de Santo Domingo",
+      "credito": "Calle las Damas, Santo Domingo, Zona Colonial.jpg · Desox7x · Versión WebP de Discover México",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Calle_las_Damas,_Santo_Domingo,_Zona_Colonial.jpg",
+      "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  {
+    "slug": "tokio",
+    "nombre": "Tokio",
+    "alcance": "Localidad",
+    "descripcion": "Ordena el viaje por barrios para combinar templos, jardines, comida y calles comerciales.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Asakusa. Visita Sensō-ji y pasea por los alrededores del templo.",
+          "Shibuya y Harajuku. Combina el cruce de Shibuya con una caminata hacia el santuario Meiji.",
+          "Ueno. Dedica una mañana al parque y escoge uno de sus museos."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Guarda el nombre de la estación y la salida más cercana a tu hospedaje."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Templo Sensō-ji y sus visitantes en Asakusa, Tokio",
+      "credito": "Sensoji 2023.jpg · Akonnchiroll · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg",
+      "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  {
+    "slug": "argentina",
+    "nombre": "Argentina",
+    "alcance": "País",
+    "descripcion": "Elige una combinación de ciudad y paisaje que quepa en tus días de viaje.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Buenos Aires. Recorre San Telmo, la Plaza de Mayo o las avenidas de Recoleta.",
+          "Iguazú. Dedica una jornada a los circuitos que recorren las cataratas.",
+          "Bariloche. Busca miradores y paseos junto al lago Nahuel Huapi según la temporada."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Considera las distancias entre regiones antes de combinar más de dos paradas."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Diques y edificios de Puerto Madero, Buenos Aires",
+      "credito": "Puerto Madero, Buenos Aires (40689219792) (cropped).jpg · Deensel · Versión WebP de Discover México",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg",
+      "licencia": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "slug": "brasil",
+    "nombre": "Brasil",
+    "alcance": "País",
+    "descripcion": "Dedica varios días a una región o combina Río con Iguaçu si tienes tiempo para otro traslado.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Río de Janeiro. Alterna miradores con una caminata entre Copacabana e Ipanema.",
+          "Foz de Iguaçu. Reserva medio día para las pasarelas del lado brasileño de las cataratas.",
+          "Salvador. Recorre el Pelourinho y busca una tarde junto al mar en Barra."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Planea los traslados nacionales antes de fijar las actividades de cada día."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Vista aérea de las cataratas del Iguazú en la frontera de Brasil y Argentina",
+      "credito": "Aerial Foz de Iguaçu 26 Nov 2005.jpg · Mariordo (Mario Roberto Durán Ortiz) · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "roma",
+    "nombre": "Roma",
+    "alcance": "Localidad",
+    "descripcion": "Combina los sitios arqueológicos con barrios y plazas que se pueden recorrer a pie.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Coliseo y Foro Romano. Reserva una mañana para el conjunto arqueológico.",
+          "Panteón y Piazza Navona. Camina entre plazas del centro y deja tiempo para las iglesias cercanas.",
+          "Trastevere. Cruza el Tíber para recorrer sus calles y cenar en el barrio."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Consulta los accesos con hora y agrupa los monumentos cercanos para evitar vueltas."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Pórtico y fachada del Panteón de Roma",
+      "credito": "Pantheon (Rome) - Right side and front.jpg · NikonZ7II · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "san-antonio",
+    "nombre": "San Antonio",
+    "alcance": "Localidad",
+    "descripcion": "Organiza una jornada junto al río y otra para conocer las misiones y los barrios cercanos.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "River Walk. Recorre a pie el tramo del centro o compara los paseos en barco.",
+          "El Álamo. Elige una visita al conjunto histórico cerca del paseo del río.",
+          "Mission San José. Si tienes más tiempo, visita una de las misiones al sur del centro."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Ubica dónde termina tu paseo junto al río antes de decidir cómo volver al hospedaje."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Paseo peatonal al lado del río en San Antonio",
+      "credito": "Riverwalk20.jpg · Kkmd (talk · contribs) · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Riverwalk20.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "slug": "toronto",
+    "nombre": "Toronto",
+    "alcance": "Localidad",
+    "descripcion": "Alterna el paseo junto al lago con mercados y barrios del centro.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Harbourfront. Camina por el borde del lago y ubica las salidas hacia las islas.",
+          "Toronto Islands. Dedica medio día a sus senderos y vistas de la ciudad desde el agua.",
+          "St. Lawrence Market y Distillery District. Combina una parada para comer con un recorrido a pie por las antiguas calles industriales."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Si cruzas a las islas, revisa el puerto y la hora del ferry de regreso."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Vista aérea de las islas de Toronto junto a la ciudad",
+      "credito": "Toronto Islands 2026-10-31.jpg · JK Liu · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Toronto_Islands_2026-10-31.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "canada",
+    "nombre": "Canadá",
+    "alcance": "País",
+    "descripcion": "Escoge una región según quieras recorrer ciudades, lagos de montaña o la costa del Pacífico.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Toronto y Niágara. Combina paseos urbanos junto al lago Ontario con una salida a las cataratas.",
+          "Banff y Lake Louise. Dedica tiempo a los senderos y miradores de las Rocosas.",
+          "Vancouver. Recorre el borde costero de Stanley Park y el mercado de Granville Island."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Comprueba los traslados entre regiones y las opciones de acceso a parques según la temporada."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "manual.webp",
+      "alt": "Lago Louise en el Parque Nacional Banff, Canadá",
+      "credito": "Lake Louise - Canada.jpg · David Zhang · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Lake_Louise_-_Canada.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  },
+  {
+    "slug": "tijuana",
+    "nombre": "Tijuana",
+    "alcance": "Localidad",
+    "descripcion": "Combina el Centro con una tarde de museos o comida en la Zona Río.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Avenida Revolución. Recorre sus cuadras y detente en los pasajes y cafés del Centro.",
+          "CECUT. Reserva unas horas para las exposiciones del Centro Cultural Tijuana.",
+          "Playas de Tijuana. Camina cerca de la costa si quieres añadir una salida frente al Pacífico."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Ten en cuenta la distancia entre Playas, Centro y Zona Río al decidir dónde comer."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Vista panorámica de la zona urbana de Tijuana",
+      "credito": "Panoramica Paseo Del Rio.jpg · Urbaner44 · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Panoramica_Paseo_Del_Rio.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "nuevo-vallarta",
+    "nombre": "Nuevo Vallarta",
+    "alcance": "Localidad",
+    "descripcion": "Usa la costa de Bahía de Banderas como base para descansar y visitar localidades cercanas de Nayarit.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Playa de Nuevo Vallarta. Dedica la mañana a caminar por la orilla y conocer los accesos cercanos a tu hospedaje.",
+          "Marina. Explora los alrededores y revisa dónde salen los paseos en barco.",
+          "Bucerías. Haz una salida corta para recorrer sus calles y comer cerca del mar."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Busca también Nuevo Nayarit al consultar rutas y direcciones de la zona."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "manual.webp",
+      "alt": "Playa de Nuevo Vallarta, Nayarit",
+      "credito": "Paisaje de playa.jpg · Emiliano Montufar Tostado · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Paisaje_de_playa.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "slug": "punta-mita",
+    "nombre": "Punta Mita",
+    "alcance": "Localidad",
+    "descripcion": "Deja tiempo para el mar y planea por separado las salidas desde localidades vecinas de la Riviera Nayarit.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "El Anclote. Recorre la zona de playa y escoge un lugar para comer frente a la bahía.",
+          "Paseo en barco. Si te interesan las Islas Marietas, confirma desde dónde zarpa y qué paradas incluye.",
+          "Sayulita o San Pancho. Elige una localidad cercana para caminar y regresar a Punta Mita el mismo día."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Pregunta qué accesos a la playa quedan cerca de tu hospedaje antes de salir a pie."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "manual.webp",
+      "alt": "Playa Litibú, cerca de Punta Mita",
+      "credito": "PLAYA LITIBU (4).jpg · Ferfive · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:PLAYA_LITIBU_%284%29.jpg",
+      "licencia": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "slug": "veracruz",
+    "nombre": "Veracruz",
+    "alcance": "Localidad",
+    "descripcion": "Combina la historia portuaria del centro con un tramo costero hacia Boca del Río.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Zócalo y Malecón. Camina entre las plazas, los portales y el puerto.",
+          "San Juan de Ulúa. Dedica unas horas a recorrer la fortaleza y su historia.",
+          "Boca del Río. Planea una tarde de comida junto a la costa y un paseo por la orilla."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Agrupa el centro y la fortaleza en una jornada y deja el paseo hacia Boca del Río para otra."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "manual.webp",
+      "alt": "Vista del puerto de Veracruz",
+      "credito": "Veracruz.jpg · Eduardo Pavon · Adaptación a WebP",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Veracruz.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  },
+  {
+    "slug": "tulum",
+    "nombre": "Tulum",
+    "alcance": "Localidad",
+    "descripcion": "Divide el día entre los vestigios frente al mar y un paseo al aire libre en los alrededores.",
+    "secciones": [
+      {
+        "titulo": "Qué hacer",
+        "puntos": [
+          "Zona arqueológica. Recorre los senderos y observa la costa desde los miradores del conjunto.",
+          "Cenotes. Escoge uno cerca de tu ruta y confirma qué incluye el acceso.",
+          "Sian Ka’an. Si tienes un día completo, compara recorridos guiados y puntos de partida."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "puntos": [
+          "Ubica la distancia entre el centro, la zona hotelera y cada excursión antes de elegir el transporte."
+        ]
+      }
+    ],
+    "imagen": {
+      "archivo": "portada.webp",
+      "alt": "Playa junto a los acantilados de Tulum",
+      "credito": "Beach at Tulum Mexico.jpg · Lridgard · Versión WebP de Discover México",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Beach_at_Tulum_Mexico.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  }
+]

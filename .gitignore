@@ -17,3 +17,6 @@ tmp-*.webp
 
 .DS_Store
 Thumbs.db
+
+/public/destinos/index.html
+/public/destinos/*/index.html

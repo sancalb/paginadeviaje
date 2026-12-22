@@ -1,4 +1,4 @@
-import { createReadStream, existsSync, statSync } from "node:fs";
+import { createReadStream, existsSync, readFileSync, statSync } from "node:fs";
 import { createServer } from "node:http";
 import { extname, isAbsolute, join, normalize, relative, resolve } from "node:path";
 import { Readable } from "node:stream";
@@ -13,6 +13,10 @@ const host = process.env.HOST || "0.0.0.0";
 const allowedRootFiles = new Set(["index.html", "styles.css", "script.js"]);
 const allowedPublicPath = /^public[/\\]/;
 const allowedDataPath = /^data[/\\].+\.json$/;
+const legacyDestinationPaths = new Set(
+  JSON.parse(readFileSync(new URL("./data/destinations.json", import.meta.url), "utf8"))
+    .destinations.map(({ slug }) => `destinos/${slug}`),
+);
 const contactAssets = new Set(["/contact-form.css", "/contact-form.js"]);
 const postContact = createContactHandler({ site: "deviaje" });
 const staticPageRoutes = new Map([
@@ -56,6 +60,15 @@ function resolveRequestPath(url) {
     return join(root, "discover-mexico", "public", requestUrl.pathname.slice(1));
   }
   const cleanPath = decodeURIComponent(requestUrl.pathname).replace(/^\/+/, "");
+  if (cleanPath === "destinos" || cleanPath.startsWith("destinos/")) {
+    const destinationPath = /^destinos(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)?\/?$/.test(cleanPath)
+      ? join(root, "public", cleanPath, "index.html")
+      : /^destinos\/(?:fichas\.css|[a-z0-9]+(?:-[a-z0-9]+)*\/imagenes\/portada\.webp)$/.test(cleanPath)
+        ? join(root, "public", cleanPath)
+        : null;
+    if (destinationPath && existsSync(destinationPath)) return destinationPath;
+    return legacyDestinationPaths.has(cleanPath.replace(/\/$/, "")) ? join(root, "index.html") : null;
+  }
   const staticPage = staticPageRoutes.get(cleanPath.replace(/\/$/, ""));
   const normalized = normalize(staticPage || cleanPath || "index.html");
   const resolved = resolve(root, normalized);
@@ -138,6 +151,10 @@ function start(port) {
     }
 
     const filePath = resolveRequestPath(request.url || "/");
+    if (!filePath) {
+      response.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" }).end("Página no encontrada.");
+      return;
+    }
     const extension = extname(filePath).toLowerCase();
     const contentType = mimeTypes[extension] || "application/octet-stream";
 
@@ -146,6 +163,10 @@ function start(port) {
       "Cache-Control": "no-store",
     });
 
+    if (request.method === "HEAD") {
+      response.end();
+      return;
+    }
     const stream = createReadStream(filePath);
     stream.on("error", () => response.destroy());
     stream.pipe(response);
