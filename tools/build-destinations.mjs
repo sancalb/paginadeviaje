@@ -1,5 +1,6 @@
 import { access, readFile, writeFile } from "node:fs/promises";
 import { renderDestinationEditorial, whatsappUrl } from "../lib/destination-editorial.mjs";
+import { renderDestinationIndex } from "../lib/destination-index.mjs";
 
 const source = new URL("../content/guias-destinos.json", import.meta.url);
 const home = await readFile(new URL("../index.html", import.meta.url), "utf8");
@@ -11,33 +12,6 @@ const esc = value => String(value).replace(/[&<>"']/g, char => entities[char]);
 function enlace(url) {
   if (new URL(url).protocol !== "https:") throw new Error("Se requiere un enlace HTTPS para el crédito.");
   return esc(url);
-}
-
-function pagina(titulo, descripcion, path, cuerpo) {
-  return `<!doctype html>
-<html lang="es-MX">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${esc(titulo)} | deviaje.mx</title>
-  <meta name="description" content="${esc(descripcion)}">
-  <link rel="canonical" href="https://www.deviaje.mx${path}">
-  <link rel="icon" href="/public/assets/brand/mark-orange.png">
-  <link rel="stylesheet" href="/destinos/fichas.css">
-</head>
-<body>
-  <header class="bar">
-    <div class="guia bar-inner">
-      <a class="brand" href="/" aria-label="deviaje.mx, inicio">deviaje<span>.mx</span></a>
-      <a class="contacto" href="/#contacto">Habla con tu asesor</a>
-    </div>
-  </header>
-  <main class="guia">
-${cuerpo}
-  </main>
-</body>
-</html>
-`;
 }
 
 const personajes = new Map([
@@ -170,15 +144,7 @@ for (const guia of guias) {
 }
 
 const lista = guias.toSorted((a, b) => a.nombre.localeCompare(b.nombre, "es-MX"));
-const descripcion = "Explora las guías de viaje de deviaje y encuentra ideas para planear tu próximo viaje.";
-const cuerpo = `    <section class="guia-portada" aria-labelledby="destinos-titulo">
-      <div><h1 id="destinos-titulo">Destinos</h1><p>${descripcion}</p></div>
-      <img class="explorador" src="/public/assets/characters/diego-cutout.webp" alt="Diego, el Explorador de Destinos" decoding="async">
-    </section>
-    <ul class="guia-lista">
-${lista.map(({ nombre, slug, alcance }) => `      <li><a href="/destinos/${slug}/">${esc(nombre)}<small>${esc(alcance)}</small></a></li>`).join("\n")}
-    </ul>`;
-await writeFile(new URL("index.html", output), pagina("Destinos", descripcion, "/destinos/", cuerpo));
+await writeFile(new URL("index.html", output), renderDestinationIndex({ lista, home, esc }));
 const urls = ["/destinos/", ...lista.map(({ slug }) => `/destinos/${slug}/`)];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

@@ -3,14 +3,14 @@ const menu = header.querySelector("[data-nav]");
 const toggle = header.querySelector("[data-menu-toggle]");
 const subnav = document.querySelector(".editorial-subnav");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
-const stops = Array.from(subnav.querySelectorAll("a"), link => [link, document.querySelector(link.hash)]);
+const stops = Array.from(subnav?.querySelectorAll("a") ?? [], link => [link, document.querySelector(link.hash)]);
 let current = null;
 let pending = false;
 
 function updateNavigation() {
   pending = false;
   header.classList.toggle("is-scrolled", scrollY > 20);
-  const boundary = header.offsetHeight + subnav.offsetHeight + 44;
+  const boundary = header.offsetHeight + (subnav?.offsetHeight ?? 0) + 44;
   const active = stops.findLast(([, section]) => section.getBoundingClientRect().top <= boundary)?.[0];
   if (active === current) return;
   current?.removeAttribute("aria-current");
