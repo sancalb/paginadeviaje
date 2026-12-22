@@ -113,3 +113,24 @@ figcaption { border-bottom: 1px solid var(--borde); padding: 10px clamp(16px, 4v
 @media (max-width: 750px) {
   .planes-grid { grid-template-columns: 1fr; }
 }
+
+.guia-bloque { margin-top: 25px; }
+.guia-bloque h2 { margin: 0 0 .75rem; font: 650 1.7rem/1.2 Georgia, serif; }
+.galeria-grid, .tours-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 12px; }
+.galeria-foto, .tour-carta { background: #fffefa; border: 1px solid var(--borde); border-radius: 16px; }
+.galeria-foto { overflow: hidden; margin: 0; }
+.galeria-foto > a { display: block; }
+.galeria-foto > a:focus-visible { outline-offset: -4px; }
+.galeria-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.galeria-foto figcaption { padding: 10px 12px; border: 0; }
+.galeria-foto figcaption span { display: block; }
+.tours-grid { list-style: none; margin: .75rem 0 0; padding: 0; align-items: start; }
+.tour-carta { padding: 14px; }
+.tour-carta > p { margin: 0 0 .6rem; }
+.tour-carta h3 { margin: 0 0 .45rem; font: 650 1.3rem/1.2 Georgia, serif; }
+.tour-enlace, .tour-whatsapp summary { padding: 8px 11px; min-height: 44px; border-radius: 9px; font-size: .9rem; font-weight: 650; }
+.tour-enlace { display: inline-flex; align-items: center; border: 1px solid #a1aea1; text-decoration: none; }
+.tour-enlace:hover { background: #eae8dc; }
+.tour-whatsapp { margin-top: .55rem; }
+.tour-whatsapp summary { color: white; background: #17473f; cursor: pointer; }
+.tour-sucursales { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .5rem; }

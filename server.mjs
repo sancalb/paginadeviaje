@@ -63,7 +63,7 @@ function resolveRequestPath(url) {
   if (cleanPath === "destinos" || cleanPath.startsWith("destinos/")) {
     const destinationPath = /^destinos(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)?\/?$/.test(cleanPath)
       ? join(root, "public", cleanPath, "index.html")
-      : /^destinos\/(?:fichas\.css|[a-z0-9]+(?:-[a-z0-9]+)*\/imagenes\/portada\.webp)$/.test(cleanPath)
+      : /^destinos\/(?:fichas\.css|[a-z0-9]+(?:-[a-z0-9]+)*\/imagenes\/(?:portada|galeria-[1-9]\d*)\.webp)$/.test(cleanPath)
         ? join(root, "public", cleanPath)
         : null;
     if (destinationPath && existsSync(destinationPath)) return destinationPath;

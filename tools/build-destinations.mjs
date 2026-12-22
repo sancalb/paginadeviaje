@@ -58,8 +58,92 @@ function planesDePersonajes(recomendaciones) {
   }).join("\n");
 }
 
+const sucursales = [
+  ["Monterrey", "528117803429"],
+  ["Guadalajara", "523334855963"],
+];
+
+async function galeriaDeDestino(galeria, carpeta, path) {
+  if (!galeria.length) throw new Error(`Galería vacía: ${path}`);
+  const figuras = await Promise.all(galeria.map(async foto => {
+    const { archivo, lugar, titulo, autor, licencia, fuente, ancho, alto } = foto;
+    if (!/^(?:portada|galeria-[1-9]\d*)\.webp$/.test(archivo) || !lugar || !autor ||
+        !Number.isInteger(ancho) || ancho < 1 || !Number.isInteger(alto) || alto < 1) {
+      throw new Error(`Foto de galería inválida: ${path}`);
+    }
+    await access(new URL(`imagenes/${archivo}`, carpeta));
+    const src = `${path}imagenes/${archivo}`;
+    return `        <figure class="galeria-foto">
+          <a href="${src}" aria-label="Ampliar foto de ${esc(lugar)}"><img src="${src}" alt="${esc(lugar)}" width="${ancho}" height="${alto}" loading="lazy" decoding="async"></a>
+          <figcaption><strong>${esc(lugar)}</strong>
+            <span class="nota"><a href="${enlace(fuente)}">${esc(titulo)} · ${esc(autor)}</a> · <a href="${enlace(licencia)}">Licencia</a> · Versión WebP</span>
+          </figcaption>
+        </figure>`;
+  }));
+  return `    <section class="guia-bloque" id="galeria" aria-labelledby="galeria-titulo">
+      <h2 id="galeria-titulo">Galería</h2>
+      <div class="galeria-grid">
+${figuras.join("\n")}
+      </div>
+    </section>`;
+}
+
+function cartaTour({ titulo, url, duracion, lugar, recomendacion }, destino) {
+  const civitatis = new URL(url);
+  if (civitatis.origin !== "https://www.civitatis.com" ||
+      !/^\/(?:es|mx)\/[a-z0-9-]+\/[a-z0-9-]+\/$/.test(civitatis.pathname) ||
+      !titulo || !lugar || !recomendacion) {
+    throw new Error(`Tour inválido en ${destino}: ${titulo}`);
+  }
+  civitatis.searchParams.set("aid", "77918");
+  const mensaje = [
+    "Hola, vi este tour de Civitatis en deviaje.mx y me gustaría cotizarlo.",
+    `Guía: ${destino}`,
+    `Actividad: ${titulo}`,
+    `Catálogo: ${lugar}`,
+    `Ficha: ${civitatis.href}`,
+    "¿Me ayudan a confirmar disponibilidad, precio final y punto de encuentro?",
+  ].join("\n");
+  const enlaces = sucursales.map(([nombre, numero]) => {
+    const whatsapp = new URL(`https://wa.me/${numero}`);
+    whatsapp.searchParams.set("text", mensaje);
+    return `            <a class="tour-enlace" href="${enlace(whatsapp.href)}" target="_blank" rel="noopener noreferrer">WhatsApp ${nombre}</a>`;
+  }).join("\n");
+
+  return `        <li class="tour-carta">
+          <p class="nota">${esc(lugar)}${duracion ? ` · ${esc(duracion)}` : ""}</p>
+          <h3>${esc(titulo)}</h3>
+          <p>${esc(recomendacion)}</p>
+          <a class="tour-enlace" href="${enlace(civitatis.href)}" target="_blank" rel="sponsored noopener noreferrer">Ver en Civitatis</a>
+          <details class="tour-whatsapp">
+            <summary>Cotizar por WhatsApp</summary>
+            <div class="tour-sucursales">
+${enlaces}
+            </div>
+          </details>
+        </li>`;
+}
+
+function toursDeDestino(tours, nombre) {
+  const cuerpo = tours.length ? `      <p class="nota">Elige una actividad y una sucursal para abrir WhatsApp con la consulta preparada. El precio y la disponibilidad se confirman para tu fecha.</p>
+      <ul class="tours-grid">
+${tours.map(tour => cartaTour(tour, nombre)).join("\n")}
+      </ul>` : `      <p>Consulta con un asesor por actividades en ${esc(nombre)}.</p>
+      <div class="tour-sucursales">
+${sucursales.map(([sucursal, numero]) => {
+    const whatsapp = new URL(`https://wa.me/${numero}`);
+    whatsapp.searchParams.set("text", `Hola, vi la guía de ${nombre} en deviaje.mx. ¿Me ayudan a cotizar actividades en el destino?`);
+    return `        <a class="tour-enlace" href="${enlace(whatsapp.href)}" target="_blank" rel="noopener noreferrer">WhatsApp ${sucursal}</a>`;
+  }).join("\n")}
+      </div>`;
+  return `    <section class="guia-bloque" id="tours" aria-labelledby="tours-titulo">
+      <h2 id="tours-titulo">${tours.length ? "Tours recomendados de Civitatis" : "Cotiza actividades en el destino"}</h2>
+${cuerpo}
+    </section>`;
+}
+
 const slugs = new Set();
-for (const { slug, nombre, alcance, descripcion, secciones, imagen, recomendaciones } of guias) {
+for (const { slug, nombre, alcance, descripcion, secciones, imagen, recomendaciones, galeria, tours } of guias) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || slugs.has(slug) || !descripcion || !secciones.length) {
     throw new Error(`Ficha inválida o duplicada: ${slug}`);
   }
@@ -97,6 +181,8 @@ for (const { slug, nombre, alcance, descripcion, secciones, imagen, recomendacio
       <a href="#guia">Guía del destino</a>
 ${secciones.map(({ titulo }, index) => `      <a href="#seccion-${index + 1}">${esc(titulo)}</a>`).join("\n")}
       <a href="#mas-planes">Más planes</a>
+      <a href="#galeria">Galería</a>
+      <a href="#tours">Tours y cotización</a>
     </nav>
     <article class="ficha" id="guia" aria-labelledby="guia-titulo">
       <figure class="foto">
@@ -115,7 +201,9 @@ ${detalles}
       <div class="planes-grid">
 ${planesDePersonajes(recomendaciones)}
       </div>
-    </section>`;
+    </section>
+${await galeriaDeDestino(galeria, folder, path)}
+${toursDeDestino(tours, nombre)}`;
   await mkdir(folder, { recursive: true });
   await writeFile(new URL("index.html", folder), pagina(nombre, descripcion, path, cuerpo));
 }
