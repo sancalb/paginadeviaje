@@ -20,6 +20,9 @@ const legacyDestinationPaths = new Set(
 const contactAssets = new Set(["/contact-form.css", "/contact-form.js"]);
 const postContact = createContactHandler({ site: "deviaje" });
 const staticPageRoutes = new Map([
+  ["grupales/las-vegas-2027", "public/grupales/las-vegas-2027/index.html"],
+  ["grupales/las-vegas-2027/estilos.css", "public/grupales/las-vegas-2027/estilos.css"],
+  ["grupales/las-vegas-2027/las-vegas.webp", "public/grupales/las-vegas-2027/las-vegas.webp"],
   ["cuentas", "public/cuentas/index.html"],
   ["trabaja-con-nosotros", "public/trabaja-con-nosotros/index.html"],
   ["trabaja-con-nosotros/promotor-de-ventas", "public/trabaja-con-nosotros/promotor-de-ventas.html"],
