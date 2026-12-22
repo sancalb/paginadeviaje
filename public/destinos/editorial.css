@@ -148,3 +148,9 @@
 @media (prefers-reduced-motion: reduce) {
   .destination-editorial .galeria-foto img, .editorial-related-card img { transition: none; }
 }
+
+.destination-editorial .editorial-itinerario h3 { margin: 0; color: var(--navy); font-size: clamp(1.1rem, 2vw, 1.45rem); line-height: 1.15; }
+.destination-editorial .tour-carta .tour-whatsapp { margin-top: auto; }
+
+.destination-editorial .galeria-foto:only-child { grid-column: 1 / -1; }
+.destination-editorial .lightbox-controls[hidden] { display: none; }

@@ -75,6 +75,7 @@ if (gallery.length && typeof dialog?.showModal === "function") {
   let position = 0;
   let opener;
   let startX;
+  dialog.querySelector(".lightbox-controls").hidden = gallery.length < 2;
 
   function show(index) {
     position = (index + gallery.length) % gallery.length;

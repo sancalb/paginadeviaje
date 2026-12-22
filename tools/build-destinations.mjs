@@ -64,35 +64,28 @@ ${figuras.join("\n")}
     </section>`;
 }
 
-function cartaTour({ titulo, url, duracion, lugar, recomendacion }, destino, path, galeria) {
-  const civitatis = new URL(url);
-  if (civitatis.origin !== "https://www.civitatis.com" ||
-      !/^\/(?:es|mx)\/[a-z0-9-]+\/[a-z0-9-]+\/$/.test(civitatis.pathname) ||
-      !titulo || !lugar || !recomendacion) {
-    throw new Error(`Tour inválido en ${destino}: ${titulo}`);
+function cartaTour({ titulo, duracion, descripcion, lugar }, destino, path, galeria) {
+  if (!titulo?.trim() || !descripcion?.trim() || !duracion?.trim()) {
+    throw new Error(`Actividad incompleta en ${destino}: ${titulo}`);
   }
-  civitatis.searchParams.set("aid", "77918");
   const mensaje = [
-    "Hola, vi este tour de Civitatis en deviaje.mx y me gustaría cotizarlo.",
-    `Guía: ${destino}`,
-    `Actividad: ${titulo}`,
-    `Catálogo: ${lugar}`,
-    `Ficha: ${civitatis.href}`,
+    `Hola, quiero pedir esta actividad en ${destino}: ${titulo}.`,
+    lugar && `Zona de referencia: ${lugar}`,
+    `Duración orientativa: ${duracion}`,
+    `Descripción: ${descripcion}`,
     "¿Me ayudan a confirmar disponibilidad, precio final y punto de encuentro?",
-  ].join("\n");
+  ].filter(Boolean).join("\n");
   const enlaces = sucursales.map(([nombre, numero]) => {
     const whatsapp = whatsappUrl(numero, mensaje);
     return `            <a class="tour-enlace" href="${enlace(whatsapp)}" target="_blank" rel="noopener noreferrer">WhatsApp ${nombre}</a>`;
   }).join("\n");
-
   const foto = galeria.find(imagen => titulo.toLowerCase().includes(imagen.lugar.split(",")[0].toLowerCase()));
   return `        <li class="tour-carta">${foto ? `\n          <img class="tour-cover" src="${path}imagenes/${foto.archivo}" alt="${esc(foto.lugar)}" width="${foto.ancho}" height="${foto.alto}" loading="lazy" decoding="async">` : ""}
-          <p class="nota">Civitatis · ${esc(lugar)}${duracion ? ` · ${esc(duracion)}` : ""}</p>
           <h3>${esc(titulo)}</h3>
-          <p>${esc(recomendacion)}</p>
-          <a class="button button-secondary" href="${enlace(civitatis.href)}" target="_blank" rel="sponsored noopener noreferrer">Ver actividad</a>
+          <p class="nota">Duración orientativa · ${esc(duracion)}</p>
+          <p>${esc(descripcion)}</p>
           <details class="tour-whatsapp">
-            <summary class="button button-primary">Cotizar con un asesor</summary>
+            <summary class="button button-primary">Pedir por WhatsApp</summary>
             <div class="tour-sucursales">
 ${enlaces}
             </div>
@@ -101,7 +94,7 @@ ${enlaces}
 }
 
 function toursDeDestino(tours, nombre, path, galeria) {
-  const cuerpo = tours.length ? `      <p class="nota">Elige una actividad y una sucursal para abrir WhatsApp con la consulta preparada. El precio y la disponibilidad se confirman para tu fecha.</p>
+  const cuerpo = tours.length ? `      <p class="nota">Elige una sucursal para pedir la actividad. El asesor confirma la duración, el precio y la disponibilidad para tu fecha.</p>
       <ul class="tours-grid">
 ${tours.map(tour => cartaTour(tour, nombre, path, galeria)).join("\n")}
       </ul>` : `      <p>Consulta con un asesor por actividades en ${esc(nombre)}.</p>
@@ -125,7 +118,7 @@ const slugs = new Set();
 for (const guia of guias) {
   const { slug, nombre, descripcion, secciones, recomendaciones, galeria, tours, temas } = guia;
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || slugs.has(slug) || !descripcion ||
-      secciones.length < 2 || !temas?.length) {
+      secciones.length < 2 || !temas?.length || !guia.itinerario?.length) {
     throw new Error(`Ficha inválida o duplicada: ${slug}`);
   }
   slugs.add(slug);
