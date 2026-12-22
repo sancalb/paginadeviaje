@@ -69,6 +69,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
         "ancho": 1440,
         "alto": 960
+      },
+      {
+        "lugar": "Gran Cañón, Arizona",
+        "titulo": "Canyon River Tree (165872763)",
+        "autor": "Lennart Sikkema",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg",
+        "licencia": "https://creativecommons.org/licenses/by/3.0",
+        "ancho": 960,
+        "alto": 616,
+        "archivo": "galeria-2.webp"
       }
     ],
     "tours": [
@@ -76,13 +86,15 @@
         "titulo": "Recorrido nocturno por el Strip y el centro",
         "duracion": "4 horas",
         "lugar": "Las Vegas",
-        "descripcion": "Recorre los principales corredores de entretenimiento cuando se encienden los neones, con paradas para ver las fachadas y el ambiente de noche. Recorre la ciudad después del atardecer. Pregunta en qué puntos del Strip o del centro se detiene."
+        "descripcion": "Recorre los principales corredores de entretenimiento cuando se encienden los neones, con paradas para ver las fachadas y el ambiente de noche. Recorre la ciudad después del atardecer. Pregunta en qué puntos del Strip o del centro se detiene.",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Excursión al Gran Cañón desde Las Vegas",
         "duracion": "9 - 11h",
         "lugar": "Las Vegas",
-        "descripcion": "Salida por carretera hacia el paisaje del desierto y los miradores del cañón. El sector visitado influye en el trayecto y las vistas. Reserva un día completo y confirma qué sector del cañón visitarás y qué comidas se incluyen."
+        "descripcion": "Salida por carretera hacia el paisaje del desierto y los miradores del cañón. El sector visitado influye en el trayecto y las vistas. Reserva un día completo y confirma qué sector del cañón visitarás y qué comidas se incluyen.",
+        "foto": "galeria-2.webp"
       }
     ],
     "pais": "Estados Unidos",
@@ -176,6 +188,26 @@
         "licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
         "ancho": 1440,
         "alto": 1080
+      },
+      {
+        "lugar": "Isla Mujeres, Quintana Roo",
+        "titulo": "Birds eye view of Isla Mujeres (4257542920)",
+        "autor": "Šarūnas Burdulis from USA",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Birds_eye_view_of_Isla_Mujeres_(4257542920).jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 722,
+        "archivo": "galeria-2.webp"
+      },
+      {
+        "lugar": "Chichén Itzá, Yucatán",
+        "titulo": "Chichen Itza 3.jpg",
+        "autor": "Daniel Schwen",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 511,
+        "archivo": "galeria-3.webp"
       }
     ],
     "tours": [
@@ -183,13 +215,15 @@
         "titulo": "Isla Mujeres en catamarán",
         "duracion": "7 - 9h",
         "lugar": "Cancun",
-        "descripcion": "Navega frente al Caribe, desembarca en la isla y reserva un tramo para caminar o estar en la playa. Compara este paseo con el ferry por tu cuenta. Pregunta cuánto tiempo libre tendrás en la isla y si se incluye el equipo de snorkel."
+        "descripcion": "Navega frente al Caribe, desembarca en la isla y reserva un tramo para caminar o estar en la playa. Compara este paseo con el ferry por tu cuenta. Pregunta cuánto tiempo libre tendrás en la isla y si se incluye el equipo de snorkel.",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Chichén Itzá y cenote Chichikan",
         "duracion": "12 - 13h",
         "lugar": "Cancun",
-        "descripcion": "Combina la visita a los edificios principales de Chichén Itzá con tiempo junto a un cenote en el entorno de Valladolid. Combina arqueología y cenote. Revisa qué entradas y cargos se pagan por separado."
+        "descripcion": "Combina la visita a los edificios principales de Chichén Itzá con tiempo junto a un cenote en el entorno de Valladolid. Combina arqueología y cenote. Revisa qué entradas y cargos se pagan por separado.",
+        "foto": "galeria-3.webp"
       }
     ],
     "pais": "México",
@@ -287,6 +321,16 @@
         "licencia": "https://creativecommons.org/licenses/by/4.0/",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Parque Nacional de Tijuca",
+        "titulo": "Floresta da Tijuca 60",
+        "autor": "Halley Pacheco de Oliveira",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Floresta_da_Tijuca_60.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-2.webp"
       }
     ],
     "tours": [
@@ -294,13 +338,15 @@
         "titulo": "Cristo Redentor y Pan de Azúcar",
         "duracion": "5 horas",
         "lugar": "Rio de Janeiro",
-        "descripcion": "Conoce dos miradores en una misma jornada y observa desde ellos las playas, los barrios y la bahía de Guanabara. Reúne dos miradores en una salida. Confirma si el acceso al tren de Corcovado y al teleférico está incluido en la modalidad elegida."
+        "descripcion": "Conoce dos miradores en una misma jornada y observa desde ellos las playas, los barrios y la bahía de Guanabara. Reúne dos miradores en una salida. Confirma si el acceso al tren de Corcovado y al teleférico está incluido en la modalidad elegida.",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Recorrido por el Parque Nacional de Tijuca",
         "duracion": "4 horas",
         "lugar": "Rio de Janeiro",
-        "descripcion": "Salida entre la vegetación del bosque urbano de Tijuca, con enfoque en sus caminos, miradores y paisaje. Úsalo como alternativa a una mañana de playa. Pregunta qué paradas del bosque se hacen a pie."
+        "descripcion": "Salida entre la vegetación del bosque urbano de Tijuca, con enfoque en sus caminos, miradores y paisaje. Úsalo como alternativa a una mañana de playa. Pregunta qué paradas del bosque se hacen a pie.",
+        "foto": "galeria-2.webp"
       }
     ],
     "pais": "Brasil",
@@ -406,6 +452,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
         "ancho": 960,
         "alto": 578
+      },
+      {
+        "lugar": "Costa de Punta Cana, República Dominicana",
+        "titulo": "Punta Cana",
+        "autor": "Ben Kucinski",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APunta_Cana.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 632,
+        "archivo": "galeria-3.webp"
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Zona Colonial de Santo Domingo",
+        "autor": "Desox7x",
+        "titulo": "Calle las Damas, Santo Domingo, Zona Colonial.jpg",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Calle_las_Damas,_Santo_Domingo,_Zona_Colonial.jpg",
+        "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -413,19 +479,22 @@
         "titulo": "Isla Saona en catamarán",
         "duracion": "9 - 12h",
         "lugar": "Punta Cana",
-        "descripcion": "Paseo marítimo hacia Saona y tiempo de playa antes de volver al continente. Para organizar tu día de playa, confirma el transporte desde tu hotel y cuánto tiempo se pasa en Saona."
+        "descripcion": "Paseo marítimo hacia Saona y tiempo de playa antes de volver al continente. Para organizar tu día de playa, confirma el transporte desde tu hotel y cuánto tiempo se pasa en Saona.",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Senderos y lagunas de Ojos Indígenas",
         "duracion": "3 horas",
         "lugar": "Punta Cana",
-        "descripcion": "Recorre el parque ecológico entre áreas de vegetación y lagunas de agua dulce. El recorrido se adapta a los accesos disponibles ese día. Elige esta opción si prefieres caminar entre lagunas. Revisa qué actividades acuáticas contempla el recorrido."
+        "descripcion": "Recorre el parque ecológico entre áreas de vegetación y lagunas de agua dulce. El recorrido se adapta a los accesos disponibles ese día. Elige esta opción si prefieres caminar entre lagunas. Revisa qué actividades acuáticas contempla el recorrido.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Excursión a Santo Domingo",
         "duracion": "9h - 11h 30m",
         "lugar": "Punta Cana",
-        "descripcion": "Viaja a la capital para recorrer el patrimonio de la Zona Colonial y conocer plazas y calles ligadas a la historia de la ciudad. Dedica un día a la capital y revisa qué visitas de la Zona Colonial están incluidas."
+        "descripcion": "Viaja a la capital para recorrer el patrimonio de la Zona Colonial y conocer plazas y calles ligadas a la historia de la ciudad. Dedica un día a la capital y revisa qué visitas de la Zona Colonial están incluidas.",
+        "foto": "galeria-4.webp"
       }
     ],
     "pais": "República Dominicana",
@@ -539,13 +608,15 @@
         "titulo": "Excursión al valle de Viñales",
         "duracion": "12 horas",
         "lugar": "La Habana",
-        "descripcion": "Salida desde La Habana hacia los miradores y paisajes de mogotes y cultivos del valle. Si tienes la base en La Habana, pregunta por el tiempo de carretera y cuánto podrás caminar por el valle."
+        "descripcion": "Salida desde La Habana hacia los miradores y paisajes de mogotes y cultivos del valle. Si tienes la base en La Habana, pregunta por el tiempo de carretera y cuánto podrás caminar por el valle.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Visita al Capitolio de La Habana",
         "duracion": "3 horas",
         "lugar": "La Habana",
-        "descripcion": "Recorrido sobre la arquitectura y la historia del Capitolio, con tiempo para seguir hacia el Prado al terminar. Combina la visita al Capitolio con un paseo por el Prado y deja libre el resto de la tarde para el casco antiguo."
+        "descripcion": "Recorrido sobre la arquitectura y la historia del Capitolio, con tiempo para seguir hacia el Prado al terminar. Combina la visita al Capitolio con un paseo por el Prado y deja libre el resto de la tarde para el casco antiguo.",
+        "foto": "portada.webp"
       }
     ],
     "pais": "Cuba",
@@ -639,6 +710,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
         "ancho": 1440,
         "alto": 1080
+      },
+      {
+        "lugar": "Barrio de La Candelaria, Bogotá",
+        "titulo": "Calle de La Candelaria Bogotá",
+        "autor": "Javier Benítez",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Calle_de_La_Candelaria_Bogot%C3%A1.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 500,
+        "alto": 667,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -646,13 +727,15 @@
         "titulo": "Senderismo por el valle de Cocora",
         "duracion": "8 horas",
         "lugar": "Salento",
-        "descripcion": "Caminata por el paisaje de palmas de cera, con una ruta que se elige según el tiempo, el desnivel y la experiencia del grupo. Pregunta por el desnivel, la distancia y el punto de inicio del sendero antes de reservar."
+        "descripcion": "Caminata por el paisaje de palmas de cera, con una ruta que se elige según el tiempo, el desnivel y la experiencia del grupo. Pregunta por el desnivel, la distancia y el punto de inicio del sendero antes de reservar.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Taller de café en La Candelaria",
         "duracion": "1h 30m",
         "lugar": "Bogota",
-        "descripcion": "Descubre métodos de preparación y compara aromas y perfiles de cafés colombianos durante una visita en Bogotá. Completa el paseo por el centro de Bogotá con una explicación sobre preparación y aromas del café."
+        "descripcion": "Descubre métodos de preparación y compara aromas y perfiles de cafés colombianos durante una visita en Bogotá. Completa el paseo por el centro de Bogotá con una explicación sobre preparación y aromas del café.",
+        "foto": "galeria-4.webp"
       }
     ],
     "pais": "Colombia",
@@ -746,6 +829,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
         "ancho": 960,
         "alto": 202
+      },
+      {
+        "lugar": "Guatapé, Antioquia",
+        "titulo": "Guatape",
+        "autor": "Allmhurach",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AGuatape.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -753,13 +846,15 @@
         "titulo": "Comuna 13 y Metrocable",
         "duracion": "3 horas",
         "lugar": "Medellin",
-        "descripcion": "Recorre el arte urbano de San Javier y conoce la perspectiva que ofrece el transporte elevado sobre el valle. Para una primera visita a San Javier, combina el arte urbano con la perspectiva del valle desde el Metrocable."
+        "descripcion": "Recorre el arte urbano de San Javier y conoce la perspectiva que ofrece el transporte elevado sobre el valle. Para una primera visita a San Javier, combina el arte urbano con la perspectiva del valle desde el Metrocable.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Excursión a Guatapé y navegación por el embalse",
         "duracion": "10 - 11h",
         "lugar": "Medellin",
-        "descripcion": "Desde Medellín, combina el pueblo de fachadas coloridas con un tramo de navegación y vistas al entorno de la Piedra. Separa este paseo de los planes de ciudad. Revisa cuánto tiempo habrá en el pueblo y qué parte se hace en barco."
+        "descripcion": "Desde Medellín, combina el pueblo de fachadas coloridas con un tramo de navegación y vistas al entorno de la Piedra. Separa este paseo de los planes de ciudad. Revisa cuánto tiempo habrá en el pueblo y qué parte se hace en barco.",
+        "foto": "galeria-4.webp"
       }
     ],
     "pais": "Colombia",
@@ -857,6 +952,16 @@
         "licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Statue of Liberty",
+        "titulo": "Front view of Statue of Liberty (cropped)",
+        "autor": "AskALotl",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg",
+        "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "ancho": 500,
+        "alto": 766,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -864,13 +969,15 @@
         "titulo": "Recorrido por barrios de Nueva York",
         "duracion": "4 - 5h",
         "lugar": "Nueva York",
-        "descripcion": "Conoce paisajes urbanos distintos de Manhattan, Brooklyn y otros distritos en un mismo bloque guiado. Planea esta salida si quieres recorrer varios barrios con guía. Confirma dónde termina para organizar el resto del día."
+        "descripcion": "Conoce paisajes urbanos distintos de Manhattan, Brooklyn y otros distritos en un mismo bloque guiado. Planea esta salida si quieres recorrer varios barrios con guía. Confirma dónde termina para organizar el resto del día.",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Estatua de la Libertad y Ellis Island",
         "duracion": "4 horas",
         "lugar": "Nueva York",
-        "descripcion": "Cruza el puerto para visitar las islas y conocer su papel en la historia migratoria de Nueva York. Comprueba si la modalidad incluye sólo el acceso a las islas o también los recintos que te interesan."
+        "descripcion": "Cruza el puerto para visitar las islas y conocer su papel en la historia migratoria de Nueva York. Comprueba si la modalidad incluye sólo el acceso a las islas o también los recintos que te interesan.",
+        "foto": "galeria-4.webp"
       }
     ],
     "pais": "Estados Unidos",
@@ -964,6 +1071,16 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0/",
         "ancho": 960,
         "alto": 641
+      },
+      {
+        "lugar": "Boca de Tomatlán, punto de partida hacia Colomitos",
+        "titulo": "Boca de Tomatlán",
+        "autor": "Andy Blackledge",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Boca_de_Tomatl%C3%A1n.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 638,
+        "archivo": "galeria-6.webp"
       }
     ],
     "tours": [
@@ -971,13 +1088,15 @@
         "titulo": "Majahuitas y Yelapa",
         "duracion": "8h 30m",
         "lugar": "Puerto Vallarta",
-        "descripcion": "Explora la costa al sur de la bahía en una salida marítima, con tiempo para conocer la orilla de Yelapa. Conviene si quieres conocer Yelapa sin coordinar lanchas por separado. Pregunta desde qué muelle sale."
+        "descripcion": "Explora la costa al sur de la bahía en una salida marítima, con tiempo para conocer la orilla de Yelapa. Conviene si quieres conocer Yelapa sin coordinar lanchas por separado. Pregunta desde qué muelle sale.",
+        "foto": "galeria-5.webp"
       },
       {
         "titulo": "Caminata costera y snorkel en Colomitos",
         "duracion": "6 - 7h",
         "lugar": "Puerto Vallarta",
-        "descripcion": "Combina senderos junto a la costa con una parada frente al agua en una de las calas del recorrido. Para una jornada activa, confirma el tramo a pie, si se incluye equipo y cómo se organiza el regreso."
+        "descripcion": "Combina senderos junto a la costa con una parada frente al agua en una de las calas del recorrido. Para una jornada activa, confirma el tramo a pie, si se incluye equipo y cómo se organiza el regreso.",
+        "foto": "galeria-6.webp"
       }
     ],
     "pais": "México",
@@ -1078,13 +1197,15 @@
         "titulo": "Paseo en barco con fondo de cristal",
         "duracion": "1 hora",
         "lugar": "Los Cabos",
-        "descripcion": "Contempla desde el agua las formaciones costeras y pregunta si el recorrido llega a El Arco. Pregunta por el muelle, las paradas y los cargos portuarios antes de comparar con una lancha privada."
+        "descripcion": "Contempla desde el agua las formaciones costeras y pregunta si el recorrido llega a El Arco. Pregunta por el muelle, las paradas y los cargos portuarios antes de comparar con una lancha privada.",
+        "foto": "portada.webp"
       },
       {
         "titulo": "San José del Cabo y degustación",
         "duracion": "4h 35m - 6h 50m",
         "lugar": "Los Cabos",
-        "descripcion": "Camina por el centro de San José del Cabo y complementa el recorrido con una parada de degustación. Combina el centro de San José con una degustación. Deja aparte el tiempo que quieras dedicar a galerías y cena."
+        "descripcion": "Camina por el centro de San José del Cabo y complementa el recorrido con una parada de degustación. Combina el centro de San José con una degustación. Deja aparte el tiempo que quieras dedicar a galerías y cena.",
+        "foto": "galeria-3.webp"
       }
     ],
     "pais": "México",
@@ -1177,6 +1298,16 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 1600,
         "alto": 1066
+      },
+      {
+        "lugar": "Canales de Xochimilco",
+        "titulo": "Xochimilco 01",
+        "autor": "The Land",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AXochimilco_01.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 598,
+        "alto": 900,
+        "archivo": "galeria-2.webp"
       }
     ],
     "tours": [
@@ -1184,13 +1315,15 @@
         "titulo": "Castillo de Chapultepec y Museo de Antropología",
         "duracion": "5 horas",
         "lugar": "Ciudad de Mexico",
-        "descripcion": "Combina dos miradas sobre la historia de México dentro del entorno del Bosque de Chapultepec. Compara el horario de ambas visitas y confirma cómo se traslada el grupo entre los recintos."
+        "descripcion": "Combina dos miradas sobre la historia de México dentro del entorno del Bosque de Chapultepec. Compara el horario de ambas visitas y confirma cómo se traslada el grupo entre los recintos.",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Coyoacán y paseo en trajinera por Xochimilco",
         "duracion": "9 horas",
         "lugar": "Ciudad de Mexico",
-        "descripcion": "Conoce plazas y calles del sur de la ciudad y navega por los canales desde un embarcadero de Xochimilco. Combina barrios del sur y trajinera si quieres concentrar el recorrido en un día. Pregunta cuánto tiempo libre habrá en Coyoacán."
+        "descripcion": "Conoce plazas y calles del sur de la ciudad y navega por los canales desde un embarcadero de Xochimilco. Combina barrios del sur y trajinera si quieres concentrar el recorrido en un día. Pregunta cuánto tiempo libre habrá en Coyoacán.",
+        "foto": "galeria-2.webp"
       }
     ],
     "pais": "México",
@@ -1283,6 +1416,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 1280,
         "alto": 960
+      },
+      {
+        "lugar": "Bahía de Biscayne, Miami",
+        "titulo": "Biscayne bay - downtown miami",
+        "autor": "alyssa BLACK.",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABiscayne_bay_-_downtown_miami.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-5.webp"
       }
     ],
     "tours": [
@@ -1290,13 +1433,15 @@
         "titulo": "Excursión a los Everglades",
         "duracion": "3h - 4h 30m",
         "lugar": "Miami",
-        "descripcion": "Conoce los humedales fuera del centro urbano y elige qué tipo de recorrido y observación te interesa. Confirma en qué entrada o sector de Everglades se desarrolla la excursión y cómo se organiza el regreso."
+        "descripcion": "Conoce los humedales fuera del centro urbano y elige qué tipo de recorrido y observación te interesa. Confirma en qué entrada o sector de Everglades se desarrolla la excursión y cómo se organiza el regreso.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Miami y paseo por la bahía de Biscayne",
         "duracion": "5h - 6h 30m",
         "lugar": "Miami",
-        "descripcion": "Combina una introducción a la ciudad con vistas de la costa urbana y sus islas desde el agua. Una opción para combinar la ciudad y la bahía. Revisa qué barrios se visitan y cuáles se recorren sólo en vehículo."
+        "descripcion": "Combina una introducción a la ciudad con vistas de la costa urbana y sus islas desde el agua. Una opción para combinar la ciudad y la bahía. Revisa qué barrios se visitan y cuáles se recorren sólo en vehículo.",
+        "foto": "galeria-5.webp"
       }
     ],
     "pais": "Estados Unidos",
@@ -1389,6 +1534,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Laguna de Kaan Luum",
+        "titulo": "Vista aérea de la laguna de Kaan Luum",
+        "autor": "Ivan Uriarte",
+        "fuente": "https://www.pexels.com/photo/aerial-view-of-a-lake-12316620/",
+        "licencia": "https://www.pexels.com/license/",
+        "ancho": 1120,
+        "alto": 840,
+        "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Playa de Akumal, Riviera Maya",
+        "titulo": "Akumal Beach - Mexico (4303204764).jpg",
+        "autor": "Serge Melki",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Akumal_Beach_-_Mexico_(4303204764).jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 1120,
+        "alto": 711
       }
     ],
     "tours": [
@@ -1396,13 +1561,15 @@
         "titulo": "Laguna de Kaan Luum y cenotes mayas",
         "duracion": "7 - 8h",
         "lugar": "Playa del Carmen",
-        "descripcion": "Alterna una laguna abierta con una visita a espacios de agua dulce del corredor al sur de Playa del Carmen. Si te interesa el agua dulce, pregunta por el tiempo en la laguna y qué cenotes se visitan."
+        "descripcion": "Alterna una laguna abierta con una visita a espacios de agua dulce del corredor al sur de Playa del Carmen. Si te interesa el agua dulce, pregunta por el tiempo en la laguna y qué cenotes se visitan.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Tulum, Akumal y cenote",
         "duracion": "8h 30m",
         "lugar": "Playa del Carmen",
-        "descripcion": "Reúne paisaje arqueológico costero y una actividad acuática en la misma jornada. Combina vestigios costeros y snorkel. Confirma qué equipo, entradas y traslados quedan incluidos."
+        "descripcion": "Reúne paisaje arqueológico costero y una actividad acuática en la misma jornada. Combina vestigios costeros y snorkel. Confirma qué equipo, entradas y traslados quedan incluidos.",
+        "foto": "galeria-5.webp"
       }
     ],
     "pais": "México",
@@ -1495,6 +1662,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 1280,
         "alto": 897
+      },
+      {
+        "lugar": "Río Sena en París",
+        "titulo": "The Seine in Paris",
+        "autor": "APK",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AThe_Seine_in_Paris.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-4.webp"
+      },
+      {
+        "lugar": "Museo del Prado",
+        "titulo": "Madrid - Museo del Prado",
+        "autor": "Tiia Monto",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMadrid_-_Museo_del_Prado.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 960,
+        "alto": 575,
+        "archivo": "galeria-5.webp"
       }
     ],
     "tours": [
@@ -1502,19 +1689,22 @@
         "titulo": "Paseo por el Sena en París",
         "duracion": "1 hora",
         "lugar": "Paris",
-        "descripcion": "Mira desde el agua los puentes y edificios que ordenan el centro histórico de París. Resérvalo para tu etapa en París y revisa el embarcadero antes de combinarlo con un museo."
+        "descripcion": "Mira desde el agua los puentes y edificios que ordenan el centro histórico de París. Resérvalo para tu etapa en París y revisa el embarcadero antes de combinarlo con un museo.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Coliseo, Foro y Palatino en Roma",
         "duracion": "2h 30m - 3h",
         "lugar": "Roma",
-        "descripcion": "Conecta tres conjuntos de la Roma antigua en un recorrido guiado por su arquitectura y paisaje urbano. Para tu etapa en Roma, confirma el acceso de la entrada y el orden del recorrido entre los tres sitios."
+        "descripcion": "Conecta tres conjuntos de la Roma antigua en un recorrido guiado por su arquitectura y paisaje urbano. Para tu etapa en Roma, confirma el acceso de la entrada y el orden del recorrido entre los tres sitios.",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Museo del Prado en Madrid",
         "duracion": "1h 30m",
         "lugar": "Madrid",
-        "descripcion": "Recorre una selección de pinturas y salas del Prado para ubicar distintos periodos y escuelas sin recorrer todo el museo en una sola visita. Para tu etapa en Madrid, elige un horario que te deje tiempo para recorrer el Retiro a pie."
+        "descripcion": "Recorre una selección de pinturas y salas del Prado para ubicar distintos periodos y escuelas sin recorrer todo el museo en una sola visita. Para tu etapa en Madrid, elige un horario que te deje tiempo para recorrer el Retiro a pie.",
+        "foto": "galeria-5.webp"
       }
     ],
     "temas": [
@@ -1606,6 +1796,26 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 1280,
         "alto": 768
+      },
+      {
+        "lugar": "Museo del Prado",
+        "titulo": "Madrid - Museo del Prado",
+        "autor": "Tiia Monto",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMadrid_-_Museo_del_Prado.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 960,
+        "alto": 575,
+        "archivo": "galeria-4.webp"
+      },
+      {
+        "lugar": "Palacio Real de Madrid",
+        "titulo": "Royal Palace of Madrid",
+        "autor": "Steven Lek",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ARoyal_Palace_of_Madrid.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 636,
+        "archivo": "galeria-5.webp"
       }
     ],
     "tours": [
@@ -1613,13 +1823,15 @@
         "titulo": "Visita al Museo del Prado",
         "duracion": "1h 30m",
         "lugar": "Madrid",
-        "descripcion": "Descubre una selección de obras de la colección y deja margen para explorar otras salas por tu cuenta si lo permite la entrada. Si es tu primera visita, esta opción te ayuda a elegir un recorrido entre las colecciones."
+        "descripcion": "Descubre una selección de obras de la colección y deja margen para explorar otras salas por tu cuenta si lo permite la entrada. Si es tu primera visita, esta opción te ayuda a elegir un recorrido entre las colecciones.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Palacio Real de Madrid",
         "duracion": "1h 30m - 2h",
         "lugar": "Madrid",
-        "descripcion": "Conoce las salas y espacios visitables del palacio y combina con un paseo por la Plaza de Oriente. Combina la salida con un paseo por la Plaza de Oriente. Confirma el idioma y los espacios que recorre la visita."
+        "descripcion": "Conoce las salas y espacios visitables del palacio y combina con un paseo por la Plaza de Oriente. Combina la salida con un paseo por la Plaza de Oriente. Confirma el idioma y los espacios que recorre la visita.",
+        "foto": "galeria-5.webp"
       }
     ],
     "pais": "España",
@@ -1719,13 +1931,15 @@
         "titulo": "Navegación por las bahías de Huatulco",
         "duracion": "7 horas",
         "lugar": "Huatulco",
-        "descripcion": "Recorre distintos tramos de costa para apreciar sus bahías y aparta tiempo para las paradas que más te interesen. Pregunta qué bahías se visitan, cuáles se observan desde el barco y dónde habrá tiempo para bajar."
+        "descripcion": "Recorre distintos tramos de costa para apreciar sus bahías y aparta tiempo para las paradas que más te interesen. Pregunta qué bahías se visitan, cuáles se observan desde el barco y dónde habrá tiempo para bajar.",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Senderismo y snorkel en Huatulco",
         "duracion": "3 - 4h",
         "lugar": "Huatulco",
-        "descripcion": "Alterna senderos del área protegida con una parada de exploración en el agua. Elige esta salida si quieres combinar senderos y agua. Consulta cuánto se camina y qué equipo incluye."
+        "descripcion": "Alterna senderos del área protegida con una parada de exploración en el agua. Elige esta salida si quieres combinar senderos y agua. Consulta cuánto se camina y qué equipo incluye.",
+        "foto": "galeria-3.webp"
       }
     ],
     "pais": "México",
@@ -1822,6 +2036,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 1280,
         "alto": 960
+      },
+      {
+        "lugar": "Hacienda Yaxcopoil, Yucatán",
+        "titulo": "Hacienda Yaxcopoil",
+        "autor": "Magister Mathematicae",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AHacienda_Yaxcopoil.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 540,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -1829,13 +2053,15 @@
         "titulo": "Excursión a Uxmal desde Mérida",
         "duracion": "6 horas",
         "lugar": "Mérida, Yucatán",
-        "descripcion": "Salida hacia el conjunto arqueológico de Uxmal para recorrer su arquitectura y el paisaje de la región Puuc. Dedica la mañana a la Pirámide del Adivino y el conjunto de Uxmal. Confirma cuánto cuesta la entrada al sitio si se cobra por separado."
+        "descripcion": "Salida hacia el conjunto arqueológico de Uxmal para recorrer su arquitectura y el paisaje de la región Puuc. Dedica la mañana a la Pirámide del Adivino y el conjunto de Uxmal. Confirma cuánto cuesta la entrada al sitio si se cobra por separado.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Uxmal y Hacienda Yaxcopoil",
         "duracion": "9 horas",
         "lugar": "Mérida, Yucatán",
-        "descripcion": "Combina una visita arqueológica con un recorrido de historia local en una hacienda de Yucatán. Si quieres conocer una hacienda además de la zona arqueológica, revisa qué accesos se pagan aparte."
+        "descripcion": "Combina una visita arqueológica con un recorrido de historia local en una hacienda de Yucatán. Si quieres conocer una hacienda además de la zona arqueológica, revisa qué accesos se pagan aparte.",
+        "foto": "galeria-4.webp"
       }
     ],
     "pais": "México",
@@ -1928,6 +2154,26 @@
         "licencia": "https://creativecommons.org/licenses/by/2.5",
         "ancho": 1280,
         "alto": 621
+      },
+      {
+        "lugar": "Cartel de Hollywood",
+        "titulo": "Hollywood Sign",
+        "autor": "Thomas Wolf, www.foto-tw.de",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AHollywood_Sign.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 653,
+        "archivo": "galeria-2.webp"
+      },
+      {
+        "lugar": "Venice Beach, California",
+        "titulo": "Venice Beach Boardwalk, Los Angeles, California, US",
+        "autor": "Clyde Charles Brown",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Venice_Beach_Boardwalk%2C_Los_Angeles%2C_California%2C_US.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-3.webp"
       }
     ],
     "tours": [
@@ -1935,13 +2181,15 @@
         "titulo": "Caminata hacia el cartel de Hollywood",
         "duracion": "1h - 2h 30m",
         "lugar": "Los Angeles",
-        "descripcion": "Sigue un tramo de ladera con vistas del letrero y la ciudad desde distintos puntos, según lo que permita la ruta. Si buscas una salida activa, confirma distancia y desnivel antes de elegir horario."
+        "descripcion": "Sigue un tramo de ladera con vistas del letrero y la ciudad desde distintos puntos, según lo que permita la ruta. Si buscas una salida activa, confirma distancia y desnivel antes de elegir horario.",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Venice Beach, Santa Mónica y Marina del Rey",
         "duracion": "4h 30m",
         "lugar": "Los Angeles",
-        "descripcion": "Conoce tres zonas de la costa de Los Ángeles y organiza las paradas a pie según el tiempo. Agrupa varias paradas de costa en un día. Revisa dónde termina el tour para volver a tu hospedaje."
+        "descripcion": "Conoce tres zonas de la costa de Los Ángeles y organiza las paradas a pie según el tiempo. Agrupa varias paradas de costa en un día. Revisa dónde termina el tour para volver a tu hospedaje.",
+        "foto": "galeria-3.webp"
       }
     ],
     "pais": "Estados Unidos",
@@ -2041,13 +2289,15 @@
         "titulo": "Catarata La Fortuna y volcán Arenal",
         "duracion": "11 horas",
         "lugar": "La Fortuna",
-        "descripcion": "Salida para conocer dos paisajes de la zona de La Fortuna, con bloques de caminata y vistas volcánicas. Resérvalo desde La Fortuna si quieres combinar volcán y catarata en una jornada."
+        "descripcion": "Salida para conocer dos paisajes de la zona de La Fortuna, con bloques de caminata y vistas volcánicas. Resérvalo desde La Fortuna si quieres combinar volcán y catarata en una jornada.",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Puentes colgantes de Monteverde",
         "duracion": "2 horas",
         "lugar": "Monteverde",
-        "descripcion": "Recorre parte del bosque nuboso por puentes que permiten observar su vegetación desde diferentes alturas. Si pasas la noche en Monteverde, consulta el acceso al bosque y el tiempo que toma recorrer los puentes."
+        "descripcion": "Recorre parte del bosque nuboso por puentes que permiten observar su vegetación desde diferentes alturas. Si pasas la noche en Monteverde, consulta el acceso al bosque y el tiempo que toma recorrer los puentes.",
+        "foto": "galeria-3.webp"
       }
     ],
     "pais": "Costa Rica",
@@ -2147,13 +2397,15 @@
         "titulo": "Excursión a la Isla de la Piedra",
         "duracion": "5 horas",
         "lugar": "Mazatlan",
-        "descripcion": "Cruza hacia el sur de Mazatlán para dedicar una parte de la jornada a la playa y el entorno costero. Una salida para pasar tiempo frente al mar. Pregunta cómo se cruza y cuánto tiempo libre tendrás."
+        "descripcion": "Cruza hacia el sur de Mazatlán para dedicar una parte de la jornada a la playa y el entorno costero. Una salida para pasar tiempo frente al mar. Pregunta cómo se cruza y cuánto tiempo libre tendrás.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Circuito panorámico por Mazatlán",
         "duracion": "2 - 3h",
         "lugar": "Mazatlan",
-        "descripcion": "Recorre sectores de la ciudad para ubicar el Malecón y elegir en qué zonas quieres regresar con más calma. Úsalo para ubicar barrios que quieras recorrer después por tu cuenta."
+        "descripcion": "Recorre sectores de la ciudad para ubicar el Malecón y elegir en qué zonas quieres regresar con más calma. Úsalo para ubicar barrios que quieras recorrer después por tu cuenta.",
+        "foto": "portada.webp"
       }
     ],
     "pais": "México",
@@ -2246,6 +2498,16 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 960,
         "alto": 600
+      },
+      {
+        "lugar": "Museo Field de Historia Natural",
+        "titulo": "Field fg01",
+        "autor": "Fritz Geller-Grimm",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AField_fg01.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.5",
+        "ancho": 960,
+        "alto": 715,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -2253,13 +2515,15 @@
         "titulo": "Museo Field de Historia Natural",
         "duracion": "2 a 3 horas",
         "lugar": "Chicago",
-        "descripcion": "Explora colecciones de historia natural en un recinto junto al lago. Puedes priorizar unas salas según el interés del grupo. Buena opción para un día bajo techo. Confirma qué salas se recorren con la audioguía."
+        "descripcion": "Explora colecciones de historia natural en un recinto junto al lago. Puedes priorizar unas salas según el interés del grupo. Buena opción para un día bajo techo. Confirma qué salas se recorren con la audioguía.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Navegación por el río Chicago",
         "duracion": "1 a 2 horas",
         "lugar": "Chicago",
-        "descripcion": "Observa los puentes y la arquitectura que enmarca el río desde el agua. Recorre el corredor de arquitectura desde el agua. Confirma el punto de embarque y el idioma de la narración."
+        "descripcion": "Observa los puentes y la arquitectura que enmarca el río desde el agua. Recorre el corredor de arquitectura desde el agua. Confirma el punto de embarque y el idioma de la narración.",
+        "foto": "portada.webp"
       }
     ],
     "pais": "Estados Unidos",
@@ -2369,13 +2633,15 @@
         "titulo": "Excursión a la reserva de Sian Ka’an",
         "duracion": "5h - 11h 30m",
         "lugar": "Riviera Maya",
-        "descripcion": "Conoce paisajes de laguna, canales o litoral de acuerdo con la ruta elegida dentro del entorno de la reserva. Confirma si el recorrido va por Muyil o Punta Allen, y cuánto tiempo se pasa en carretera y en lancha."
+        "descripcion": "Conoce paisajes de laguna, canales o litoral de acuerdo con la ruta elegida dentro del entorno de la reserva. Confirma si el recorrido va por Muyil o Punta Allen, y cuánto tiempo se pasa en carretera y en lancha.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Tulum, Akumal y cenote",
         "duracion": "8h 30m",
         "lugar": "Riviera Maya",
-        "descripcion": "Combina un recorrido arqueológico junto al Caribe con una parada en la bahía y otra de agua dulce. Si prefieres tres actividades en un día, revisa qué entradas, equipo y traslados incluye el paquete."
+        "descripcion": "Combina un recorrido arqueológico junto al Caribe con una parada en la bahía y otra de agua dulce. Si prefieres tres actividades en un día, revisa qué entradas, equipo y traslados incluye el paquete.",
+        "foto": "galeria-2.webp"
       }
     ],
     "pais": "México",
@@ -2485,13 +2751,15 @@
         "titulo": "Tequila y visita a una destilería",
         "duracion": "7 - 8h",
         "lugar": "Guadalajara",
-        "descripcion": "Viaja a la zona agavera para conocer el pueblo y observar cómo se desarrolla el proceso de elaboración. Confirma qué destilería se visita y si hay tiempo para recorrer el pueblo de Tequila."
+        "descripcion": "Viaja a la zona agavera para conocer el pueblo y observar cómo se desarrolla el proceso de elaboración. Confirma qué destilería se visita y si hay tiempo para recorrer el pueblo de Tequila.",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Guadalajara y Tlaquepaque",
         "duracion": "7 - 8h",
         "lugar": "Guadalajara",
-        "descripcion": "Alterna plazas y arquitectura del centro de Guadalajara con calles, talleres y galerías de Tlaquepaque. Una opción si quieres combinar el centro de Guadalajara con un paseo por Tlaquepaque."
+        "descripcion": "Alterna plazas y arquitectura del centro de Guadalajara con calles, talleres y galerías de Tlaquepaque. Una opción si quieres combinar el centro de Guadalajara con un paseo por Tlaquepaque.",
+        "foto": "galeria-1.webp"
       }
     ],
     "pais": "México",
@@ -2591,13 +2859,15 @@
         "titulo": "Laguna de Manialtepec de noche",
         "duracion": "2h 30m",
         "lugar": "Puerto Escondido",
-        "descripcion": "Navegación nocturna para explorar el entorno de la laguna. Pregunta por las condiciones de observación de la bioluminiscencia, que depende de factores naturales. Pregunta cómo influyen las condiciones de la noche en la observación antes de reservar."
+        "descripcion": "Navegación nocturna para explorar el entorno de la laguna. Pregunta por las condiciones de observación de la bioluminiscencia, que depende de factores naturales. Pregunta cómo influyen las condiciones de la noche en la observación antes de reservar.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Kayak en la laguna de Manialtepec",
         "duracion": "6 horas",
         "lugar": "Puerto Escondido",
-        "descripcion": "Recorre un sector de la laguna en kayak y observa el entorno desde el agua con el ritmo que permita el grupo. Si prefieres ver la laguna desde el agua, consulta la duración efectiva del remado y si hay guía."
+        "descripcion": "Recorre un sector de la laguna en kayak y observa el entorno desde el agua con el ritmo que permita el grupo. Si prefieres ver la laguna desde el agua, consulta la duración efectiva del remado y si hay guía.",
+        "foto": "galeria-3.webp"
       }
     ],
     "pais": "México",
@@ -2690,6 +2960,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 959,
         "alto": 1200
+      },
+      {
+        "lugar": "Zona arqueológica de Cholula",
+        "titulo": "Gran Pirámide de Cholula, Puebla, México, 2013-10-12, DD 01",
+        "autor": "Diego Delso",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AGran_Pir%C3%A1mide_de_Cholula%2C_Puebla%2C_M%C3%A9xico%2C_2013-10-12%2C_DD_01.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 645,
+        "alto": 900,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -2697,13 +2977,15 @@
         "titulo": "Cholula y taller de talavera",
         "duracion": "5 - 6h",
         "lugar": "Puebla",
-        "descripcion": "Conoce el entorno arqueológico de Cholula y añade una visita enfocada en una de las técnicas artesanales de la región. Combina Cholula con una visita centrada en la cerámica. Pregunta qué tiempo se dedica a cada parada."
+        "descripcion": "Conoce el entorno arqueológico de Cholula y añade una visita enfocada en una de las técnicas artesanales de la región. Combina Cholula con una visita centrada en la cerámica. Pregunta qué tiempo se dedica a cada parada.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Recorrido guiado por el centro de Puebla",
         "duracion": "3h 30m",
         "lugar": "Puebla",
-        "descripcion": "Camina entre plazas y edificios históricos para ubicar el patrimonio del centro antes de continuar por tu cuenta. Completa el paseo por el centro con una guía y deja tiempo aparte para la Biblioteca Palafoxiana."
+        "descripcion": "Camina entre plazas y edificios históricos para ubicar el patrimonio del centro antes de continuar por tu cuenta. Completa el paseo por el centro con una guía y deja tiempo aparte para la Biblioteca Palafoxiana.",
+        "foto": "portada.webp"
       }
     ],
     "pais": "México",
@@ -2796,6 +3078,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 1280,
         "alto": 960
+      },
+      {
+        "lugar": "Paseo Santa Lucía, Monterrey",
+        "titulo": "Paseo Santa Lucía - Santa Lucía Riverwalk",
+        "autor": "México en Fotos, A.C.",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APaseo_Santa_Luc%C3%ADa_-_Santa_Luc%C3%ADa_Riverwalk.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "ancho": 960,
+        "alto": 638,
+        "archivo": "galeria-4.webp"
+      },
+      {
+        "lugar": "La Huasteca, Nuevo León",
+        "titulo": "Montaña en el Parque la huasteca",
+        "autor": "Anaramirezz",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMonta%C3%B1a_en_el_Parque_la_huasteca.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 600,
+        "alto": 900,
+        "archivo": "galeria-5.webp"
       }
     ],
     "tours": [
@@ -2803,13 +3105,15 @@
         "titulo": "Monterrey y paseo por Santa Lucía",
         "duracion": "5 horas",
         "lugar": "Monterrey",
-        "descripcion": "Combina visitas del centro con la perspectiva que ofrece un recorrido junto al canal Santa Lucía. Combina el centro con un paseo en agua. Verifica si la embarcación y las entradas quedan incluidas."
+        "descripcion": "Combina visitas del centro con la perspectiva que ofrece un recorrido junto al canal Santa Lucía. Combina el centro con un paseo en agua. Verifica si la embarcación y las entradas quedan incluidas.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "La Huasteca y Chipinque",
         "duracion": "6 horas",
         "lugar": "Monterrey",
-        "descripcion": "Conoce contrastes entre cañones y laderas arboladas en una salida de naturaleza cerca de Monterrey. Para una jornada al aire libre, confirma cuánto se camina y qué accesos se visitan en cada parque."
+        "descripcion": "Conoce contrastes entre cañones y laderas arboladas en una salida de naturaleza cerca de Monterrey. Para una jornada al aire libre, confirma cuánto se camina y qué accesos se visitan en cada parque.",
+        "foto": "galeria-5.webp"
       }
     ],
     "pais": "México",
@@ -2903,6 +3207,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Arrecifes de Cozumel",
+        "titulo": "Palancar reef",
+        "autor": "Johnnie Flashlite",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APalancar_reef.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -2910,13 +3224,15 @@
         "titulo": "Barco transparente y snorkel",
         "duracion": "1h 30m",
         "lugar": "Cozumel",
-        "descripcion": "Observa el paisaje submarino desde la embarcación y dedica un bloque al agua cuando la modalidad lo permite. Compara el tiempo observando desde el barco con el tiempo disponible para snorkel."
+        "descripcion": "Observa el paisaje submarino desde la embarcación y dedica un bloque al agua cuando la modalidad lo permite. Compara el tiempo observando desde el barco con el tiempo disponible para snorkel.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Catamarán y snorkel en Cozumel",
         "duracion": "5 horas",
         "lugar": "Cozumel",
-        "descripcion": "Navega frente a la isla y haz una parada para conocer el entorno de arrecife desde el agua. Si llegas en ferry, revisa la distancia entre el muelle de llegada y la salida del catamarán."
+        "descripcion": "Navega frente a la isla y haz una parada para conocer el entorno de arrecife desde el agua. Si llegas en ferry, revisa la distancia entre el muelle de llegada y la salida del catamarán.",
+        "foto": "galeria-4.webp"
       }
     ],
     "pais": "México",
@@ -3026,13 +3342,15 @@
         "titulo": "Los Haitises y Cayo Levantado",
         "duracion": "7 - 8h",
         "lugar": "Samana",
-        "descripcion": "Conoce manglares y formaciones rocosas del parque y añade una parada en la bahía de Samaná. Buena opción desde Samaná si quieres combinar el parque con una parada en la bahía."
+        "descripcion": "Conoce manglares y formaciones rocosas del parque y añade una parada en la bahía de Samaná. Buena opción desde Samaná si quieres combinar el parque con una parada en la bahía.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Senderismo y kayak en Los Haitises",
         "duracion": "8 horas",
         "lugar": "Samana",
-        "descripcion": "Explora una parte del área protegida combinando desplazamientos a pie y en kayak. Confirma el tiempo que se pasa caminando y remando, y qué equipo se proporciona."
+        "descripcion": "Explora una parte del área protegida combinando desplazamientos a pie y en kayak. Confirma el tiempo que se pasa caminando y remando, y qué equipo se proporciona.",
+        "foto": "galeria-3.webp"
       }
     ],
     "pais": "República Dominicana",
@@ -3125,6 +3443,16 @@
         "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "ancho": 1280,
         "alto": 914
+      },
+      {
+        "lugar": "Río Sumida, Tokio",
+        "titulo": "Sumida River (13098092364)",
+        "autor": "Guilhem Vellut from Annecy, France",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ASumida_River_%2813098092364%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -3132,13 +3460,15 @@
         "titulo": "Paseo guiado por Asakusa",
         "duracion": "2h - 2h 30m",
         "lugar": "Tokio",
-        "descripcion": "Recorre el entorno de Sensō-ji para situar sus calles y tradiciones antes de caminar hacia otros barrios del este de Tokio. Elígelo para entender el entorno de Sensō-ji antes de seguir hacia Kappabashi por tu cuenta."
+        "descripcion": "Recorre el entorno de Sensō-ji para situar sus calles y tradiciones antes de caminar hacia otros barrios del este de Tokio. Elígelo para entender el entorno de Sensō-ji antes de seguir hacia Kappabashi por tu cuenta.",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Tokio urbano y navegación",
         "duracion": "10 horas",
         "lugar": "Tokio",
-        "descripcion": "Combina varios sectores de la ciudad con una parte del recorrido desde el agua. Revisa el orden de las paradas y deja margen para el trayecto hasta el punto de inicio."
+        "descripcion": "Combina varios sectores de la ciudad con una parte del recorrido desde el agua. Revisa el orden de las paradas y deja margen para el trayecto hasta el punto de inicio.",
+        "foto": "galeria-4.webp"
       }
     ],
     "pais": "Japón",
@@ -3235,6 +3565,26 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 960,
         "alto": 392
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Vista aérea de las cataratas del Iguazú en la frontera de Brasil y Argentina",
+        "titulo": "Aerial Foz de Iguaçu 26 Nov 2005.jpg",
+        "autor": "Mariordo (Mario Roberto Durán Ortiz)",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1280,
+        "alto": 789
+      },
+      {
+        "lugar": "Lago Nahuel Huapi, Bariloche",
+        "titulo": "Nahuel Huapi Lake, Llao Llao",
+        "autor": "David",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ANahuel_Huapi_Lake%2C_Llao_Llao.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 686,
+        "archivo": "galeria-5.webp"
       }
     ],
     "tours": [
@@ -3242,13 +3592,15 @@
         "titulo": "Cataratas de Iguazú, lado argentino",
         "duracion": "11h 30m",
         "lugar": "Puerto Iguazu",
-        "descripcion": "Salida para recorrer los circuitos disponibles del parque y observar distintos niveles de las cataratas. Para tu etapa en Puerto Iguazú, confirma qué circuitos están disponibles y si la entrada al parque va incluida."
+        "descripcion": "Salida para recorrer los circuitos disponibles del parque y observar distintos niveles de las cataratas. Para tu etapa en Puerto Iguazú, confirma qué circuitos están disponibles y si la entrada al parque va incluida.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Circuito Chico y Colonia Suiza",
         "duracion": "8 horas",
         "lugar": "Bariloche",
-        "descripcion": "Desde Bariloche, enlaza miradores junto a lagos y montañas con una visita a Colonia Suiza. Si tu base es Bariloche, pregunta por el tiempo de parada en los miradores y en Colonia Suiza."
+        "descripcion": "Desde Bariloche, enlaza miradores junto a lagos y montañas con una visita a Colonia Suiza. Si tu base es Bariloche, pregunta por el tiempo de parada en los miradores y en Colonia Suiza.",
+        "foto": "galeria-5.webp"
       }
     ],
     "pais": "Argentina",
@@ -3341,6 +3693,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 1280,
         "alto": 789
+      },
+      {
+        "lugar": "Cristo Redentor, Río de Janeiro",
+        "titulo": "Christ the Redeemer",
+        "autor": "LASZLO ILYES from Cleveland, Ohio, USA",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AChrist_the_Redeemer.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 600,
+        "alto": 900,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -3348,13 +3710,15 @@
         "titulo": "Río de Janeiro y Cristo Redentor",
         "duracion": "8 - 10h",
         "lugar": "Rio de Janeiro",
-        "descripcion": "Recorre varios sectores de Río y suma la vista desde el Corcovado si las condiciones de la visita lo permiten. En Río, comprueba si la subida al Cristo Redentor y los accesos están incluidos en tu modalidad."
+        "descripcion": "Recorre varios sectores de Río y suma la vista desde el Corcovado si las condiciones de la visita lo permiten. En Río, comprueba si la subida al Cristo Redentor y los accesos están incluidos en tu modalidad.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Cataratas de Iguazú, lado brasileño",
         "duracion": "Medio día",
         "lugar": "Foz de Iguazú",
-        "descripcion": "Conoce las panorámicas del conjunto de cataratas desde las pasarelas del lado de Foz do Iguaçu. Para tu parada en Foz, revisa si hay entrada al parque, transporte o ambas cosas."
+        "descripcion": "Conoce las panorámicas del conjunto de cataratas desde las pasarelas del lado de Foz do Iguaçu. Para tu parada en Foz, revisa si hay entrada al parque, transporte o ambas cosas.",
+        "foto": "portada.webp"
       }
     ],
     "pais": "Brasil",
@@ -3447,6 +3811,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 1280,
         "alto": 1031
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Coliseo de Roma visto desde el exterior",
+        "titulo": "Colosseo 2020.jpg",
+        "autor": "FeaturedPics",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1280,
+        "alto": 897
+      },
+      {
+        "lugar": "Barrio de Trastevere, Roma",
+        "titulo": "Trastevere",
+        "autor": "Agnete",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ATrastevere.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-5.webp"
       }
     ],
     "tours": [
@@ -3454,13 +3838,15 @@
         "titulo": "Coliseo, Foro y Palatino",
         "duracion": "2h 30m - 3h",
         "lugar": "Roma",
-        "descripcion": "Visita conjunta para entender el papel de la arquitectura y el espacio público en la antigua Roma. Compara el recorrido y el tipo de acceso si te interesa visitar los tres recintos con guía."
+        "descripcion": "Visita conjunta para entender el papel de la arquitectura y el espacio público en la antigua Roma. Compara el recorrido y el tipo de acceso si te interesa visitar los tres recintos con guía.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Gastronomía de Trastevere",
         "duracion": "2 - 3h",
         "lugar": "Roma",
-        "descripcion": "Recorre el barrio con paradas para conocer preparaciones romanas y entender cómo se integran en su vida cotidiana. Alternativa para una tarde de comida y paseo. Revisa qué degustaciones incluye y qué opciones hay si tienes preferencias alimentarias."
+        "descripcion": "Recorre el barrio con paradas para conocer preparaciones romanas y entender cómo se integran en su vida cotidiana. Alternativa para una tarde de comida y paseo. Revisa qué degustaciones incluye y qué opciones hay si tienes preferencias alimentarias.",
+        "foto": "galeria-5.webp"
       }
     ],
     "pais": "Italia",
@@ -3560,13 +3946,15 @@
         "titulo": "Parque Histórico de las Misiones",
         "duracion": "3h 30m",
         "lugar": "San Antonio",
-        "descripcion": "Conoce el patrimonio de las misiones al sur del centro y decide cuánto tiempo quieres pasar en cada recinto. Una opción para visitar las misiones sin coordinar transporte entre sitios."
+        "descripcion": "Conoce el patrimonio de las misiones al sur del centro y decide cuánto tiempo quieres pasar en cada recinto. Una opción para visitar las misiones sin coordinar transporte entre sitios.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Navegación por el River Walk",
         "duracion": "35 minutos",
         "lugar": "San Antonio",
-        "descripcion": "Observa calles, puentes y arquitectura del centro desde el tramo navegable del río San Antonio. Compara el trayecto en barco con caminar el River Walk y confirma dónde se embarca."
+        "descripcion": "Observa calles, puentes y arquitectura del centro desde el tramo navegable del río San Antonio. Compara el trayecto en barco con caminar el River Walk y confirma dónde se embarca.",
+        "foto": "portada.webp"
       }
     ],
     "pais": "Estados Unidos",
@@ -3659,6 +4047,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 1280,
         "alto": 853
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Cataratas del Niágara, Ontario",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ANiagara_Falls%2C_Canada.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "autor": "Mojnsen",
+        "titulo": "Niagara Falls, Canada.jpg",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -3666,13 +4064,15 @@
         "titulo": "Recorrido gastronómico por Toronto",
         "duracion": "3 horas",
         "lugar": "Toronto",
-        "descripcion": "Explora la diversidad culinaria de la ciudad mediante paradas en barrios o mercados. Si quieres explorar la gastronomía con guía, consulta qué paradas se hacen y cuánto se camina."
+        "descripcion": "Explora la diversidad culinaria de la ciudad mediante paradas en barrios o mercados. Si quieres explorar la gastronomía con guía, consulta qué paradas se hacen y cuánto se camina.",
+        "foto": "galeria-3.webp"
       },
       {
         "titulo": "Cataratas del Niágara desde Toronto",
         "duracion": "9h - 10h 30m",
         "lugar": "Toronto",
-        "descripcion": "Excursión para observar las cataratas del lado canadiense y organizar tiempo para los miradores. Deja fuera otros planes de Toronto ese día y confirma si el paseo en barco se contrata por separado."
+        "descripcion": "Excursión para observar las cataratas del lado canadiense y organizar tiempo para los miradores. Deja fuera otros planes de Toronto ese día y confirma si el paseo en barco se contrata por separado.",
+        "foto": "galeria-4.webp"
       }
     ],
     "pais": "Canadá",
@@ -3765,6 +4165,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Granville Island, Vancouver",
+        "titulo": "Granville Island in Vancouver",
+        "autor": "Befrou",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AGranville_Island_in_Vancouver.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/3.0",
+        "ancho": 506,
+        "alto": 900,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -3772,13 +4182,15 @@
         "titulo": "Lago Louise desde Banff",
         "duracion": "4h 30m - 7h",
         "lugar": "Banff",
-        "descripcion": "Salida a un paisaje de lagos y montañas en las Rocosas, con tiempo para sus miradores según temporada. Si te hospedas en Banff, confirma qué paradas se visitan y desde dónde sale la excursión."
+        "descripcion": "Salida a un paisaje de lagos y montañas en las Rocosas, con tiempo para sus miradores según temporada. Si te hospedas en Banff, confirma qué paradas se visitan y desde dónde sale la excursión.",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Vancouver y Granville Island",
         "duracion": "4h - 5h 30m",
         "lugar": "Vancouver",
-        "descripcion": "Combina una introducción a la ciudad con el paseo y los puestos de Granville Island. Para tu etapa en Vancouver, combina el paseo por la ciudad con la parada en Granville Island."
+        "descripcion": "Combina una introducción a la ciudad con el paseo y los puestos de Granville Island. Para tu etapa en Vancouver, combina el paseo por la ciudad con la parada en Granville Island.",
+        "foto": "galeria-4.webp"
       }
     ],
     "pais": "Canadá",
@@ -3871,6 +4283,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 1280,
         "alto": 1024
+      },
+      {
+        "lugar": "Valle de Guadalupe, Baja California",
+        "titulo": "Valle de Guadalupe",
+        "autor": "Cbojorquez75",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AValle_de_Guadalupe.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-5.webp"
       }
     ],
     "tours": [
@@ -3878,13 +4300,15 @@
         "titulo": "Recorrido urbano por Tijuana",
         "duracion": "6 horas",
         "lugar": "Tijuana",
-        "descripcion": "Agrupa paradas de arquitectura, cultura de frontera y comida en una introducción a distintos barrios de Tijuana. Útil para ubicar los barrios y decidir dónde volver a comer o pasear por tu cuenta."
+        "descripcion": "Agrupa paradas de arquitectura, cultura de frontera y comida en una introducción a distintos barrios de Tijuana. Útil para ubicar los barrios y decidir dónde volver a comer o pasear por tu cuenta.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Valle de Guadalupe desde Tijuana",
         "duracion": "9h 30m",
         "lugar": "Tijuana",
-        "descripcion": "Viaja a la región vitivinícola para conocer el paisaje y elegir visitas de producción o degustación. Revisa a qué bodegas se entra, si se incluyen degustaciones y cuánto dura el traslado desde la ciudad."
+        "descripcion": "Viaja a la región vitivinícola para conocer el paisaje y elegir visitas de producción o degustación. Revisa a qué bodegas se entra, si se incluyen degustaciones y cuánto dura el traslado desde la ciudad.",
+        "foto": "galeria-5.webp"
       }
     ],
     "pais": "México",
@@ -3977,6 +4401,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Sayulita, Nayarit",
+        "titulo": "Sayulita, Nayarit, Mexico",
+        "autor": "Teresa Jimenez Arreola",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ASayulita%2C_Nayarit%2C_Mexico.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Parque Nacional Islas Marietas",
+        "titulo": "Parque Nacional Islas Marietas (9372569469).jpg",
+        "autor": "Christian Frausto Bernal",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Islas_Marietas_%289372569469%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -3984,13 +4428,15 @@
         "titulo": "Sayulita y San Pancho",
         "duracion": "7 horas",
         "lugar": "Puerto Vallarta",
-        "descripcion": "Conoce dos localidades costeras de Nayarit en un día, con tiempo para recorrer calles, playas y plazas. Se ofrece en el catálogo de Puerto Vallarta. Confirma si hay un punto de reunión que te convenga desde Nuevo Nayarit."
+        "descripcion": "Conoce dos localidades costeras de Nayarit en un día, con tiempo para recorrer calles, playas y plazas. Se ofrece en el catálogo de Puerto Vallarta. Confirma si hay un punto de reunión que te convenga desde Nuevo Nayarit.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Islas Marietas en catamarán",
         "duracion": "7 horas",
         "lugar": "Puerto Vallarta",
-        "descripcion": "Salida marítima para conocer la zona del parque nacional según el recorrido autorizado del operador. Antes de reservar, pregunta si puedes embarcar cerca de tu hospedaje o debes trasladarte hasta el muelle de salida."
+        "descripcion": "Salida marítima para conocer la zona del parque nacional según el recorrido autorizado del operador. Antes de reservar, pregunta si puedes embarcar cerca de tu hospedaje o debes trasladarte hasta el muelle de salida.",
+        "foto": "galeria-5.webp"
       }
     ],
     "pais": "México",
@@ -4083,6 +4529,16 @@
         "licencia": "https://creativecommons.org/licenses/by/4.0/",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Sayulita, Nayarit",
+        "titulo": "Sayulita, Nayarit, Mexico",
+        "autor": "Teresa Jimenez Arreola",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ASayulita%2C_Nayarit%2C_Mexico.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-5.webp"
       }
     ],
     "tours": [
@@ -4090,13 +4546,15 @@
         "titulo": "Navegación hacia Islas Marietas",
         "duracion": "7 horas",
         "lugar": "Puerto Vallarta",
-        "descripcion": "Conoce el paisaje rocoso y marino de las islas. El punto de embarque y el acceso a playas dependen de la modalidad solicitada. El catálogo es de Puerto Vallarta. Pide confirmar el muelle y qué actividades permite el operador en las islas."
+        "descripcion": "Conoce el paisaje rocoso y marino de las islas. El punto de embarque y el acceso a playas dependen de la modalidad solicitada. El catálogo es de Puerto Vallarta. Pide confirmar el muelle y qué actividades permite el operador en las islas.",
+        "foto": "galeria-4.webp"
       },
       {
         "titulo": "Excursión a Sayulita y San Pancho",
         "duracion": "7 horas",
         "lugar": "Puerto Vallarta",
-        "descripcion": "Alterna dos localidades costeras para caminar por el pueblo, hacer una pausa frente al mar y volver en el mismo día. Sirve para sumar dos pueblos de Nayarit. Confirma si se puede abordar cerca de Punta de Mita o debes ir al punto de salida anunciado."
+        "descripcion": "Alterna dos localidades costeras para caminar por el pueblo, hacer una pausa frente al mar y volver en el mismo día. Sirve para sumar dos pueblos de Nayarit. Confirma si se puede abordar cerca de Punta de Mita o debes ir al punto de salida anunciado.",
+        "foto": "galeria-5.webp"
       }
     ],
     "pais": "México",
@@ -4199,6 +4657,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
         "ancho": 1024,
         "alto": 681
+      },
+      {
+        "lugar": "Boca del Río, Veracruz",
+        "titulo": "Boca del rio",
+        "autor": "Pernal8",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABoca_del_rio.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "ancho": 960,
+        "alto": 576,
+        "archivo": "galeria-4.webp"
       }
     ],
     "tours": [
@@ -4206,13 +4674,15 @@
         "titulo": "Fortaleza de San Juan de Ulúa",
         "duracion": "3 horas",
         "lugar": "Veracruz",
-        "descripcion": "Recorre el fuerte histórico para conocer su relación con el puerto y las rutas marítimas de Veracruz. Deja tiempo para llegar al fuerte desde el centro y confirma si se incluye la entrada."
+        "descripcion": "Recorre el fuerte histórico para conocer su relación con el puerto y las rutas marítimas de Veracruz. Deja tiempo para llegar al fuerte desde el centro y confirma si se incluye la entrada.",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Paseo por Boca del Río",
         "duracion": "5 horas",
         "lugar": "Veracruz",
-        "descripcion": "Dedica un bloque a conocer la costa y su vida cotidiana, con espacio para caminar o comer antes de regresar al puerto. Dedica otra jornada a la costa de Boca del Río si ya recorriste los portales y el puerto."
+        "descripcion": "Dedica un bloque a conocer la costa y su vida cotidiana, con espacio para caminar o comer antes de regresar al puerto. Dedica otra jornada a la costa de Boca del Río si ya recorriste los portales y el puerto.",
+        "foto": "galeria-4.webp"
       }
     ],
     "pais": "México",
@@ -4319,6 +4789,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 1600,
         "alto": 1063
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Reserva de Sian Ka’an, Quintana Roo",
+        "titulo": "Muyil Lagoon.jpg",
+        "autor": "Tim",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMuyil_Lagoon.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 638
+      },
+      {
+        "lugar": "Laguna de Kaan Luum",
+        "titulo": "Vista aérea de la laguna de Kaan Luum",
+        "autor": "Ivan Uriarte",
+        "fuente": "https://www.pexels.com/photo/aerial-view-of-a-lake-12316620/",
+        "licencia": "https://www.pexels.com/license/",
+        "ancho": 1120,
+        "alto": 840,
+        "archivo": "galeria-7.webp"
       }
     ],
     "tours": [
@@ -4326,13 +4816,15 @@
         "titulo": "Excursión a Sian Ka’an",
         "duracion": "5h - 11h 30m",
         "lugar": "Tulum",
-        "descripcion": "Conoce lagunas y canales o el entorno de Punta Allen, según el recorrido solicitado en la reserva. Pregunta si el recorrido sale hacia Muyil o Punta Allen y qué tiempo se pasa en la reserva."
+        "descripcion": "Conoce lagunas y canales o el entorno de Punta Allen, según el recorrido solicitado en la reserva. Pregunta si el recorrido sale hacia Muyil o Punta Allen y qué tiempo se pasa en la reserva.",
+        "foto": "galeria-6.webp"
       },
       {
         "titulo": "Kaan Luum y cenotes de la región",
         "duracion": "7 - 8h",
         "lugar": "Tulum",
-        "descripcion": "Combina una laguna de agua dulce y paradas en cenotes para entender sus distintos paisajes y formas de acceso. Una alternativa para priorizar agua dulce. Revisa qué accesos y traslados se incluyen."
+        "descripcion": "Combina una laguna de agua dulce y paradas en cenotes para entender sus distintos paisajes y formas de acceso. Una alternativa para priorizar agua dulce. Revisa qué accesos y traslados se incluyen.",
+        "foto": "galeria-7.webp"
       }
     ],
     "pais": "México",
@@ -4408,6 +4900,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 1280,
         "alto": 853
+      },
+      {
+        "lugar": "Castillo de San Felipe de Barajas",
+        "titulo": "Castillo de San Felipe de Barajas",
+        "autor": "Ken Walker",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACastillo_de_San_Felipe_de_Barajas.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 259,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Islas del Rosario",
+        "titulo": "Islas del Rosario",
+        "autor": "stolzz0613",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AIslas_del_Rosario.jpeg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 717,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -4429,19 +4941,22 @@
         "titulo": "Plazas y murallas",
         "duracion": "3 horas",
         "descripcion": "Recorrido urbano por los accesos, plazas y baluartes de la ciudad amurallada, con una vista del Caribe.",
-        "lugar": "Cartagena"
+        "lugar": "Cartagena",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Getsemaní y San Felipe",
         "duracion": "Medio día",
         "descripcion": "Caminata entre arte urbano y patrimonio defensivo, enlazando el barrio tradicional con la fortaleza sobre la ciudad.",
-        "lugar": "Cartagena"
+        "lugar": "Cartagena",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Islas del Rosario",
         "duracion": "Día completo",
         "descripcion": "Navegación por el archipiélago para conocer su paisaje de arrecifes y disfrutar una parada de playa según la ruta.",
-        "lugar": "Cartagena"
+        "lugar": "Cartagena",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -4497,6 +5012,36 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 960,
         "alto": 392
+      },
+      {
+        "archivo": "galeria-1.webp",
+        "lugar": "Mercado de San Telmo, Buenos Aires",
+        "titulo": "Mercado San Telmo, Buenos Aires .jpg",
+        "autor": "Eugenio Hansen, OFS",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMercado_San_Telmo%2C_Buenos_Aires_.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "ancho": 675,
+        "alto": 900
+      },
+      {
+        "lugar": "Barrio de Recoleta, Buenos Aires",
+        "titulo": "Recoleta Buenos Aires Argentina",
+        "autor": "Onfale",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Recoleta_Buenos_Aires_Argentina.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 500,
+        "alto": 621,
+        "archivo": "galeria-2.webp"
+      },
+      {
+        "lugar": "Tigre, provincia de Buenos Aires",
+        "titulo": "Tigre, Buenos Aires, Argentina",
+        "autor": "Ceciavazquez",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ATigre%2C_Buenos_Aires%2C_Argentina.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 717,
+        "archivo": "galeria-3.webp"
       }
     ],
     "itinerario": [
@@ -4518,19 +5063,22 @@
         "titulo": "Centro y San Telmo",
         "duracion": "4 horas",
         "descripcion": "Descubre las huellas del Buenos Aires cívico, comercial y portuario en un paseo entre Plaza de Mayo y San Telmo.",
-        "lugar": "Buenos Aires"
+        "lugar": "Buenos Aires",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Recoleta y Palermo",
         "duracion": "Medio día",
         "descripcion": "Ruta por avenidas, edificios históricos y espacios verdes del norte de Buenos Aires.",
-        "lugar": "Buenos Aires"
+        "lugar": "Buenos Aires",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Delta del Tigre",
         "duracion": "Día completo",
         "descripcion": "Excursión a la ribera de Tigre para conocer sus paseos y, según la modalidad, los canales del Delta del Paraná.",
-        "lugar": "Buenos Aires"
+        "lugar": "Buenos Aires",
+        "foto": "galeria-3.webp"
       }
     ]
   },
@@ -4586,6 +5134,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 720,
         "alto": 1080
+      },
+      {
+        "lugar": "Templo Kiyomizu-dera, Kioto",
+        "titulo": "Kiyomizu dera, Kyoto",
+        "autor": "螺钉",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AKiyomizu_dera%2C_Kyoto.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 313,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Arashiyama, Kioto",
+        "titulo": "Arashiyama (8741759516)",
+        "autor": "Takeshi Kuboki from Amagasaki, Japan",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AArashiyama_%288741759516%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 636,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -4607,19 +5175,22 @@
         "titulo": "Higashiyama y Gion",
         "duracion": "Medio día",
         "descripcion": "Paseo entre la arquitectura religiosa, las calles comerciales tradicionales y el entorno histórico de Gion.",
-        "lugar": "Kioto"
+        "lugar": "Kioto",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Kinkaku-ji y Ryōan-ji",
         "duracion": "4 horas",
         "descripcion": "Visita a dos jardines y recintos contrastantes para observar el paisaje como parte de la arquitectura de Kioto.",
-        "lugar": "Kioto"
+        "lugar": "Kioto",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Arashiyama y el río",
         "duracion": "Medio día",
         "descripcion": "Ruta de paisaje junto al Katsura, con paradas en el puente, el bosque y los jardines de Arashiyama.",
-        "lugar": "Kioto"
+        "lugar": "Kioto",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -4675,6 +5246,26 @@
         "titulo": "Zihuatanejo from Bahia Zihuatanejo.jpg",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Costa de Ixtapa, Guerrero",
+        "titulo": "Ixtapa",
+        "autor": "Isabel A01706197",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AIxtapa.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Isla Ixtapa, Guerrero",
+        "titulo": "Isla de Ixtapa, Zihuatanejo",
+        "autor": "Alejandro Villalvazo Castillo",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AIsla_de_Ixtapa%2C_Zihuatanejo.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "ancho": 505,
+        "alto": 900,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -4696,19 +5287,22 @@
         "titulo": "Bahía de Zihuatanejo",
         "duracion": "4 horas",
         "descripcion": "Explora el centro portuario y la forma de la bahía antes de detenerte en uno de sus paseos o playas.",
-        "lugar": "Ixtapa - Zihuatanejo"
+        "lugar": "Ixtapa - Zihuatanejo",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Ciclovía y costa de Ixtapa",
         "duracion": "3 horas",
         "descripcion": "Paseo en bicicleta por un tramo de Ixtapa y pausa junto a la costa. Se puede adaptar la distancia.",
-        "lugar": "Ixtapa - Zihuatanejo"
+        "lugar": "Ixtapa - Zihuatanejo",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Isla Ixtapa",
         "duracion": "Medio día",
         "descripcion": "Salida a la isla para conocer sus distintas orillas y pasar tiempo en la caleta que mejor se ajuste al grupo.",
-        "lugar": "Ixtapa - Zihuatanejo"
+        "lugar": "Ixtapa - Zihuatanejo",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -4764,6 +5358,26 @@
         "titulo": "Space Center Houston 2022.jpg",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Hermann Park, Houston",
+        "titulo": "Hermann Park Dec 2013",
+        "autor": "Agsftw",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AHermann_Park_Dec_2013.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 288,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Buffalo Bayou Park, Houston",
+        "titulo": "Buffalo Bayou Park, Houston, Texas",
+        "autor": "Jlmachlin",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABuffalo_Bayou_Park%2C_Houston%2C_Texas.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -4785,19 +5399,22 @@
         "titulo": "Museum District y Hermann Park",
         "duracion": "Medio día",
         "descripcion": "Visita combinada a un recinto cultural y al espacio verde que ocupa buena parte del distrito de museos.",
-        "lugar": "Houston"
+        "lugar": "Houston",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Space Center Houston",
         "duracion": "Medio día",
         "descripcion": "Recorrido por exposiciones sobre programas espaciales, vehículos y la vida de las tripulaciones.",
-        "lugar": "Houston"
+        "lugar": "Houston",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Buffalo Bayou y centro",
         "duracion": "4 horas",
         "descripcion": "Caminata urbana para entender la relación entre el agua, los parques y la arquitectura de Houston.",
-        "lugar": "Houston"
+        "lugar": "Houston",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -4853,6 +5470,26 @@
         "titulo": "Acueducto-Queretaro.jpg",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Plaza de Armas, Querétaro",
+        "titulo": "PlazadeArmasQueretaro",
+        "autor": "AlejandroLinaresGarcia",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APlazadeArmasQueretaro.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "ancho": 960,
+        "alto": 638,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Peña de Bernal, Querétaro",
+        "titulo": "PEÑA DE BERNAL",
+        "autor": "Oescalona",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APE%C3%91A_DE_BERNAL.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 675,
+        "alto": 900,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -4874,19 +5511,22 @@
         "titulo": "Plazas y andadores",
         "duracion": "4 horas",
         "descripcion": "Caminata por plazas, patios y calles que explican el crecimiento de Santiago de Querétaro.",
-        "lugar": "Querétaro"
+        "lugar": "Querétaro",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Acueducto y La Cruz",
         "duracion": "3 horas",
         "descripcion": "Paseo para conocer el Acueducto y observar cómo su recorrido se relaciona con los barrios del entorno.",
-        "lugar": "Querétaro"
+        "lugar": "Querétaro",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Bernal o la ruta del vino",
         "duracion": "Día completo",
         "descripcion": "Excursión configurable entre el pueblo de Bernal y una visita enológica, según los intereses del grupo.",
-        "lugar": "Querétaro"
+        "lugar": "Querétaro",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -4952,6 +5592,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 1600,
         "alto": 1200
+      },
+      {
+        "lugar": "Tejidos de Teotitlán del Valle",
+        "titulo": "Teotitlan del Valle - elaboración de textiles 01",
+        "autor": "ProtoplasmaKid",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ATeotitlan_del_Valle_-_elaboraci%C3%B3n_de_textiles_01.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 643,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -4973,19 +5623,22 @@
         "titulo": "Santo Domingo y mercados",
         "duracion": "Medio día",
         "descripcion": "Recorrido por el patrimonio del centro y mercados donde se conocen ingredientes y preparaciones del valle.",
-        "lugar": "Oaxaca"
+        "lugar": "Oaxaca",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Monte Albán",
         "duracion": "4 horas",
         "descripcion": "Visita arqueológica enfocada en la organización de la antigua ciudad zapoteca y en su ubicación sobre el valle.",
-        "lugar": "Oaxaca"
+        "lugar": "Oaxaca",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Textiles y barro en el valle",
         "duracion": "Día completo",
         "descripcion": "Ruta para conocer talleres de tejido o cerámica y preguntar a sus artesanos por materiales, técnicas y piezas.",
-        "lugar": "Oaxaca"
+        "lugar": "Oaxaca",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -5041,6 +5694,26 @@
         "titulo": "Lake Eola Park in Orlando 01.jpg",
         "ancho": 960,
         "alto": 714
+      },
+      {
+        "lugar": "Universal Studios Florida, Orlando",
+        "titulo": "Universal Studios Florida (28462831407)",
+        "autor": "HarshLight from San Jose, CA, USA",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AUniversal_Studios_Florida_%2828462831407%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 600,
+        "alto": 900,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Winter Park, Florida",
+        "titulo": "Winter Park City Hall FL",
+        "autor": "Connor Williams",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AWinter_Park_City_Hall_FL.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -5062,19 +5735,22 @@
         "titulo": "Parque temático",
         "duracion": "Día completo",
         "descripcion": "Plan de visita a un parque de tu elección, organizado según intereses, edades y tiempo disponible.",
-        "lugar": "Orlando"
+        "lugar": "Orlando",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Lake Eola y Downtown",
         "duracion": "3 horas",
         "descripcion": "Paseo corto junto al lago rodeado por el perfil urbano de Orlando.",
-        "lugar": "Orlando"
+        "lugar": "Orlando",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Winter Park",
         "duracion": "Medio día",
         "descripcion": "Salida tranquila entre el distrito comercial de Winter Park y sus canales navegables, según el recorrido elegido.",
-        "lugar": "Orlando"
+        "lugar": "Orlando",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -5130,6 +5806,26 @@
         "titulo": "Golden Gate Bridge , San Francisco.jpg",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Ferry Building, San Francisco",
+        "titulo": "San Francisco Ferry Building",
+        "autor": "JaGa",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ASan_Francisco_Ferry_Building.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 522,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Isla de Alcatraz, San Francisco",
+        "titulo": "Alcatraz Island",
+        "autor": "User:Ciell",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AAlcatraz_Island.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.5/nl",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -5151,19 +5847,22 @@
         "titulo": "Golden Gate y Presidio",
         "duracion": "Medio día",
         "descripcion": "Recorre miradores del puente y espacios abiertos del Presidio desde la costa de la ciudad.",
-        "lugar": "San Francisco"
+        "lugar": "San Francisco",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Embarcadero y Chinatown",
         "duracion": "4 horas",
         "descripcion": "Ruta que enlaza el ambiente del puerto, un mercado frente al agua y las calles de Chinatown.",
-        "lugar": "San Francisco"
+        "lugar": "San Francisco",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Alcatraz y la bahía",
         "duracion": "Medio día",
         "descripcion": "Travesía por la bahía y visita al recinto histórico de Alcatraz, con regreso al frente marítimo.",
-        "lugar": "San Francisco"
+        "lugar": "San Francisco",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -5219,6 +5918,26 @@
         "titulo": "Balboa Park, San Diego.jpg",
         "ancho": 607,
         "alto": 1080
+      },
+      {
+        "lugar": "Costa de La Jolla, San Diego",
+        "titulo": "LaJollaCove",
+        "autor": "Business Navigatoren (Diskussion)",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALaJollaCove.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/de",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Embarcadero, San Diego",
+        "titulo": "Embarcadero San Diego",
+        "autor": "damek",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AEmbarcadero_San_Diego.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -5240,19 +5959,22 @@
         "titulo": "Balboa Park",
         "duracion": "Medio día",
         "descripcion": "Recorrido por el conjunto de jardines y edificios de Balboa Park, con elección de una visita interior.",
-        "lugar": "San Diego"
+        "lugar": "San Diego",
+        "foto": "portada.webp"
       },
       {
         "titulo": "La Jolla",
         "duracion": "4 horas",
         "descripcion": "Paseo junto a las calas y miradores de La Jolla, con tiempo para conocer el barrio.",
-        "lugar": "San Diego"
+        "lugar": "San Diego",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Embarcadero y Little Italy",
         "duracion": "Medio día",
         "descripcion": "Visita al frente portuario y a las calles comerciales de Little Italy, combinable con un recinto marítimo.",
-        "lugar": "San Diego"
+        "lugar": "San Diego",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -5308,6 +6030,26 @@
         "titulo": "Osaka Castle, Main Tower (2850633888).jpg",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Canal de Dōtonbori, Osaka",
+        "titulo": "Dotonbori Canal",
+        "autor": "Terence Ong",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ADotonbori_Canal.JPG",
+        "licencia": "https://creativecommons.org/licenses/by/2.5",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Barrio Shinsekai, Osaka",
+        "titulo": "Shinsekai (49251920793)",
+        "autor": "Dick Thomas Johnson from Tokyo, Japan",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AShinsekai_%2849251920793%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 500,
+        "alto": 750,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -5329,19 +6071,22 @@
         "titulo": "Dōtonbori y Namba",
         "duracion": "3 horas",
         "descripcion": "Caminata por el canal y las arcadas comerciales, con opción de probar preparaciones típicas de Osaka.",
-        "lugar": "Osaka"
+        "lugar": "Osaka",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Castillo y parque de Osaka",
         "duracion": "Medio día",
         "descripcion": "Recorrido por las fortificaciones y espacios verdes del castillo, con opción de visitar su colección interior.",
-        "lugar": "Osaka"
+        "lugar": "Osaka",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Kuromon y Shinsekai",
         "duracion": "Medio día",
         "descripcion": "Paseo gastronómico entre puestos de Kuromon y sectores históricos de entretenimiento como Shinsekai.",
-        "lugar": "Osaka"
+        "lugar": "Osaka",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -5397,6 +6142,36 @@
         "titulo": "P San Miguel de Allende.jpg",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Parroquia de San Miguel Arcángel",
+        "titulo": "The Parroquia de San Miguel Arcángel",
+        "autor": "Peter K Burian",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AThe_Parroquia_de_San_Miguel_Arc%C3%A1ngel.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0",
+        "ancho": 600,
+        "alto": 900,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Fábrica La Aurora, San Miguel de Allende",
+        "titulo": "Jardín Fábrica Aurora SMA",
+        "autor": "Marcorodcab70",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_F%C3%A1brica_Aurora_SMA.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-2.webp"
+      },
+      {
+        "lugar": "Santuario de Atotonilco",
+        "titulo": "ComplexAtotonilco",
+        "autor": "AlejandroLinaresGarcia",
+        "fuente": "https://commons.wikimedia.org/wiki/File:ComplexAtotonilco.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 643,
+        "archivo": "galeria-3.webp"
       }
     ],
     "itinerario": [
@@ -5418,19 +6193,22 @@
         "titulo": "Jardín Allende y Parque Juárez",
         "duracion": "3 horas",
         "descripcion": "Ruta peatonal entre el centro histórico, jardines y calles de arquitectura tradicional.",
-        "lugar": "San Miguel de Allende"
+        "lugar": "San Miguel de Allende",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Fábrica La Aurora y artesanías",
         "duracion": "Medio día",
         "descripcion": "Visita a espacios de creación y exhibición en La Aurora y a puestos de artesanía en el centro.",
-        "lugar": "San Miguel de Allende"
+        "lugar": "San Miguel de Allende",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Santuario de Atotonilco",
         "duracion": "Medio día",
         "descripcion": "Salida desde San Miguel para conocer la arquitectura y la pintura mural del santuario de Atotonilco.",
-        "lugar": "San Miguel de Allende"
+        "lugar": "San Miguel de Allende",
+        "foto": "galeria-3.webp"
       }
     ]
   },
@@ -5496,6 +6274,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 649
+      },
+      {
+        "lugar": "Terrazas de Moray, Valle Sagrado",
+        "titulo": "Sacred Valley Maray",
+        "autor": "tomislav medak",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ASacred_Valley_Maray.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -5517,19 +6305,22 @@
         "titulo": "Lima histórica y costera",
         "duracion": "Día completo",
         "descripcion": "Recorrido adaptable entre patrimonio del centro, barrios de tradición artística y paseos cercanos al océano.",
-        "lugar": "Perú"
+        "lugar": "Perú",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Cusco y Valle Sagrado",
         "duracion": "Día completo",
         "descripcion": "Salida para conocer pueblos y paisajes de cultivo en el valle desde el entorno de Cusco.",
-        "lugar": "Perú"
+        "lugar": "Perú",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Machu Picchu",
         "duracion": "Día completo",
         "descripcion": "Visita al conjunto andino de acuerdo con el circuito de entrada, con conexiones revisadas para ida y retorno.",
-        "lugar": "Perú"
+        "lugar": "Perú",
+        "foto": "portada.webp"
       }
     ]
   },
@@ -5585,6 +6376,26 @@
         "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Malecón de Santo Domingo",
+        "titulo": "Malecon de Santo Domingo 2013-10-01 21-33",
+        "autor": "User:Hansgarcia65",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMalecon_de_Santo_Domingo_2013-10-01_21-33.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Los Tres Ojos, Santo Domingo",
+        "titulo": "Los Tres Ojos 740",
+        "autor": "Jos1950",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALos_Tres_Ojos_740.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -5606,19 +6417,22 @@
         "titulo": "Zona Colonial",
         "duracion": "4 horas",
         "descripcion": "Caminata por plazas y edificios que ayudan a interpretar el desarrollo del puerto colonial.",
-        "lugar": "Santo Domingo"
+        "lugar": "Santo Domingo",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Malecón y Plaza de la Cultura",
         "duracion": "Medio día",
         "descripcion": "Paseo urbano combinable con vistas al Caribe o una visita cultural según el itinerario elegido.",
-        "lugar": "Santo Domingo"
+        "lugar": "Santo Domingo",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Parque Los Tres Ojos",
         "duracion": "3 horas",
         "descripcion": "Recorrido por las formaciones rocosas y lagunas del parque, sujeto a las áreas accesibles el día de la visita.",
-        "lugar": "Santo Domingo"
+        "lugar": "Santo Domingo",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -5674,6 +6488,36 @@
         "licencia": "https://creativecommons.org/licenses/by/3.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Casco Antiguo, Panamá",
+        "titulo": "Casco Viejo, Panamá",
+        "autor": "Esteban Folch",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACasco_Viejo%2C_Panam%C3%A1.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Esclusas de Miraflores, Canal de Panamá",
+        "titulo": "Miraflores locks Panama",
+        "autor": "Saltrabook",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Miraflores_locks_Panama.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-2.webp"
+      },
+      {
+        "lugar": "Gamboa, Panamá",
+        "titulo": "Gamboa house",
+        "autor": "DeVerm",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AGamboa_house.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-3.webp"
       }
     ],
     "itinerario": [
@@ -5695,19 +6539,22 @@
         "titulo": "Casco Antiguo y Cinta Costera",
         "duracion": "Medio día",
         "descripcion": "Ruta para conocer el patrimonio del casco y su relación con el frente marítimo de la capital.",
-        "lugar": "Panamá"
+        "lugar": "Panamá",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Canal de Panamá",
         "duracion": "4 horas",
         "descripcion": "Visita para observar la operación de las esclusas y entender la conexión entre ambos océanos.",
-        "lugar": "Panamá"
+        "lugar": "Panamá",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Gamboa y bosque tropical",
         "duracion": "Medio día",
         "descripcion": "Excursión adaptable entre agua y bosque en el entorno tropical de Gamboa.",
-        "lugar": "Panamá"
+        "lugar": "Panamá",
+        "foto": "galeria-3.webp"
       }
     ]
   },
@@ -5763,6 +6610,26 @@
         "titulo": "EiffelTower.jpg",
         "ancho": 500,
         "alto": 750
+      },
+      {
+        "lugar": "Río Sena en París",
+        "titulo": "The Seine in Paris",
+        "autor": "APK",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AThe_Seine_in_Paris.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Exterior del Museo del Louvre, París",
+        "titulo": "Louvre in b&w, 2018",
+        "autor": "Viktor Đerek",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALouvre_in_b%26w%2C_2018.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.5",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -5784,19 +6651,22 @@
         "titulo": "Île de la Cité y Sena",
         "duracion": "Medio día",
         "descripcion": "Paseo por los puentes y las dos orillas para situar algunos de los principales monumentos del centro.",
-        "lugar": "París"
+        "lugar": "París",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Louvre o Museo de Orsay",
         "duracion": "Medio día",
         "descripcion": "Visita centrada en una selección de salas del museo elegido, con tiempo para apreciar las piezas principales.",
-        "lugar": "París"
+        "lugar": "París",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Trocadéro y Torre Eiffel",
         "duracion": "4 horas",
         "descripcion": "Recorrido panorámico desde los jardines del Trocadéro hacia el entorno de la Torre Eiffel.",
-        "lugar": "París"
+        "lugar": "París",
+        "foto": "portada.webp"
       }
     ]
   },
@@ -5852,6 +6722,26 @@
         "titulo": "Cosmovitral, Toluca México 01.jpg",
         "ancho": 1440,
         "alto": 960
+      },
+      {
+        "lugar": "Metepec, Estado de México",
+        "titulo": "Metepec",
+        "autor": "Miguel Angel Omaña Rojas",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMetepec.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Nevado de Toluca",
+        "titulo": "Nevado de Toluca",
+        "autor": "Sam Meztli",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ANevado_de_Toluca.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 638,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -5873,19 +6763,22 @@
         "titulo": "Cosmovitral y Portales",
         "duracion": "3 horas",
         "descripcion": "Experiencia breve de arte y botánica que continúa por los principales espacios públicos del centro.",
-        "lugar": "Toluca"
+        "lugar": "Toluca",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Metepec y talleres de barro",
         "duracion": "Medio día",
         "descripcion": "Visita a espacios de artesanía de Metepec para entender el trabajo y el significado del barro decorativo.",
-        "lugar": "Toluca"
+        "lugar": "Toluca",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Nevado de Toluca",
         "duracion": "Día completo",
         "descripcion": "Salida de paisaje volcánico ajustada a las condiciones de acceso y al tipo de recorrido disponible.",
-        "lugar": "Toluca"
+        "lugar": "Toluca",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -5941,6 +6834,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Cerro San Cristóbal, Santiago de Chile",
+        "titulo": "Cerro San Cristobal Santiago Chile",
+        "autor": "User: (WT-shared) Peraltita at  wts wikivoyage",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Cerro_San_Cristobal_Santiago_Chile.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/1.0",
+        "ancho": 590,
+        "alto": 542,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Cajón del Maipo, Chile",
+        "titulo": "Cajón del Maipo",
+        "autor": "Naturaleza from Santiago, Chile",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACaj%C3%B3n_del_Maipo.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 675,
+        "alto": 900,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -5962,19 +6875,22 @@
         "titulo": "Centro y Santa Lucía",
         "duracion": "4 horas",
         "descripcion": "Recorrido por el patrimonio cívico de Santiago y vistas urbanas desde el cerro del centro.",
-        "lugar": "Santiago de Chile"
+        "lugar": "Santiago de Chile",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Bellavista y San Cristóbal",
         "duracion": "Medio día",
         "descripcion": "Ruta desde un barrio de restaurantes y arte urbano hacia áreas verdes y miradores del Parque Metropolitano.",
-        "lugar": "Santiago de Chile"
+        "lugar": "Santiago de Chile",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Viñedo o Cajón del Maipo",
         "duracion": "Día completo",
         "descripcion": "Salida adaptable a un viñedo o al paisaje andino, con puntos y transporte definidos para la fecha solicitada.",
-        "lugar": "Santiago de Chile"
+        "lugar": "Santiago de Chile",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6030,6 +6946,26 @@
         "titulo": "La Quebrada Acapulco.jpg",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Bahía de Acapulco",
+        "titulo": "Acapulcobay",
+        "autor": "Felzenmat at English Wikipedia",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AAcapulcobay.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Puerto Marqués, Acapulco",
+        "titulo": "PuertoMarques",
+        "autor": "AlejandroLinaresGarcia",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APuertoMarques.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 643,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -6051,19 +6987,22 @@
         "titulo": "Bahía y Costera",
         "duracion": "Medio día",
         "descripcion": "Paseo costero para situar las playas de la bahía y elegir dónde dedicar más tiempo.",
-        "lugar": "Acapulco"
+        "lugar": "Acapulco",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "La Quebrada y el centro",
         "duracion": "4 horas",
         "descripcion": "Salida al entorno donde se realizan los clavados, combinada con un recorrido del Acapulco tradicional.",
-        "lugar": "Acapulco"
+        "lugar": "Acapulco",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Puerto Marqués",
         "duracion": "Medio día",
         "descripcion": "Visita a otra bahía de la región para descansar junto al mar fuera de los tramos más urbanos de la Costera.",
-        "lugar": "Acapulco"
+        "lugar": "Acapulco",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6119,6 +7058,26 @@
         "titulo": "Ferrari Modulo front-right Museo Ferrari.jpg",
         "ancho": 960,
         "alto": 480
+      },
+      {
+        "lugar": "Museo Enzo Ferrari, Módena",
+        "titulo": "Museum of Enzo Ferrari in 2018.39",
+        "autor": "CAPTAIN RAJU",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMuseum_of_Enzo_Ferrari_in_2018.39.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Vinagre balsámico de Módena",
+        "titulo": "Malpighi Vinegar Museum",
+        "autor": "Giottotaste",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMalpighi_Vinegar_Museum.jpg",
+        "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "ancho": 500,
+        "alto": 750,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -6140,19 +7099,22 @@
         "titulo": "Museo Ferrari de Maranello",
         "duracion": "3 horas",
         "descripcion": "Conoce autos de competición y diseño exhibidos en el museo, con más tiempo para las salas que interesan al grupo.",
-        "lugar": "Maranello"
+        "lugar": "Maranello",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Museo Enzo Ferrari y Módena",
         "duracion": "Medio día",
         "descripcion": "Explora la sede de Módena y la relación de la marca con la ciudad y su patrimonio urbano.",
-        "lugar": "Maranello"
+        "lugar": "Maranello",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Vinagre balsámico y cocina emiliana",
         "duracion": "4 horas",
         "descripcion": "Recorrido gastronómico centrado en una tradición emiliana, con visita a un productor si hay una cita confirmada.",
-        "lugar": "Maranello"
+        "lugar": "Maranello",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6208,6 +7170,26 @@
         "titulo": "Great wall of China.jpg",
         "ancho": 810,
         "alto": 1080
+      },
+      {
+        "lugar": "Puerta de Tiananmén, junto a la Ciudad Prohibida",
+        "titulo": "The Forbidden City",
+        "autor": "Rachel Leyritana",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AThe_Forbidden_City.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 642,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "archivo": "galeria-2.webp",
+        "lugar": "El Bund, Shanghái",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AThe_Bund_at_night.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "autor": "Pauloleong2002",
+        "titulo": "The Bund at night.jpg",
+        "ancho": 960,
+        "alto": 627
       }
     ],
     "itinerario": [
@@ -6229,19 +7211,22 @@
         "titulo": "Pekín imperial",
         "duracion": "Día completo",
         "descripcion": "Visita de patrimonio imperial centrada en las áreas abiertas y los espacios públicos que rodean el núcleo de Pekín.",
-        "lugar": "China"
+        "lugar": "China",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Gran Muralla desde Pekín",
         "duracion": "Día completo",
         "descripcion": "Salida a una sección de la Gran Muralla elegida en función del tiempo, el desnivel y el traslado desde la ciudad.",
-        "lugar": "China"
+        "lugar": "China",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Shanghái y el río Huangpu",
         "duracion": "Medio día",
         "descripcion": "Recorrido visual entre la arquitectura histórica del Bund y el perfil contemporáneo de Pudong.",
-        "lugar": "China"
+        "lugar": "China",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6297,6 +7282,26 @@
         "titulo": "Isla Blanca nahe Cancún (40877026953).jpg",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Isla Mujeres, Quintana Roo",
+        "titulo": "Birds eye view of Isla Mujeres (4257542920)",
+        "autor": "Šarūnas Burdulis from USA",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Birds_eye_view_of_Isla_Mujeres_(4257542920).jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 722,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Zona arqueológica El Meco",
+        "titulo": "El Meco Site Cancun, Mexico (8950891851)",
+        "autor": "Kirt Edblom from Albany, Oregon, United States",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AEl_Meco_Site_Cancun%2C_Mexico_%288950891851%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -6318,19 +7323,22 @@
         "titulo": "Playa y descanso",
         "duracion": "Medio día",
         "descripcion": "Paseo de reconocimiento de la franja de playa y sus accesos para quienes se hospedan al norte de Cancún.",
-        "lugar": "Costa Mujeres"
+        "lugar": "Costa Mujeres",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Isla Mujeres",
         "duracion": "Día completo",
         "descripcion": "Excursión hacia Isla Mujeres con recorrido en el pueblo o tiempo de playa según la modalidad elegida.",
-        "lugar": "Costa Mujeres"
+        "lugar": "Costa Mujeres",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "El Meco y Puerto Juárez",
         "duracion": "4 horas",
         "descripcion": "Visita de introducción a El Meco y al entorno marítimo de Puerto Juárez, sujeta a la apertura del sitio.",
-        "lugar": "Costa Mujeres"
+        "lugar": "Costa Mujeres",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6386,6 +7394,26 @@
         "titulo": "- Piazza Maggiore -.jpg",
         "ancho": 960,
         "alto": 660
+      },
+      {
+        "lugar": "Archiginnasio de Bolonia",
+        "titulo": "Archiginnasio di Bologna",
+        "autor": "Anita.malina",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AArchiginnasio_di_Bologna.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Santuario de San Luca, Bolonia",
+        "titulo": "Santuario Madonna di San Luca",
+        "autor": "Michelangelo Bucci from Cesena, Italy",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ASantuario_Madonna_di_San_Luca.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -6407,19 +7435,22 @@
         "titulo": "Piazza Maggiore y Quadrilatero",
         "duracion": "3 horas",
         "descripcion": "Recorre el centro cívico y conoce el ambiente de puestos y comercios tradicionales del Quadrilatero.",
-        "lugar": "Bolonia"
+        "lugar": "Bolonia",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Archiginnasio y zona universitaria",
         "duracion": "Medio día",
         "descripcion": "Paseo temático por soportales y patrimonio universitario, con una parada interior cuando es posible visitarla.",
-        "lugar": "Bolonia"
+        "lugar": "Bolonia",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Santuario de San Luca",
         "duracion": "4 horas",
         "descripcion": "Ruta hacia el santuario y su mirador, con opciones según el interés en caminar por el pórtico.",
-        "lugar": "Bolonia"
+        "lugar": "Bolonia",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6475,6 +7506,26 @@
         "titulo": "Florence, Duomo di Firenze.jpg",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Galería Uffizi, Florencia",
+        "titulo": "Firenze - Uffizi",
+        "autor": "Photographer: Riccardo Speziari",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AFirenze_-_Uffizi.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 702,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Vista desde Piazzale Michelangelo",
+        "titulo": "Piazzale Michelangelo",
+        "autor": "DestinationFearFan",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APiazzale_Michelangelo.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 640,
+        "alto": 480,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -6496,19 +7547,22 @@
         "titulo": "Duomo y Piazza della Signoria",
         "duracion": "Medio día",
         "descripcion": "Conoce el entorno de la catedral y las plazas que concentran el patrimonio renacentista del centro.",
-        "lugar": "Florencia"
+        "lugar": "Florencia",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Uffizi y paseo del Arno",
         "duracion": "Medio día",
         "descripcion": "Visita de arte en Uffizi, combinable con un paseo junto al Arno y una parada en Ponte Vecchio.",
-        "lugar": "Florencia"
+        "lugar": "Florencia",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Oltrarno y Piazzale Michelangelo",
         "duracion": "4 horas",
         "descripcion": "Paseo por la orilla sur y sus calles de talleres, con una vista sobre el centro desde el mirador.",
-        "lugar": "Florencia"
+        "lugar": "Florencia",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6564,6 +7618,26 @@
         "titulo": "Jet d'Eau Geneva.jpg",
         "ancho": 960,
         "alto": 718
+      },
+      {
+        "lugar": "Catedral de Saint-Pierre, Ginebra",
+        "titulo": "Cathedrale Saint Pierre Geneve",
+        "autor": "Gfuerst",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Cathedrale_Saint_Pierre_Geneve.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 636,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Palacio de las Naciones, Ginebra",
+        "titulo": "Palace of Nations",
+        "autor": "Ville Oksanen from Finland",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APalace_of_Nations.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 636,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -6585,19 +7659,22 @@
         "titulo": "Lago y Jet d’Eau",
         "duracion": "3 horas",
         "descripcion": "Recorre una parte de la orilla del lago Lemán y observa el surtidor y los jardines ribereños.",
-        "lugar": "Ginebra"
+        "lugar": "Ginebra",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Ciudad Vieja y Saint-Pierre",
         "duracion": "Medio día",
         "descripcion": "Paseo cultural por calles, plazas y edificios que conservan la historia de la ciudad alta.",
-        "lugar": "Ginebra"
+        "lugar": "Ginebra",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Distrito internacional",
         "duracion": "Medio día",
         "descripcion": "Conoce la zona de organismos internacionales, con elección de espacio cultural o visita interior según acceso.",
-        "lugar": "Ginebra"
+        "lugar": "Ginebra",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6653,6 +7730,26 @@
         "titulo": "Acropolis Athens.JPG",
         "ancho": 960,
         "alto": 636
+      },
+      {
+        "lugar": "Zona arqueológica de Delfos",
+        "titulo": "Delphi - Treasury of Athens",
+        "autor": "Ronny Siegel",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ADelphi_-_Treasury_of_Athens.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/3.0/",
+        "ancho": 960,
+        "alto": 599,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Santorini, Grecia",
+        "titulo": "Santorini island",
+        "autor": "Tetob93",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ASantorini_island.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 540,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -6674,19 +7771,22 @@
         "titulo": "Acrópolis y Plaka",
         "duracion": "Medio día",
         "descripcion": "Visita de patrimonio ateniense centrada en la colina de la Acrópolis y su entorno histórico.",
-        "lugar": "Grecia"
+        "lugar": "Grecia",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Delfos desde Atenas",
         "duracion": "Día completo",
         "descripcion": "Excursión desde Atenas para conocer el recinto arqueológico de Delfos y sus vistas de montaña.",
-        "lugar": "Grecia"
+        "lugar": "Grecia",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Una isla con tiempo",
         "duracion": "2 a 3 días",
         "descripcion": "Plan de trayectos y actividades en una isla a elegir según fechas, puerto de salida e intereses de los viajeros.",
-        "lugar": "Grecia"
+        "lugar": "Grecia",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6742,6 +7842,26 @@
         "titulo": "Big Sur (29489446840).jpg",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-1.webp",
+        "lugar": "Puente Golden Gate, San Francisco",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AGolden_Gate_Bridge_%2C_San_Francisco.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "autor": "Kelli Casias",
+        "titulo": "Golden Gate Bridge , San Francisco.jpg",
+        "ancho": 960,
+        "alto": 720
+      },
+      {
+        "archivo": "galeria-2.webp",
+        "lugar": "Balboa Park, San Diego",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABalboa_Park%2C_San_Diego.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "autor": "Kong of Lasers",
+        "titulo": "Balboa Park, San Diego.jpg",
+        "ancho": 607,
+        "alto": 1080
       }
     ],
     "itinerario": [
@@ -6763,19 +7883,22 @@
         "titulo": "San Francisco y la bahía",
         "duracion": "Día completo",
         "descripcion": "Recorrido por el paisaje de puentes, barrios y costa urbana que caracteriza el entorno de San Francisco.",
-        "lugar": "California"
+        "lugar": "California",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Big Sur y costa central",
         "duracion": "Día completo",
         "descripcion": "Ruta panorámica por un tramo de costa central, ajustada a los sitios accesibles y la base elegida por el viajero.",
-        "lugar": "California"
+        "lugar": "California",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Sur de California",
         "duracion": "Día completo",
         "descripcion": "Jornada a definir entre parques temáticos, barrios o paseo costero, con distancias ajustadas a la base del sur de California.",
-        "lugar": "California"
+        "lugar": "California",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6830,6 +7953,26 @@
         "titulo": "Perito Moreno Glacier 2023.jpg",
         "ancho": 960,
         "alto": 411
+      },
+      {
+        "lugar": "Lago Argentino, Santa Cruz",
+        "titulo": "Argentino Lake",
+        "autor": "Calyponte",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AArgentino_Lake.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/3.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Reserva Laguna Nimez, El Calafate",
+        "titulo": "Laguna Nimez- El Calafate",
+        "autor": "Danikr",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALaguna_Nimez-_El_Calafate.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 641,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -6851,19 +7994,22 @@
         "titulo": "Pasarelas del Perito Moreno",
         "duracion": "Día completo",
         "descripcion": "Visita al frente del glaciar con tiempo para observarlo desde más de un balcón de las pasarelas.",
-        "lugar": "El Calafate"
+        "lugar": "El Calafate",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Navegación del lago Argentino",
         "duracion": "Día completo",
         "descripcion": "Salida en barco para apreciar el paisaje glaciar del lago desde el agua, con recorrido según condiciones.",
-        "lugar": "El Calafate"
+        "lugar": "El Calafate",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Laguna Nimez",
         "duracion": "3 horas",
         "descripcion": "Caminata breve entre laguna y recorridos de observación cercanos a El Calafate.",
-        "lugar": "El Calafate"
+        "lugar": "El Calafate",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -6919,6 +8065,26 @@
         "titulo": "Pike-place-market.jpg",
         "ancho": 960,
         "alto": 638
+      },
+      {
+        "lugar": "Space Needle, Seattle Center",
+        "titulo": "The Space Needle, Seattle, Washington",
+        "autor": "PatchogueGirl",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AThe_Space_Needle%2C_Seattle%2C_Washington.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 599,
+        "alto": 900,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Ferry en Puget Sound",
+        "titulo": "Washington State ferries with Olympics in background",
+        "autor": "Joe Mabel",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AWashington_State_ferries_with_Olympics_in_background.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 638,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -6940,19 +8106,22 @@
         "titulo": "Pike Place y waterfront",
         "duracion": "Medio día",
         "descripcion": "Combina los puestos de Pike Place con el borde marítimo y las vistas de Elliott Bay.",
-        "lugar": "Seattle"
+        "lugar": "Seattle",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Seattle Center",
         "duracion": "Medio día",
         "descripcion": "Recorrido adaptable por los recintos culturales y espacios abiertos junto a la Space Needle.",
-        "lugar": "Seattle"
+        "lugar": "Seattle",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Ferry por Puget Sound",
         "duracion": "4 horas",
         "descripcion": "Travesía en ferry con vistas de la ciudad desde el agua, más un paseo corto según el destino elegido.",
-        "lugar": "Seattle"
+        "lugar": "Seattle",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -7008,6 +8177,26 @@
         "titulo": "Sydney Opera House,NSW.jpg",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Playa Bondi, Sídney",
+        "titulo": "Bondi Beach",
+        "autor": "Rabin Tuladhar",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABondi_Beach.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 638,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Ferry entre Sídney y Manly",
+        "titulo": "Manly Ferry",
+        "autor": "Timovchinnikov",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AManly_Ferry.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -7029,19 +8218,22 @@
         "titulo": "Ópera y Jardín Botánico",
         "duracion": "Medio día",
         "descripcion": "Conoce los miradores de la bahía y el entorno de la Ópera, con una transición a los senderos del Jardín Botánico.",
-        "lugar": "Sídney"
+        "lugar": "Sídney",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Bondi y paseo costero",
         "duracion": "Medio día",
         "descripcion": "Paseo costero por el paisaje de playas y acantilados desde Bondi, con distancia ajustable.",
-        "lugar": "Sídney"
+        "lugar": "Sídney",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Manly en ferry",
         "duracion": "Medio día",
         "descripcion": "Cruza la bahía en ferry y recorre el sector de Manly entre el muelle, el pueblo y la costa.",
-        "lugar": "Sídney"
+        "lugar": "Sídney",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -7097,6 +8289,26 @@
         "titulo": "San Luis Potosí1.jpg",
         "ancho": 960,
         "alto": 641
+      },
+      {
+        "lugar": "Centro de las Artes de San Luis Potosí",
+        "titulo": "Centro de Las Artes SLP 046",
+        "autor": "Italiaugalde",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACentro_de_Las_Artes_SLP_046.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Cascada de Tamul, Huasteca Potosina",
+        "titulo": "Tamul waterfall",
+        "autor": "Alpha romeo OO7",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ATamul_waterfall.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 600,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -7118,19 +8330,22 @@
         "titulo": "Centro y plazas potosinas",
         "duracion": "4 horas",
         "descripcion": "Paseo histórico de plazas, fachadas y templos para entender el centro de la capital potosina.",
-        "lugar": "San Luis Potosí"
+        "lugar": "San Luis Potosí",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Centro de las Artes",
         "duracion": "Medio día",
         "descripcion": "Visita cultural a un recinto que conserva su arquitectura original y alberga exposiciones y actividades artísticas.",
-        "lugar": "San Luis Potosí"
+        "lugar": "San Luis Potosí",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Huasteca con otra base",
         "duracion": "1 a 2 días",
         "descripcion": "Selección de paisajes fluviales y cascadas según la base elegida en la Huasteca y los accesos disponibles.",
-        "lugar": "San Luis Potosí"
+        "lugar": "San Luis Potosí",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -7186,6 +8401,36 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "lugar": "Barrio de La Candelaria, Bogotá",
+        "titulo": "Calle de La Candelaria Bogotá",
+        "autor": "Javier Benítez",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Calle_de_La_Candelaria_Bogot%C3%A1.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 500,
+        "alto": 667,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Cerro de Monserrate, Bogotá",
+        "titulo": "Monserrate Monastery Colombia",
+        "autor": "Quikbeam",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMonserrate_Monastery_Colombia.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-2.webp"
+      },
+      {
+        "lugar": "Mercado de Paloquemao, Bogotá",
+        "titulo": "Mercado Paloquemao",
+        "autor": "Spartacus VT",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Mercado_Paloquemao.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 500,
+        "alto": 890,
+        "archivo": "galeria-3.webp"
       }
     ],
     "itinerario": [
@@ -7207,19 +8452,22 @@
         "titulo": "La Candelaria y Museo del Oro",
         "duracion": "Medio día",
         "descripcion": "Conoce el patrimonio de La Candelaria y una colección dedicada a la historia del oro y sus culturas.",
-        "lugar": "Bogotá"
+        "lugar": "Bogotá",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Monserrate",
         "duracion": "4 horas",
         "descripcion": "Recorrido al mirador para ver la ciudad y comprender su relación con los cerros orientales.",
-        "lugar": "Bogotá"
+        "lugar": "Bogotá",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Mercado y cocina bogotana",
         "duracion": "3 horas",
         "descripcion": "Visita centrada en mercados e ingredientes colombianos, con degustaciones o tiempo para comer según modalidad.",
-        "lugar": "Bogotá"
+        "lugar": "Bogotá",
+        "foto": "galeria-3.webp"
       }
     ]
   },
@@ -7275,6 +8523,26 @@
         "titulo": "Bacalar lagoon.jpg",
         "ancho": 960,
         "alto": 540
+      },
+      {
+        "lugar": "Fuerte de San Felipe de Bacalar",
+        "titulo": "Fuerte de san felipe bacalar",
+        "autor": "MayanTravel",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AFuerte_de_san_felipe_bacalar.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 641,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Kayak en la laguna de Bacalar",
+        "titulo": "Kayak en la laguna de Bacalar",
+        "autor": "Josué Rodríguez",
+        "fuente": "https://www.pexels.com/photo/person-on-kayak-on-lake-17403505/",
+        "licencia": "https://www.pexels.com/license/",
+        "ancho": 1120,
+        "alto": 778,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -7296,19 +8564,22 @@
         "titulo": "Laguna de Bacalar",
         "duracion": "Medio día",
         "descripcion": "Paseo en la laguna para observar sus tonos y conocer los tramos habilitados de acuerdo con la ruta solicitada.",
-        "lugar": "Bacalar"
+        "lugar": "Bacalar",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Fuerte y centro de Bacalar",
         "duracion": "3 horas",
         "descripcion": "Visita histórica al fuerte y recorrido corto por las calles y plazas del pueblo.",
-        "lugar": "Bacalar"
+        "lugar": "Bacalar",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Kayak o tabla",
         "duracion": "3 horas",
         "descripcion": "Salida en embarcación ligera por zonas de la laguna adecuadas para remar, ajustada al ritmo del grupo.",
-        "lugar": "Bacalar"
+        "lugar": "Bacalar",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -7364,6 +8635,26 @@
         "titulo": "Texasstatecapitol.jpg",
         "ancho": 960,
         "alto": 643
+      },
+      {
+        "lugar": "Lady Bird Lake, Austin",
+        "titulo": "Lady Bird Lake",
+        "autor": "Dana Yared",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALady_Bird_Lake.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 500,
+        "alto": 667,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "South Congress, Austin",
+        "titulo": "South Congress Avenue - Austin (36426710105)",
+        "autor": "formulanone from Huntsville, United States",
+        "fuente": "https://commons.wikimedia.org/wiki/File:South_Congress_Avenue_-_Austin_(36426710105).jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 640,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -7385,19 +8676,22 @@
         "titulo": "Capitolio y Downtown",
         "duracion": "4 horas",
         "descripcion": "Recorre el entorno del Capitolio de Texas y varias de las calles que forman el centro de Austin.",
-        "lugar": "Austin"
+        "lugar": "Austin",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Lady Bird Lake y Zilker",
         "duracion": "Medio día",
         "descripcion": "Ruta flexible por tramos peatonales y áreas verdes cerca del lago y Zilker.",
-        "lugar": "Austin"
+        "lugar": "Austin",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "South Congress y música",
         "duracion": "Tarde y noche",
         "descripcion": "Paseo de barrio con una parada gastronómica y opción de completar la noche con música en vivo.",
-        "lugar": "Austin"
+        "lugar": "Austin",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -7453,6 +8747,26 @@
         "titulo": "Centennial Olympic Park.jpg",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Iglesia Ebenezer, parque histórico Martin Luther King Jr., Atlanta",
+        "titulo": "Ebenezer Baptist Church (8239084540)",
+        "autor": "edward stojakovic from Portland, OR, United States",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Ebenezer_Baptist_Church_(8239084540).jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 500,
+        "alto": 667,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Ponce City Market, Atlanta",
+        "titulo": "Ponce City Market",
+        "autor": "Tyler Lahti",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APonce_City_Market.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 500,
+        "alto": 667,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -7474,19 +8788,22 @@
         "titulo": "Sweet Auburn y derechos civiles",
         "duracion": "Medio día",
         "descripcion": "Paseo con contexto sobre el movimiento de los derechos civiles y su relación con el entorno de Sweet Auburn.",
-        "lugar": "Atlanta"
+        "lugar": "Atlanta",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Centennial Olympic Park",
         "duracion": "Medio día",
         "descripcion": "Recorrido entre parques y recintos emblemáticos del área que recibió los Juegos Olímpicos.",
-        "lugar": "Atlanta"
+        "lugar": "Atlanta",
+        "foto": "portada.webp"
       },
       {
         "titulo": "BeltLine y Ponce City Market",
         "duracion": "4 horas",
         "descripcion": "Caminata urbana que conecta el corredor del BeltLine con una parada gastronómica en Ponce City Market.",
-        "lugar": "Atlanta"
+        "lugar": "Atlanta",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -7542,6 +8859,26 @@
         "titulo": "Anıtkabir.jpg",
         "ancho": 960,
         "alto": 636
+      },
+      {
+        "lugar": "Ciudadela de Ankara",
+        "titulo": "Ankara Castle",
+        "autor": "Bernard Gagnon",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AAnkara_Castle.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 612,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Barrio Hamamönü, Ankara",
+        "titulo": "Hamamönü",
+        "autor": "Vikiçizer",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AHamam%C3%B6n%C3%BC.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 500,
+        "alto": 667,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -7563,19 +8900,22 @@
         "titulo": "Anıtkabir",
         "duracion": "3 horas",
         "descripcion": "Visita a la explanada y el mausoleo para conocer un lugar central de la historia republicana turca.",
-        "lugar": "Ankara"
+        "lugar": "Ankara",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Ciudadela y Museo de las Civilizaciones",
         "duracion": "Medio día",
         "descripcion": "Combina piezas arqueológicas del museo con el ambiente y los miradores del barrio de la ciudadela.",
-        "lugar": "Ankara"
+        "lugar": "Ankara",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Hamamönü y cafés",
         "duracion": "3 horas",
         "descripcion": "Recorrido relajado entre calles renovadas, casas tradicionales y espacios para comer o tomar café.",
-        "lugar": "Ankara"
+        "lugar": "Ankara",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -7631,6 +8971,36 @@
         "titulo": "Anaheim Convention Center (51984994209).jpg",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Castillo de la Bella Durmiente, Disneyland, Anaheim",
+        "titulo": "Sleeping Beauty Castle Disneyland Anaheim 2013",
+        "autor": "Tuxyso",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_Disneyland_Anaheim_2013.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 826,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Downtown Disney, Anaheim",
+        "titulo": "Downtown Disney Anaheim",
+        "autor": "en:User:Geographer",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ADowntown_Disney_Anaheim.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.5",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-2.webp"
+      },
+      {
+        "lugar": "Anaheim Packing House",
+        "titulo": "Anaheim Packing House",
+        "autor": "BakedintheHole",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AAnaheim_Packing_House.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-3.webp"
       }
     ],
     "itinerario": [
@@ -7652,19 +9022,22 @@
         "titulo": "Disneyland Resort",
         "duracion": "Día completo",
         "descripcion": "Organiza un día de parque según intereses y edades, con tiempo para pausas y desplazamientos interiores.",
-        "lugar": "Anaheim"
+        "lugar": "Anaheim",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Downtown Disney",
         "duracion": "3 horas",
         "descripcion": "Paseo de tiendas y restaurantes que permite explorar el entorno del resort sin reservar todo el día.",
-        "lugar": "Anaheim"
+        "lugar": "Anaheim",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Anaheim Packing District",
         "duracion": "3 horas",
         "descripcion": "Visita a un mercado gastronómico de Anaheim para conocer una zona distinta del corredor de parques.",
-        "lugar": "Anaheim"
+        "lugar": "Anaheim",
+        "foto": "galeria-3.webp"
       }
     ]
   },
@@ -7720,6 +9093,26 @@
         "titulo": "Ushuaia from the bay.jpg",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "lugar": "Canal Beagle, Tierra del Fuego",
+        "titulo": "Beagle Channel -b",
+        "autor": "RAYANDBEE from United Kingdom",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABeagle_Channel_-b.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 500,
+        "alto": 667,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Parque Nacional Tierra del Fuego",
+        "titulo": "Tierra del Fuego National Park (8089531388)",
+        "autor": "Jorge Láscar from Australia",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ATierra_del_Fuego_National_Park_%288089531388%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 638,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -7741,19 +9134,22 @@
         "titulo": "Canal Beagle",
         "duracion": "Medio día",
         "descripcion": "Navegación para observar paisajes y costas fueguinas desde el canal, con ruta ajustada a las condiciones de salida.",
-        "lugar": "Ushuaia"
+        "lugar": "Ushuaia",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Parque Nacional Tierra del Fuego",
         "duracion": "Día completo",
         "descripcion": "Recorrido terrestre entre bosque y costa dentro del Parque Nacional Tierra del Fuego, con paradas panorámicas.",
-        "lugar": "Ushuaia"
+        "lugar": "Ushuaia",
+        "foto": "galeria-2.webp"
       },
       {
         "titulo": "Centro y costanera",
         "duracion": "4 horas",
         "descripcion": "Paseo por la historia portuaria del centro de Ushuaia y su frente de agua.",
-        "lugar": "Ushuaia"
+        "lugar": "Ushuaia",
+        "foto": "portada.webp"
       }
     ]
   },
@@ -7809,6 +9205,26 @@
         "titulo": "The Bund at night.jpg",
         "ancho": 960,
         "alto": 627
+      },
+      {
+        "lugar": "Jardín Yuyuan, Shanghái",
+        "titulo": "Yu Garden",
+        "autor": "DestinationFearFan",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AYu_Garden.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720,
+        "archivo": "galeria-1.webp"
+      },
+      {
+        "lugar": "Lujiazui, Pudong, Shanghái",
+        "titulo": "Lujiazui",
+        "autor": "Pascal3012",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALujiazui.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 540,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -7830,19 +9246,22 @@
         "titulo": "Bund y Nanjing Road",
         "duracion": "4 horas",
         "descripcion": "Recorrido peatonal para comparar edificios ribereños del Bund y calles comerciales de Shanghái.",
-        "lugar": "Shanghái"
+        "lugar": "Shanghái",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Jardín Yuyuan",
         "duracion": "Medio día",
         "descripcion": "Visita a un jardín clásico chino y al entramado comercial que lo rodea en el casco antiguo.",
-        "lugar": "Shanghái"
+        "lugar": "Shanghái",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Pudong y miradores",
         "duracion": "Medio día",
         "descripcion": "Explora el distrito contemporáneo de Pudong, con opción de mirar la ciudad desde una plataforma de observación.",
-        "lugar": "Shanghái"
+        "lugar": "Shanghái",
+        "foto": "galeria-2.webp"
       }
     ]
   },
@@ -7898,6 +9317,26 @@
         "titulo": "Niagara Falls, Canada.jpg",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-1.webp",
+        "lugar": "Vista aérea de las islas de Toronto junto a la ciudad",
+        "titulo": "Toronto Islands 2026-10-31.jpg",
+        "autor": "JK Liu",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Toronto_Islands_2026-10-31.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1280,
+        "alto": 853
+      },
+      {
+        "lugar": "Colina del Parlamento, Ottawa",
+        "titulo": "Centre Block, Parliament Hill, Ottawa, Ontario, Canada (29441414034)",
+        "autor": "Ken Lund from Reno, Nevada, USA",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Centre_Block%2C_Parliament_Hill%2C_Ottawa%2C_Ontario%2C_Canada_(29441414034).jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 500,
+        "alto": 666,
+        "archivo": "galeria-2.webp"
       }
     ],
     "itinerario": [
@@ -7919,19 +9358,22 @@
         "titulo": "Toronto y lago Ontario",
         "duracion": "Día completo",
         "descripcion": "Conoce el frente del lago, paradas de barrio y el perfil urbano de Toronto desde tierra o agua según modalidad.",
-        "lugar": "Ontario"
+        "lugar": "Ontario",
+        "foto": "galeria-1.webp"
       },
       {
         "titulo": "Cataratas del Niágara",
         "duracion": "Día completo",
         "descripcion": "Excursión a las cataratas para observar el paisaje del lado canadiense y elegir si añadir otra parada regional.",
-        "lugar": "Ontario"
+        "lugar": "Ontario",
+        "foto": "portada.webp"
       },
       {
         "titulo": "Ottawa o Algonquin",
         "duracion": "Día completo",
         "descripcion": "Jornada a elegir entre patrimonio y arquitectura en Ottawa o paisaje de lagos y bosque en el interior de Ontario.",
-        "lugar": "Ontario"
+        "lugar": "Ontario",
+        "foto": "galeria-2.webp"
       }
     ]
   }

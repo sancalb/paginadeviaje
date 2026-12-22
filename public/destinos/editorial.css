@@ -90,13 +90,10 @@
 .destination-editorial .tours-grid { list-style: none; padding: 0; margin: 22px 0 0; align-items: stretch; }
 .destination-editorial .tour-carta { display: flex; flex-direction: column; align-items: start; gap: .5rem; }
 .destination-editorial .tour-carta > p { margin: 0; }
-.destination-editorial .tour-carta > .button { margin-top: auto; }
-@media (min-width: 901px) {
-  .destination-editorial .tours-grid:has(.tour-cover) { grid-template-columns: 1.08fr 1fr; }
-  .destination-editorial .tour-carta:has(.tour-cover) { grid-row: span 2; }
-}
-.destination-editorial .tour-cover { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 14px; margin-bottom: .4rem; }
-.destination-editorial .tour-whatsapp { width: 100%; }
+.destination-editorial .tour-media { width: 100%; margin: 0 0 .55rem; }
+.destination-editorial .tour-media figcaption { display: grid; gap: .2rem; overflow-wrap: anywhere; }
+.destination-editorial .tour-cover { display: block; height: auto; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 14px; margin-bottom: .4rem; }
+.destination-editorial .tour-whatsapp { width: 100%; margin-top: auto; }
 .destination-editorial .tour-whatsapp summary { display: flex; justify-content: center; text-align: center; }
 .destination-editorial .tour-whatsapp summary::after { content: "+"; }
 .destination-editorial .tour-whatsapp[open] summary::after { content: "−"; }

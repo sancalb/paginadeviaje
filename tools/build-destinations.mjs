@@ -39,10 +39,16 @@ const sucursales = [
   ["Guadalajara", "523334855963"],
 ];
 
+function pieDeFoto({ lugar, titulo, autor, fuente, licencia }) {
+  return `<figcaption><strong>${esc(lugar)}</strong>
+            <span class="nota"><a href="${enlace(fuente)}">${esc(titulo)} · ${esc(autor)}</a> · <a href="${enlace(licencia)}">Licencia</a> · Versión WebP</span>
+          </figcaption>`;
+}
+
 async function galeriaDeDestino(galeria, carpeta, path) {
   if (!galeria.length) throw new Error(`Galería vacía: ${path}`);
   const figuras = await Promise.all(galeria.map(async foto => {
-    const { archivo, lugar, titulo, autor, licencia, fuente, ancho, alto } = foto;
+    const { archivo, lugar, autor, ancho, alto } = foto;
     if (!/^(?:portada|galeria-[1-9]\d*)\.webp$/.test(archivo) || !lugar || !autor ||
         !Number.isInteger(ancho) || ancho < 1 || !Number.isInteger(alto) || alto < 1) {
       throw new Error(`Foto de galería inválida: ${path}`);
@@ -51,9 +57,7 @@ async function galeriaDeDestino(galeria, carpeta, path) {
     const src = `${path}imagenes/${archivo}`;
     return `        <figure class="galeria-foto">
           <a href="${src}" data-gallery-photo aria-label="Ampliar foto de ${esc(lugar)}"><img src="${src}" alt="${esc(lugar)}" width="${ancho}" height="${alto}" loading="lazy" decoding="async"></a>
-          <figcaption><strong>${esc(lugar)}</strong>
-            <span class="nota"><a href="${enlace(fuente)}">${esc(titulo)} · ${esc(autor)}</a> · <a href="${enlace(licencia)}">Licencia</a> · Versión WebP</span>
-          </figcaption>
+          ${pieDeFoto(foto)}
         </figure>`;
   }));
   return `    <section class="editorial-width editorial-band" id="galeria" aria-labelledby="galeria-titulo">
@@ -64,7 +68,7 @@ ${figuras.join("\n")}
     </section>`;
 }
 
-function cartaTour({ titulo, duracion, descripcion, lugar }, destino, path, galeria) {
+function cartaTour({ titulo, duracion, descripcion, lugar, foto: archivoFoto }, destino, path, galeria) {
   if (!titulo?.trim() || !descripcion?.trim() || !duracion?.trim()) {
     throw new Error(`Actividad incompleta en ${destino}: ${titulo}`);
   }
@@ -79,8 +83,13 @@ function cartaTour({ titulo, duracion, descripcion, lugar }, destino, path, gale
     const whatsapp = whatsappUrl(numero, mensaje);
     return `            <a class="tour-enlace" href="${enlace(whatsapp)}" target="_blank" rel="noopener noreferrer">WhatsApp ${nombre}</a>`;
   }).join("\n");
-  const foto = galeria.find(imagen => titulo.toLowerCase().includes(imagen.lugar.split(",")[0].toLowerCase()));
-  return `        <li class="tour-carta">${foto ? `\n          <img class="tour-cover" src="${path}imagenes/${foto.archivo}" alt="${esc(foto.lugar)}" width="${foto.ancho}" height="${foto.alto}" loading="lazy" decoding="async">` : ""}
+  const foto = galeria.find(imagen => imagen.archivo === archivoFoto);
+  if (!foto) throw new Error(`Falta la foto de la actividad en ${destino}: ${titulo}`);
+  return `        <li class="tour-carta">
+          <figure class="tour-media">
+            <img class="tour-cover" src="${path}imagenes/${foto.archivo}" alt="${esc(foto.lugar)}" width="${foto.ancho}" height="${foto.alto}" loading="lazy" decoding="async">
+            ${pieDeFoto(foto)}
+          </figure>
           <h3>${esc(titulo)}</h3>
           <p class="nota">Duración orientativa · ${esc(duracion)}</p>
           <p>${esc(descripcion)}</p>
