@@ -99,6 +99,7 @@ function cartaTour({ titulo, duracion, descripcion, lugar, foto: archivoFoto }, 
           <h3>${esc(titulo)}</h3>
           <p class="nota">Duración orientativa · ${esc(duracion)}</p>
           <p>${esc(descripcion)}</p>
+          <a class="tour-quote" data-quote-activity="${esc(titulo)}" href="#cotiza">Añadir a la cotización</a>
           <details class="tour-whatsapp">
             <summary class="button button-primary">Pedir por WhatsApp</summary>
             <div class="tour-sucursales">

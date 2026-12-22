@@ -112,6 +112,16 @@
         "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Neon Museum, Las Vegas",
+        "titulo": "Neon Museum - Boneyard Park",
+        "autor": "APK",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Neon_Museum_-_Boneyard_Park.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 665,
+        "alto": 920
       }
     ],
     "tours": [
@@ -149,7 +159,11 @@
         "titulo": "Escapada al desierto",
         "texto": "Reserva una salida completa o una mañana en Red Rock según tu interés. Confirma si el recorrido tiene miradores, caminata y tiempo suficiente para estar fuera del vehículo."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Propón el Strip para quien quiera caminar entre hoteles y el centro para quien prefiera Fremont Street. Reserva una mañana aparte si el grupo quiere salir al desierto.",
+      "confirmar": "Separa resort fee, depósito y traslados. Si incluyen un show, comprueba el teatro, el horario y la ubicación de los asientos."
+    }
   },
   {
     "slug": "cancun",
@@ -264,6 +278,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 500,
         "alto": 375
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Playa Delfines, Cancún",
+        "titulo": "Playa Delfines, Cancún - Panorama",
+        "autor": "Capmo",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Playa_Delfines,_Canc%C3%BAn_-_Panorama.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 361
       }
     ],
     "tours": [
@@ -301,7 +325,11 @@
         "titulo": "Arqueología al interior",
         "texto": "Dedica una jornada distinta a Chichén Itzá o Cobá. Al comparar salidas, pregunta cuánto tiempo se pasa dentro del sitio, en el cenote y en carretera."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara un resort en la Zona Hotelera con una base en el centro cuando el cliente quiera salir a comer o tomar el ferry. Separa la jornada de Isla Mujeres de una salida a la zona arqueológica.",
+      "confirmar": "Aclara régimen de comidas, edades de menores y terminal del ferry. La tarifa de traslado debe partir del hotel elegido."
+    }
   },
   {
     "slug": "rio-de-janeiro",
@@ -400,6 +428,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Paseo de Copacabana, Río de Janeiro",
+        "titulo": "Copacabana Beach Mosaic and Palm Trees",
+        "autor": "Donatas Dabravolskas",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Copacabana_Beach_Mosaic_and_Palm_Trees.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 747
       }
     ],
     "tours": [
@@ -437,7 +475,11 @@
         "titulo": "Bosque dentro de la ciudad",
         "texto": "Si visitas Tijuca, compara el trayecto panorámico con una salida que incluya caminata. Lleva claro cuánto tiempo dispones antes de sumar otra actividad."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara Copacabana e Ipanema según la playa, el entorno y los trayectos a los miradores. Deja margen para invertir Corcovado y una visita de barrio si baja la visibilidad.",
+      "confirmar": "Pide hotel y horario de llegada para estimar traslados. Confirma entradas y transporte de cada mirador antes de ofrecer un precio total."
+    }
   },
   {
     "slug": "punta-cana",
@@ -555,6 +597,16 @@
         "ancho": 600,
         "alto": 900,
         "soloRecomendacion": true
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Playa Macao, Punta Cana",
+        "titulo": "Punta Cana Just Safari - Macao Beach scenery",
+        "autor": "Punta Cana Just Safari",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Punta_Cana_Just_Safari_-_Macao_Beach_scenery.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -612,7 +664,11 @@
         "titulo": "Saona o Santo Domingo",
         "texto": "Dedica una jornada entera a la isla si prefieres navegación y playa. Si tu prioridad es el contexto histórico, elige la capital y deja la costa para otro día."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Empieza por elegir entre vacaciones de resort y un viaje con excursiones. Compara la playa del hotel, los servicios para la edad del grupo y el tiempo efectivo en Isla Saona.",
+      "confirmar": "Verifica si el hotel recibe menores, qué comidas cubre y qué traslados incluye. Para Saona, compara muelle, recogida y horas en la isla."
+    }
   },
   {
     "slug": "cuba",
@@ -707,6 +763,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Plaza de la Catedral, La Habana",
+        "titulo": "Plaza de la Catedral de San Cristobal de La Habana Cuba",
+        "autor": "Dinkum",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Catedral_de_San_Cristobal_de_La_Habana_Cuba.JPG",
+        "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -744,7 +810,11 @@
         "titulo": "Trinidad por separado",
         "texto": "Dedica una noche fuera de La Habana si prefieres recorrer las calles de Trinidad antes del movimiento del día. Organiza antes el regreso y guarda los datos del hospedaje sin conexión."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Cuadra primero las noches en La Habana. Si el cliente quiere playa o Viñales, define si prefiere una excursión larga o dormir fuera de la capital.",
+      "confirmar": "Antes de cotizar, confirma salidas disponibles, punto de llegada, traslados y qué pagos o cargos cubre el paquete."
+    }
   },
   {
     "slug": "colombia",
@@ -849,6 +919,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Calle Real de Salento, Quindío",
+        "titulo": "Callerealsalento",
+        "autor": "Sebasmrodriguez",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Callerealsalento.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -886,7 +966,11 @@
         "titulo": "Organiza por clima y distancia",
         "texto": "Lleva prendas distintas para Bogotá y la costa. Decide con antelación cómo empatarás aeropuertos, traslados y hospedajes, sobre todo si incluyes varias regiones."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Elige una base según el objetivo. Bogotá funciona para museos, Cartagena para costa y ciudad amurallada y Salento para rutas del Eje Cafetero.",
+      "confirmar": "Comprueba equipaje en cada vuelo interno y evita proponer dos ciudades cuando los traslados consumen la estancia."
+    }
   },
   {
     "slug": "medellin",
@@ -1001,6 +1085,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 540
+      },
+      {
+        "archivo": "galeria-8.webp",
+        "lugar": "Plaza Botero, Medellín",
+        "titulo": "Plaza Botero - Medellín",
+        "autor": "Yimicorrea",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Plaza_Botero_-_Medell%C3%ADn.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 749
       }
     ],
     "tours": [
@@ -1038,7 +1132,11 @@
         "titulo": "Piedra y embalse",
         "texto": "Guatapé funciona mejor como excursión de día. Averigua qué tiempo se pasa en el pueblo, el embarcadero y la Piedra antes de comparar recorridos."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Combina una visita urbana con una salida independiente al embalse de Guatapé. Para el hotel, valora si interesa estar cerca de restaurantes o de los puntos de encuentro.",
+      "confirmar": "Confirma si el recorrido de Guatapé incluye lancha y ascenso a la Piedra. Pregunta por escaleras y desniveles en Comuna 13."
+    }
   },
   {
     "slug": "nueva-york",
@@ -1147,6 +1245,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 800,
         "alto": 600
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "High Line, Nueva York",
+        "titulo": "High Line New York City",
+        "autor": "Steven Lek",
+        "fuente": "https://commons.wikimedia.org/wiki/File:High_Line_New_York_City.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 742
       }
     ],
     "tours": [
@@ -1184,7 +1292,11 @@
         "titulo": "Cultura o espectáculo",
         "texto": "Decide qué museo o función merece una entrada fijada. Organiza la cena y los paseos alrededor de esa actividad en vez de cruzar entre puntas de la ciudad."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Cotiza una base en Midtown si la prioridad son teatros o un hotel cerca de una estación útil para combinar varios barrios. Reúne visitas por zona para evitar traslados de ida y vuelta.",
+      "confirmar": "Distingue los cargos del hotel y el tamaño real de las camas. Comprueba qué aeropuerto corresponde a cada vuelo."
+    }
   },
   {
     "slug": "puerto-vallarta",
@@ -1289,6 +1401,16 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-9.webp",
+        "lugar": "Malecón de Puerto Vallarta",
+        "titulo": "Caballito de Puerto Vallarta",
+        "autor": "Tiffa Day",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Caballito_de_Puerto_Vallarta.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 718,
+        "alto": 920
       }
     ],
     "tours": [
@@ -1326,7 +1448,11 @@
         "titulo": "Senderos y mar",
         "texto": "Si eliges una caminata hacia Colomitos, confirma distancia y punto de encuentro. Deja una tarde más ligera en el centro después de la jornada activa."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara una estancia cerca del centro con una base de playa en la bahía. Para las calas del sur, decide entre una caminata costera y una salida por agua según el ritmo del grupo.",
+      "confirmar": "Define de qué muelle sale la embarcación, cómo se desembarca y qué está incluido en el traslado."
+    }
   },
   {
     "slug": "los-cabos",
@@ -1412,6 +1538,16 @@
         "ancho": 1120,
         "alto": 840,
         "soloRecomendacion": true
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Marina de Cabo San Lucas",
+        "titulo": "CaboSanLucasMarina01",
+        "autor": "Thelmadatter",
+        "fuente": "https://commons.wikimedia.org/wiki/File:CaboSanLucasMarina01.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 745
       }
     ],
     "tours": [
@@ -1449,7 +1585,11 @@
         "titulo": "Arte y cenas en San José",
         "texto": "Si el calendario del Art Walk encaja con tu viaje, deja ese bloque libre. Visitar galerías antes de cenar permite disfrutar las calles sin depender de un recorrido de día entero."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Usa Cabo San Lucas como base si el plan gira alrededor de la marina. Compara San José del Cabo y el corredor cuando se busquen galerías o descanso.",
+      "confirmar": "Verifica si la playa del hotel admite baño y qué punto usa la salida en barco. Separa el costo de marina cuando se cobre aparte."
+    }
   },
   {
     "slug": "ciudad-de-mexico",
@@ -1553,6 +1693,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Palacio de Bellas Artes, Ciudad de México",
+        "titulo": "Palacio de Bellas Artes (interior) - Ciudad de México",
+        "autor": "Juan Carlos Fonseca Mata",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Palacio_de_Bellas_Artes_(interior)_-_Ciudad_de_M%C3%A9xico.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 613,
+        "alto": 920
       }
     ],
     "tours": [
@@ -1590,7 +1740,11 @@
         "titulo": "Sur de la ciudad",
         "texto": "Planea Coyoacán como una jornada por sí misma. Si añades Xochimilco, guarda margen para el traslado y define de qué embarcadero sale tu actividad."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Agrupa el Centro Histórico, Chapultepec y Coyoacán en jornadas distintas. Elige hospedaje con una ruta sencilla hacia los planes que más interesan al grupo.",
+      "confirmar": "Antes de cerrar, revisa el aeropuerto y cómo llegar al hotel. Confirma horarios y requisitos de reserva de los recintos elegidos."
+    }
   },
   {
     "slug": "miami",
@@ -1684,6 +1838,16 @@
         "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "ancho": 960,
         "alto": 432
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Art déco en Ocean Drive, Miami Beach",
+        "titulo": "Ocean Drive - Art Deco buildings in Miami (5410502514)",
+        "autor": "Jorge Láscar from Australia",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Ocean_Drive_-_Art_Deco_buildings_in_Miami_(5410502514).jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 1120,
+        "alto": 744
       }
     ],
     "tours": [
@@ -1721,7 +1885,11 @@
         "titulo": "Everglades",
         "texto": "Deja medio día o más según el sector que visites. Pregunta qué paisaje se recorre y si la salida es observación desde tierra, tranvía o navegación."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara South Beach para playa y paseos a pie con una base del lado continental para recorridos urbanos. Deja Everglades como salida separada.",
+      "confirmar": "Aclara estacionamiento y cargos del hotel. Elige el punto de acceso a Everglades antes de calcular el traslado."
+    }
   },
   {
     "slug": "playa-del-carmen",
@@ -1835,6 +2003,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-8.webp",
+        "lugar": "Parque Fundadores, Playa del Carmen",
+        "titulo": "Serie de fotografías en Playa del Carmen 21",
+        "autor": "Adrián Cerón",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Serie_de_fotograf%C3%ADas_en_Playa_del_Carmen_21.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "tours": [
@@ -1872,7 +2050,11 @@
         "titulo": "Día fuera del corredor urbano",
         "texto": "Elige un cenote o una ruta arqueológica según el tiempo disponible. Tulum y Akumal se pueden combinar si confirmas accesos y no montas varias salidas distintas en un mismo día."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Una base céntrica permite salir a pie y cruzar a Cozumel, mientras que un hotel fuera del centro favorece una estancia de resort. Distribuye playa, cenotes y arqueología en días diferentes.",
+      "confirmar": "Confirma la terminal del ferry y si la actividad de la tarde incluye transporte de regreso al hotel."
+    }
   },
   {
     "slug": "europa",
@@ -1986,6 +2168,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-8.webp",
+        "lugar": "Grand-Place de Bruselas",
+        "titulo": "Grand Place, Brussels, Belgium",
+        "autor": "Theedi",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Grand_Place,_Brussels,_Belgium.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 710
       }
     ],
     "tours": [
@@ -2029,7 +2221,11 @@
         "titulo": "Tren frente a avión",
         "texto": "Comprueba el tiempo puerta a puerta, los cargos de equipaje y la reserva de asiento. A veces una estación céntrica resulta más útil que un vuelo corto."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Empieza por una ruta de dos bases conectadas y añade una tercera si hay noches suficientes. En las jornadas de tren, reserva margen entre el hotel y la estación.",
+      "confirmar": "Coteja el equipaje, cambios y reservas de asiento por tramo. Señala con claridad los traslados que el paquete todavía no incluye."
+    }
   },
   {
     "slug": "madrid",
@@ -2133,6 +2329,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Estanque del Retiro, Madrid",
+        "titulo": "EstanquedelParquedelRetiro-Madrid-0026",
+        "autor": "Ezarate",
+        "fuente": "https://commons.wikimedia.org/wiki/File:EstanquedelParquedelRetiro-Madrid-0026.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "tours": [
@@ -2170,7 +2376,11 @@
         "titulo": "Madrid Río o una escapada",
         "texto": "El paseo del Manzanares y Matadero funcionan en una tarde. Si quieres otra ciudad como Toledo o Segovia, reserva un día propio y confirma el retorno."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara Centro y Barrio de las Letras para recorridos a pie con una base cerca de Atocha si habrá trenes. Elige una visita con horario por cada bloque del día.",
+      "confirmar": "Revisa entradas para Prado y Palacio Real por separado. Para una excursión, confirma la estación y la hora real de regreso."
+    }
   },
   {
     "slug": "huatulco",
@@ -2264,6 +2474,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 538
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Playa La Entrega, Huatulco",
+        "titulo": "Playa La Entrega Huatulco",
+        "autor": "Grisiproo",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Playa_La_Entrega_Huatulco.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 630
       }
     ],
     "tours": [
@@ -2301,7 +2521,11 @@
         "titulo": "Una noche en La Crucecita",
         "texto": "Dedica una parte de la tarde a caminar la plaza y comer comida oaxaqueña. Evita programarla con reserva fija justo al volver de una salida marítima larga."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara una base de resort en la costa con hospedaje en La Crucecita para cenar fuera. Usa una jornada para bahías y otra para explorar el pueblo.",
+      "confirmar": "Pregunta desde qué bahía sale la lancha, cuánto tiempo dura el desembarque y si el equipo de snorkel se incluye."
+    }
   },
   {
     "slug": "merida",
@@ -2409,6 +2633,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 500,
         "alto": 667
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Paseo de Montejo, Mérida",
+        "titulo": "Paseo de montejo",
+        "autor": "Kikanona22",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Paseo_de_montejo.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -2446,7 +2680,11 @@
         "titulo": "Uxmal y la ruta Puuc",
         "texto": "Confirma la distancia y la entrada del sitio. Si añades una hacienda u otra parada arqueológica, revisa cuánto tiempo efectivo quedará en Uxmal."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Selecciona el centro si la prioridad son los mercados y plazas, o Paseo de Montejo para museos y arquitectura. Planea una excursión completa a Uxmal en lugar de sumarla a un día urbano.",
+      "confirmar": "Cotiza transporte según el punto de salida. Aclara entradas, guía y tiempo para almorzar durante la visita."
+    }
   },
   {
     "slug": "los-angeles",
@@ -2550,6 +2788,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Muelle de Santa Mónica, California",
+        "titulo": "Santa Monica Pier, Santa Monica, California (3125722688)",
+        "autor": "Ken Lund from Reno, Nevada, USA",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier,_Santa_Monica,_California_(3125722688).jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -2587,7 +2835,11 @@
         "titulo": "Santa Mónica y Venice",
         "texto": "Escoge un tramo de costa según cuánto quieras caminar o pedalear. Elige un punto para devolver la bicicleta antes de calcular cuándo regresará el grupo."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Separa la costa, Hollywood y el centro en días distintos. Escoge hospedaje cerca de la zona en la que el grupo pasará más tiempo, especialmente si viajará sin coche.",
+      "confirmar": "Compara el costo completo del estacionamiento o los traslados. Verifica el punto de recogida de cada tour."
+    }
   },
   {
     "slug": "costa-rica",
@@ -2671,6 +2923,16 @@
         "licencia": "https://creativecommons.org/licenses/by/3.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Catarata La Fortuna, Costa Rica",
+        "titulo": "La Fortuna Waterfall",
+        "autor": "Eric T Gunther",
+        "fuente": "https://commons.wikimedia.org/wiki/File:La_Fortuna_Waterfall.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 690,
+        "alto": 920
       }
     ],
     "tours": [
@@ -2708,7 +2970,11 @@
         "titulo": "Costa del Pacífico",
         "texto": "Si sumas Manuel Antonio, reserva una base cercana para disfrutar la costa sin hacer un traslado muy largo en ida y vuelta. Comprueba cómo se accede a los parques."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Combina La Fortuna con una segunda base únicamente si el viajero quiere dedicar noches al bosque nuboso o la playa. Considera el tiempo del camino al acomodar las escalas.",
+      "confirmar": "Confirma si el paquete de termales incluye alimentos, qué accesos cubre cada tour y si el traslado acepta equipaje."
+    }
   },
   {
     "slug": "mazatlan",
@@ -2802,6 +3068,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 638
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Teatro Ángela Peralta en la Plazuela Machado, Mazatlán",
+        "titulo": "Teatro angela peralta",
+        "autor": "Juanjosegzl",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Teatro_angela_peralta.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "tours": [
@@ -2839,7 +3115,11 @@
         "titulo": "Isla de la Piedra",
         "texto": "Compara cruce por tu cuenta y excursión según lo que se incluye. Pregunta el tiempo de estancia y en qué playa o punto de encuentro te dejarán."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Elige Centro Histórico para cenas y arquitectura, o Zona Dorada para descansar cerca de la playa. Deja Isla de la Piedra como recorrido distinto.",
+      "confirmar": "Comprueba desde dónde sale la embarcación y qué incluye. Si el hotel queda lejos de Olas Altas, cotiza también el regreso."
+    }
   },
   {
     "slug": "chicago",
@@ -2933,6 +3213,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Millennium Park de noche, Chicago",
+        "titulo": "Plaza by the Cloud Gate on a rainy night (52036717497)",
+        "autor": "Chris Rycroft from Cambridge, Massachusetts, United States",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Plaza_by_the_Cloud_Gate_on_a_rainy_night_(52036717497).jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 613,
+        "alto": 920
       }
     ],
     "tours": [
@@ -2970,7 +3260,11 @@
         "titulo": "Una tarde en Lincoln Park",
         "texto": "Combina el zoológico con los parques y una comida en el barrio. Si la temperatura baja con el viento del lago, cambia el orden entre interior y exterior."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Combina el centro y la ribera en un recorrido breve. Reserva otra jornada para museos o Lincoln Park según el tipo de viajero.",
+      "confirmar": "Confirma aeropuerto, ubicación del hotel y si el tour de arquitectura tiene un embarcadero compatible con el resto del día."
+    }
   },
   {
     "slug": "riviera-maya",
@@ -3074,6 +3368,16 @@
         "licencia": "https://creativecommons.org/licenses/by/4.0/",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Cenote en la Riviera Maya",
+        "titulo": "Aktun Chen nature park, Quintana Roo, Mexico 2022 - Cenote",
+        "autor": "martin_vmorris",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Aktun_Chen_nature_park,_Quintana_Roo,_Mexico_2022_-_Cenote.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "tours": [
@@ -3111,7 +3415,11 @@
         "titulo": "Reserva natural",
         "texto": "Aclara si la salida a Sian Ka’an recorre lagunas y canales o la costa de Punta Allen. Las dos modalidades requieren distintos horarios y puntos de partida."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Escoge un corredor de hospedaje según las visitas prioritarias: playa, arqueología o naturaleza. Evita juntar en una sola jornada paradas muy distantes.",
+      "confirmar": "Aclara si agua, equipo y entradas al cenote se pagan aparte. Para Sian Ka’an, confirma a qué sector se dirige la salida."
+    }
   },
   {
     "slug": "guadalajara",
@@ -3205,6 +3513,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Teatro Degollado, Guadalajara",
+        "titulo": "Teatro Degollado Guadalajara",
+        "autor": "Hector ruiz velasco",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Teatro_Degollado_Guadalajara.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -3242,7 +3560,11 @@
         "titulo": "Campos de agave y Tequila",
         "texto": "Decide si prefieres escuchar el proceso en una destilería o incluir el paisaje de agave. Mantén libre la hora del regreso si quieres recorrer el pueblo."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Haz una jornada en el centro y otra para Tlaquepaque o Tequila. Para una primera estancia, decide si estar cerca de restaurantes o de los puntos de salida es más importante.",
+      "confirmar": "Pregunta si el tour a Tequila incluye degustación, comida y tiempo en el pueblo. Pide edades si viajan menores."
+    }
   },
   {
     "slug": "puerto-escondido",
@@ -3326,6 +3648,16 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 960,
         "alto": 638
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Playa Carrizalillo, Puerto Escondido",
+        "titulo": "Playa Carrizalillo, Puerto Escondido",
+        "autor": "Axolotesonriente",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Playa_Carrizalillo,_Puerto_Escondido.jpg",
+        "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "ancho": 690,
+        "alto": 920
       }
     ],
     "tours": [
@@ -3363,7 +3695,11 @@
         "titulo": "Laguna de Manialtepec",
         "texto": "Distingue recorridos de aves, kayak y bioluminiscencia. Pregunta por las condiciones de observación y no des por garantizado un fenómeno natural."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Selecciona playa según lo que quiera hacer el viajero: surf, descanso o caminata. Si el plan incluye Manialtepec, reserva el resto del día según el horario de salida.",
+      "confirmar": "Aclara acceso por escaleras cuando aplique y condiciones del mar con el operador. En la laguna, confirma horario y condiciones de observación."
+    }
   },
   {
     "slug": "puebla",
@@ -3457,6 +3793,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 900,
         "alto": 900
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Biblioteca Palafoxiana, Puebla",
+        "titulo": "Biblioteca Palafoxiana",
+        "autor": "El Ágora",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Biblioteca_Palafoxiana.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -3494,7 +3840,11 @@
         "titulo": "Oficios y sabores",
         "texto": "Deja una franja para la talavera o para comer en el centro. Pregunta si el taller muestra el proceso o es sólo una parada de compras."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Cotiza una base caminable en el centro para mercados, catedral y museos. Haz de Cholula un bloque independiente si se quiere recorrer tanto el sitio arqueológico como su plaza.",
+      "confirmar": "Verifica horarios de museo y alcance del recorrido a Cholula. Si hay taller de talavera, consulta qué actividad incluye."
+    }
   },
   {
     "slug": "monterrey",
@@ -3598,6 +3948,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Parque Fundidora, Monterrey",
+        "titulo": "Hornos en Parque Fundidora",
+        "autor": "Pequeño mar",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Hornos_en_Parque_Fundidora.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -3635,7 +3995,11 @@
         "titulo": "Para salir a la montaña",
         "texto": "Distingue una parada en miradores de una caminata guiada. Confirma el acceso a Chipinque o La Huasteca, el tiempo de conducción y el regreso."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara Centro y Fundidora si predomina el plan urbano. Para una salida a la montaña, reserva media jornada y elige el recorrido según el nivel de esfuerzo.",
+      "confirmar": "Aclara punto de recogida y acceso al parque. Si el viajero tiene horarios de trabajo, acota recorridos y traslados antes de sugerirlos."
+    }
   },
   {
     "slug": "cozumel",
@@ -3730,6 +4094,16 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 500,
         "alto": 627
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Costa de Palancar, Cozumel",
+        "titulo": "Playa Palancab. Cozumel - panoramio (1)",
+        "autor": "Николай Максимович",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Playa_Palancab._Cozumel_-_panoramio_(1).jpg",
+        "licencia": "https://creativecommons.org/licenses/by/3.0",
+        "ancho": 920,
+        "alto": 920
       }
     ],
     "tours": [
@@ -3767,7 +4141,11 @@
         "titulo": "Arrecifes y snorkel",
         "texto": "Selecciona una embarcación según el equipo y el tiempo que pasará el grupo en el agua. Comprueba el regreso al muelle antes de reservar otro servicio."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Elige entre dormir en la isla para facilitar salidas tempranas o visitarla desde Playa del Carmen. Si se prioriza snorkel, una base próxima al embarque reduce traslados.",
+      "confirmar": "Verifica terminal y horarios si se toma ferry. Pregunta al operador qué arrecife visita y si equipo y cargos están incluidos."
+    }
   },
   {
     "slug": "republica-dominicana",
@@ -3861,6 +4239,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Bahía de Samaná, República Dominicana",
+        "titulo": "DOM Santa Bárbara de Samaná, Bahía de Samaná 0018",
+        "autor": "-wuppertaler",
+        "fuente": "https://commons.wikimedia.org/wiki/File:DOM_Santa_B%C3%A1rbara_de_Saman%C3%A1,_Bah%C3%ADa_de_Saman%C3%A1_0018.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -3898,7 +4286,11 @@
         "titulo": "Traslados entre regiones",
         "texto": "No agrupes Santo Domingo, Samaná y Punta Cana como excursiones cortas desde un mismo hotel sin comparar tiempos. Escoge menos paradas cuando tengas pocos días."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Define si la prioridad es el resort, la historia o los paisajes de la península. Organiza la estancia alrededor de una base y añade una segunda sólo si sobra tiempo.",
+      "confirmar": "Pide aeropuerto y horarios antes de calcular el traslado. Para Los Haitises, confirma ruta, muelle y paradas."
+    }
   },
   {
     "slug": "tokio",
@@ -3992,6 +4384,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Cruce de Shibuya, Tokio",
+        "titulo": "Shibuya Crossing in Tokyo",
+        "autor": "Christophe95",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_in_Tokyo.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -4029,7 +4431,11 @@
         "titulo": "Día exterior flexible",
         "texto": "Si eliges una salida hacia Fuji o Nikko, consulta el tiempo de trayecto y qué paradas se visitan. Deja una tarde de barrio como alternativa si el paisaje no se ve bien."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara Shinjuku o Shibuya con una base cerca de Ueno según los barrios que se visitarán. Aprovecha los corredores de tren para agrupar el itinerario.",
+      "confirmar": "Confirma si el vuelo llega a Haneda o Narita. Comprueba la red de tren que cubre cada pase antes de proponerlo."
+    }
   },
   {
     "slug": "argentina",
@@ -4137,6 +4543,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 960,
         "alto": 716
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Glaciar Perito Moreno, Argentina",
+        "titulo": "Glaciar Perito Moreno Argentina",
+        "autor": "Accuratelibrarian",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Glaciar_Perito_Moreno_Argentina.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 517
       }
     ],
     "tours": [
@@ -4174,7 +4590,11 @@
         "titulo": "Lagos en Bariloche",
         "texto": "Organiza una mañana de miradores y otra franja cerca del lago. Si sumas Circuito Chico a una visita larga, decide primero cuánto tiempo quieres dedicar a caminar."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Separa la parte urbana de Buenos Aires de la región principal que el grupo quiera visitar. Añade una tercera base sólo después de considerar los vuelos internos.",
+      "confirmar": "Confirma si los vuelos de escala usan Aeroparque o Ezeiza. Presupuesta el equipaje y los traslados para cada tramo."
+    }
   },
   {
     "slug": "brasil",
@@ -4278,6 +4698,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 500,
         "alto": 667
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Calles del Pelourinho, Salvador de Bahía",
+        "titulo": "PelourinhoSalv",
+        "autor": "Bruno Leonardo Alves Chalegre",
+        "fuente": "https://commons.wikimedia.org/wiki/File:PelourinhoSalv.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 630
       }
     ],
     "tours": [
@@ -4315,7 +4745,11 @@
         "titulo": "Salvador y otras regiones",
         "texto": "En Salvador, organiza Pelourinho y Barra como bloques con tiempos propios. Si vas desde Río o Foz, calcula el desplazamiento al aeropuerto como parte de la ruta."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara una ruta centrada en Río con un viaje que combine Salvador o Foz do Iguaçu. Dedica margen suficiente a los cambios de hotel y vuelos domésticos.",
+      "confirmar": "Para las cataratas, indica qué lado se visita. Antes de cotizar, confirma qué traslados incluye el paquete entre aeropuerto y hotel."
+    }
   },
   {
     "slug": "roma",
@@ -4419,6 +4853,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
         "ancho": 250,
         "alto": 333
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Piazza Navona, Roma",
+        "titulo": "Rome - Piazza Navona",
+        "autor": "Roger Wollstadt",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Rome_-_Piazza_Navona.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 1120,
+        "alto": 745
       }
     ],
     "tours": [
@@ -4456,7 +4900,11 @@
         "titulo": "Vía Apia al aire libre",
         "texto": "Compara caminar un tramo con hacer una ruta en bicicleta. Revisa qué recintos quedan dentro del recorrido y reserva sus entradas si quieres visitarlos."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Escoge una base caminable cerca de las plazas o una con conexión a Termini según el trayecto. Separa Coliseo y Vaticano si quieren visitar ambos con calma.",
+      "confirmar": "Comprueba la entrada concreta y la hora de acceso a cada recinto. Define desde qué aeropuerto o estación se calcula el traslado."
+    }
   },
   {
     "slug": "san-antonio",
@@ -4550,6 +4998,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Distrito Pearl, San Antonio",
+        "titulo": "PearlBreweryCurrent25",
+        "autor": "Brownings",
+        "fuente": "https://commons.wikimedia.org/wiki/File:PearlBreweryCurrent25.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -4587,7 +5045,11 @@
         "titulo": "Misiones al sur",
         "texto": "Empieza en San José y define cuánto tiempo dedicarás a las otras misiones. Revisa el transporte entre recintos antes de sumar todos a una visita corta."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara River Walk y el distrito Pearl según el tipo de paseo. Reserva otro bloque para las misiones y elige cuántas visitar según el calor y movilidad del grupo.",
+      "confirmar": "Revisa estacionamiento si llevarán auto y si la salida por el río incluye guía. Aclara desde qué embarcadero se realiza el paseo."
+    }
   },
   {
     "slug": "toronto",
@@ -4681,6 +5143,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 219,
         "alto": 900
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "St. Lawrence Market, Toronto",
+        "titulo": "St. Lawrence Market, City Centre",
+        "autor": "Pkvan",
+        "fuente": "https://commons.wikimedia.org/wiki/File:St._Lawrence_Market,_City_Centre.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "tours": [
@@ -4718,7 +5190,11 @@
         "titulo": "Kensington o Niágara",
         "texto": "Deja Kensington para una tarde gastronómica y reserva Niágara como día propio. Decide si allá quieres caminar por los miradores o añadir tiempo para navegar."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Una base en el centro reúne mercado, costa y museos. Para Niágara, reserva el día aparte y compara tiempo libre con recorridos organizados.",
+      "confirmar": "Comprueba el transporte desde el aeropuerto. Para las islas, calcula lo que el viajero desea recorrer una vez desembarque."
+    }
   },
   {
     "slug": "canada",
@@ -4802,6 +5278,16 @@
         "ancho": 506,
         "alto": 900,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Lago Moraine, Parque Nacional Banff",
+        "titulo": "MoraineLake",
+        "autor": "HansWobbe",
+        "fuente": "https://commons.wikimedia.org/wiki/File:MoraineLake.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 780
       }
     ],
     "tours": [
@@ -4839,7 +5325,11 @@
         "titulo": "Una parte al aire libre",
         "texto": "Conserva un bloque flexible si visitas parques con clima variable. Incluye una ciudad o un recorrido corto para los días en que no convenga salir a la montaña."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Decide entre ciudad, Rocosas o una combinación con tiempo suficiente. Si el paquete incluye Banff, elige la base según las salidas que interesan y no sólo por distancia en el mapa.",
+      "confirmar": "Confirma cómo se reservan los accesos a los lagos en las fechas del cliente. Incluye coche o traslados explícitamente."
+    }
   },
   {
     "slug": "tijuana",
@@ -4953,6 +5443,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
         "ancho": 960,
         "alto": 768
+      },
+      {
+        "archivo": "galeria-9.webp",
+        "lugar": "Centro Cultural Tijuana",
+        "titulo": "Centro Cultural Tijuana 05",
+        "autor": "WendyAvilesR",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Centro_Cultural_Tijuana_05.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 690,
+        "alto": 920
       }
     ],
     "tours": [
@@ -4990,7 +5490,11 @@
         "titulo": "Pacífico y salida regional",
         "texto": "Dedica otra tarde a Playas o un día al Valle de Guadalupe si te interesa el vino. Verifica el transporte de retorno antes de salir del centro."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Usa Zona Río para CECUT y salidas urbanas, o el centro si la prioridad es recorrer mercados y Avenida Revolución. Para Valle de Guadalupe, reserva el día completo.",
+      "confirmar": "Comprueba el punto de llegada y los cruces previstos. En el valle, confirma cuántas visitas y degustaciones incluye la tarifa."
+    }
   },
   {
     "slug": "nuevo-vallarta",
@@ -5094,6 +5598,16 @@
         "licencia": "https://creativecommons.org/licenses/by/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Playa de Bucerías, Nayarit",
+        "titulo": "Costera de Playa Bucerias - panoramio",
+        "autor": "Wiper México",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Costera_de_Playa_Bucerias_-_panoramio.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 841
       }
     ],
     "tours": [
@@ -5131,7 +5645,11 @@
         "titulo": "Pueblos y mar",
         "texto": "Sayulita, San Pancho y los paseos por bahía suelen requerir bloques distintos. Pregunta si se recoge cerca de Nuevo Nayarit o debes trasladarte al muelle anunciado."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Una base en Nuevo Vallarta favorece el tiempo de playa. Si el viajero quiere Bucerías y Sayulita, distribuye esas visitas para que no se concentren en una sola jornada.",
+      "confirmar": "Aclara modalidad del hotel y transporte a la marina. Confirma si la salida cubre las islas o únicamente navega por la bahía."
+    }
   },
   {
     "slug": "punta-mita",
@@ -5235,6 +5753,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-8.webp",
+        "lugar": "Costa de Punta Mita, Nayarit",
+        "titulo": "Punta de Mita - panoramio",
+        "autor": "Wiper México",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Punta_de_Mita_-_panoramio.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 841
       }
     ],
     "tours": [
@@ -5272,7 +5800,11 @@
         "titulo": "Pueblos de la Riviera Nayarit",
         "texto": "Escoge Sayulita o San Pancho como visita aparte si tienes un día libre. Organiza cómo regresar a Punta Mita sin depender de un transporte improvisado al final."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara una estancia de playa con una salida en barco y otra a algún poblado cercano. Aclara si el viajero busca calma o quiere más variedad de lugares para comer.",
+      "confirmar": "Verifica accesos y recorrido de Marietas antes de presentar inclusiones. Separa el precio de los traslados terrestres."
+    }
   },
   {
     "slug": "veracruz",
@@ -5376,6 +5908,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 500,
         "alto": 667
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Zócalo de Veracruz",
+        "titulo": "Catedral de Veracruz",
+        "autor": "Alien8dave",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Catedral_de_Veracruz.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "tours": [
@@ -5413,7 +5955,11 @@
         "titulo": "Boca del Río en otro bloque",
         "texto": "Dedica la tarde al paseo y la comida en torno a la costa. Separa este trayecto de una visita al puerto si quieres evitar cruzar varias veces la ciudad."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara la ciudad de Veracruz para paseos históricos y cafés con Boca del Río para una estancia cerca de playa y restaurantes. Separa la fortaleza del plan de playa.",
+      "confirmar": "Confirma el traslado a San Juan de Ulúa, el horario de acceso y si se incluye guía. Pregunta qué ritmo desea el grupo."
+    }
   },
   {
     "slug": "tulum",
@@ -5531,6 +6077,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
         "ancho": 960,
         "alto": 707
+      },
+      {
+        "archivo": "galeria-9.webp",
+        "lugar": "Ruinas mayas de Tulum",
+        "titulo": "Tulum - Mayan Ruin",
+        "autor": "Thank You (23 Millions+) views",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Tulum_-_Mayan_Ruin.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 1120,
+        "alto": 609
       }
     ],
     "tours": [
@@ -5568,7 +6124,11 @@
         "titulo": "Sian Ka’an según el recorrido",
         "texto": "Compara Muyil con Punta Allen por paisajes y tiempo de traslado. Deja un día propio si quieres llegar a la costa y conocer la reserva sin depender de otro horario."
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara pueblo y zona de playa según el tipo de estancia. Dedica por separado tiempo a la arqueología, los cenotes y un recorrido por Sian Ka’an.",
+      "confirmar": "Identifica el acceso y el punto de recogida de cada visita. Para Sian Ka’an, diferencia canales y lagunas de una salida hacia la costa."
+    }
   },
   {
     "slug": "cartagena",
@@ -5665,6 +6225,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
         "ancho": 960,
         "alto": 636
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Iglesia de la Santísima Trinidad, Getsemaní",
+        "titulo": "Iglesia de la Santísima Trinidad, Cartagena 01",
+        "autor": "Bernard Gagnon",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Sant%C3%ADsima_Trinidad,_Cartagena_01.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "itinerario": [
@@ -5703,7 +6273,11 @@
         "lugar": "Cartagena",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara la ciudad amurallada y Getsemaní para caminatas y comida, o Bocagrande si el viajero prefiere un hotel de playa. Deja Rosario para una jornada independiente.",
+      "confirmar": "Pide muelle, horario y tiempo de navegación antes de sumar el traslado. Confirma a qué isla se llega y qué incluye la salida."
+    }
   },
   {
     "slug": "buenos-aires",
@@ -5810,6 +6384,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Caminito, barrio de La Boca",
+        "titulo": "Caminito, La Boca",
+        "autor": "Nascigl",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Caminito,_La_Boca.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 690,
+        "alto": 920
       }
     ],
     "itinerario": [
@@ -5848,7 +6432,11 @@
         "lugar": "Buenos Aires",
         "foto": "galeria-3.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara Centro, Recoleta o Palermo según el interés en museos, plazas o restaurantes. Si sumas Tigre, reserva otro día y deja el espectáculo para una noche distinta.",
+      "confirmar": "Confirma aeropuerto y traslados según la hora. Si el viajero pide tango, precisa si quiere cena, espectáculo o una milonga."
+    }
   },
   {
     "slug": "kioto",
@@ -5945,6 +6533,16 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Torii del santuario Fushimi Inari, Kioto",
+        "titulo": "Fushimi-Inari Torii",
+        "autor": "Takipoint123",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Fushimi-Inari_Torii.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 693,
+        "alto": 920
       }
     ],
     "itinerario": [
@@ -5983,7 +6581,11 @@
         "lugar": "Kioto",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara la estación para traslados interurbanos con Gion o el centro para recorrer barrios. Organiza templos por zonas y evita atravesar la ciudad varias veces.",
+      "confirmar": "Confirma desde dónde llega el viajero y cómo hará el traslado al hotel. Reserva aparte los recintos con horario o cupo."
+    }
   },
   {
     "slug": "ixtapa-zihuatanejo",
@@ -6070,6 +6672,16 @@
         "ancho": 505,
         "alto": 900,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Playa La Ropa, Zihuatanejo",
+        "titulo": "Playa La Ropa Zihuatanejo",
+        "autor": "Jessicatena",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Playa_La_Ropa_Zihuatanejo.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -6108,7 +6720,11 @@
         "lugar": "Ixtapa - Zihuatanejo",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Elige Ixtapa para un hotel de playa o Zihuatanejo para restaurantes frente a la bahía. Haz que la visita a Isla Ixtapa tenga su propio bloque.",
+      "confirmar": "Consulta el muelle y transporte de regreso. Si van menores, aclara condiciones de baño y acceso a la playa elegida."
+    }
   },
   {
     "slug": "houston",
@@ -6205,6 +6821,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Distrito de museos de Houston",
+        "titulo": "MFA houston",
+        "autor": "Hequals2henry",
+        "fuente": "https://commons.wikimedia.org/wiki/File:MFA_houston.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 733
       }
     ],
     "itinerario": [
@@ -6243,7 +6869,11 @@
         "lugar": "Houston",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara una base en Downtown con otra cerca del distrito de museos. Reserva una jornada distinta para Space Center Houston para que el trayecto tenga sentido.",
+      "confirmar": "Confirma si el viajero tendrá coche, qué estacionamiento se requiere y qué actividades del Space Center necesitan reserva."
+    }
   },
   {
     "slug": "queretaro",
@@ -6330,6 +6960,16 @@
         "ancho": 675,
         "alto": 900,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Templo de Santa Rosa de Viterbo, Querétaro",
+        "titulo": "Templo de Santa Rosa de Viterbo, Vista Exterior",
+        "autor": "Correogenerico",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Templo_de_Santa_Rosa_de_Viterbo,_Vista_Exterior.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -6368,7 +7008,11 @@
         "lugar": "Querétaro",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara centro histórico para caminatas con una salida de día completo a Bernal o algún viñedo. Deja tiempo para el acueducto y el barrio de La Cruz.",
+      "confirmar": "Revisa si el grupo quiere degustación o recorrido guiado. Confirma tiempos desde el hotel y el último traslado del día."
+    }
   },
   {
     "slug": "oaxaca",
@@ -6465,6 +7109,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Mercado 20 de Noviembre, Oaxaca",
+        "titulo": "Mercado a 20 Noviembre, Oaxaca",
+        "autor": "Dan Nevill",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Mercado_a_20_Noviembre,_Oaxaca.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 1120,
+        "alto": 651
       }
     ],
     "itinerario": [
@@ -6503,7 +7157,11 @@
         "lugar": "Oaxaca",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Cotiza hospedaje céntrico para caminar a mercados y Santo Domingo. Distribuye Monte Albán y los talleres de los valles en días distintos si el grupo quiere visitar ambos con calma.",
+      "confirmar": "Pregunta si le interesan textiles, barro o cocina. Ajusta las paradas y confirma horario del taller antes de vender la salida."
+    }
   },
   {
     "slug": "orlando",
@@ -6590,6 +7248,16 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Lago Eola y el centro de Orlando",
+        "titulo": "Lake Eola and Orlando Skyline seen in 2024",
+        "autor": "JER3L1337",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Lake_Eola_and_Orlando_Skyline_seen_in_2024.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "itinerario": [
@@ -6628,7 +7296,11 @@
         "lugar": "Orlando",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Selecciona el hotel según los parques principales y reserva tiempo libre para Downtown o Winter Park. Aclara antes si quieren cambiar de parque durante el día.",
+      "confirmar": "Separa entradas y traslados del costo de hospedaje. Confirma qué incluye el pase y cuánto tiempo estará abierto cada recinto."
+    }
   },
   {
     "slug": "san-francisco",
@@ -6725,6 +7397,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 638
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Grant Avenue, Chinatown de San Francisco",
+        "titulo": "Chinatown, Grant Avenue",
+        "autor": "Christoph Radtke",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Chinatown,_Grant_Avenue.JPG",
+        "licencia": "https://creativecommons.org/licenses/by/3.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -6763,7 +7445,11 @@
         "lugar": "San Francisco",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara una base en el centro con una cerca del waterfront según la combinación de barrios, Alcatraz y Golden Gate. Programa el ferry por separado.",
+      "confirmar": "Confirma fecha, hora y muelle de Alcatraz. Ten en cuenta las pendientes al organizar un itinerario a pie."
+    }
   },
   {
     "slug": "san-diego",
@@ -6860,6 +7546,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Portaaviones USS Midway, San Diego",
+        "titulo": "USSMidwayByPhilKonstantin",
+        "autor": "Philkon Phil Konstantin",
+        "fuente": "https://commons.wikimedia.org/wiki/File:USSMidwayByPhilKonstantin.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 599,
+        "alto": 920
       }
     ],
     "itinerario": [
@@ -6898,7 +7594,11 @@
         "lugar": "San Diego",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara hospedaje frente a la bahía con una base cerca de La Jolla. Dedica una jornada a Balboa Park y otra al Embarcadero o la costa.",
+      "confirmar": "Pregunta qué museos quieren visitar y si el grupo tendrá coche. Indica si las entradas y el estacionamiento se cotizan aparte."
+    }
   },
   {
     "slug": "osaka",
@@ -6985,6 +7685,16 @@
         "ancho": 500,
         "alto": 750,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Mercado Kuromon, Osaka",
+        "titulo": "KUROMON MARKET OSAKA (54676620980)",
+        "autor": "ERIC  SALARD",
+        "fuente": "https://commons.wikimedia.org/wiki/File:KUROMON_MARKET_OSAKA_(54676620980).jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 690,
+        "alto": 920
       }
     ],
     "itinerario": [
@@ -7023,7 +7733,11 @@
         "lugar": "Osaka",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara Namba para cenas y paseos nocturnos con Umeda para conexiones de tren. Divide el castillo, el mercado y las calles de Dōtonbori según intereses.",
+      "confirmar": "Pide terminal de llegada y fecha de un posible viaje a Kioto. Comprueba si el tren está incluido en el plan."
+    }
   },
   {
     "slug": "san-miguel-de-allende",
@@ -7120,6 +7834,16 @@
         "ancho": 960,
         "alto": 643,
         "archivo": "galeria-3.webp"
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Parque Juárez, San Miguel de Allende",
+        "titulo": "Parque Juarez SMA",
+        "autor": "StellarD",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Parque_Juarez_SMA.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 747
       }
     ],
     "itinerario": [
@@ -7158,7 +7882,11 @@
         "lugar": "San Miguel de Allende",
         "foto": "galeria-3.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Una base en el centro facilita las plazas y la sobremesa. Si habrá visitas de arte o Atotonilco, organiza los traslados en bloques separados.",
+      "confirmar": "Consulta el acceso vial del hotel y las pendientes de la ruta. Revisa si hay visita a talleres o únicamente recorrido a pie."
+    }
   },
   {
     "slug": "peru",
@@ -7255,6 +7983,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Puente de los Suspiros, Barranco, Lima",
+        "titulo": "Puente de los Suspiros",
+        "autor": "Manuel González Olaechea y Franco",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Puente_de_los_Suspiros.JPG",
+        "licencia": "https://creativecommons.org/licenses/by/3.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -7293,7 +8031,11 @@
         "lugar": "Perú",
         "foto": "portada.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Separa Lima del circuito de Cusco. Decide dónde conviene hacer base para visitar el Valle Sagrado y deja margen al llegar a zonas elevadas.",
+      "confirmar": "Alinea tren, entrada y transporte en las mismas fechas antes de cerrar Machu Picchu. Pregunta por el equipaje permitido en cada tramo."
+    }
   },
   {
     "slug": "santo-domingo",
@@ -7390,6 +8132,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 500,
         "alto": 669
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Plaza de España, Santo Domingo",
+        "titulo": "Plaza España CCSD RD 02 2017 1991",
+        "autor": "Mariordo (Mario Roberto Durán Ortiz)",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Plaza_Espa%C3%B1a_CCSD_RD_02_2017_1991.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "itinerario": [
@@ -7428,7 +8180,11 @@
         "lugar": "Santo Domingo",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Quédate cerca de la Zona Colonial si la prioridad es caminar por el casco histórico. Para Los Tres Ojos o una visita de costa, reserva un bloque distinto.",
+      "confirmar": "Confirma aeropuerto, horarios y si hacen falta traslados privados. Considera las escaleras de Los Tres Ojos al definir el recorrido."
+    }
   },
   {
     "slug": "panama",
@@ -7525,6 +8281,16 @@
         "ancho": 960,
         "alto": 640,
         "archivo": "galeria-3.webp"
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Biomuseo, Ciudad de Panamá",
+        "titulo": "Biomuseo panama",
+        "autor": "Editorpana",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Biomuseo_panama.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 562
       }
     ],
     "itinerario": [
@@ -7563,7 +8329,11 @@
         "lugar": "Panamá",
         "foto": "galeria-3.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Combina Casco Antiguo con el paseo de la bahía. Da al Canal y a Gamboa un bloque propio, según qué parte del viaje quiere priorizar el grupo.",
+      "confirmar": "Revisa qué esclusa se visita y qué entrada incluye el tour. Pide hora de llegada antes de añadir un recorrido ese día."
+    }
   },
   {
     "slug": "paris",
@@ -7660,6 +8430,16 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Museo de Orsay, París",
+        "titulo": "Musée Orsay façade ouest Paris 1",
+        "autor": "Chabe01",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Orsay_fa%C3%A7ade_ouest_Paris_1.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 515
       }
     ],
     "itinerario": [
@@ -7698,7 +8478,11 @@
         "lugar": "París",
         "foto": "portada.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara una base cerca del Sena con otra junto a una buena conexión de metro. Distribuye el Louvre, Orsay y la Torre Eiffel según la disponibilidad y los intereses.",
+      "confirmar": "Confirma entradas con horario por separado y qué aeropuerto o estación corresponde a cada tramo. Deja margen para llegar a cada recinto."
+    }
   },
   {
     "slug": "toluca",
@@ -7785,6 +8569,16 @@
         "ancho": 960,
         "alto": 638,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Portales de Toluca",
+        "titulo": "Portales de toluca",
+        "autor": "BISM131",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Portales_de_toluca.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 458,
+        "alto": 920
       }
     ],
     "itinerario": [
@@ -7823,7 +8617,11 @@
         "lugar": "Toluca",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Agrupa Cosmovitral y centro el mismo día. Si el grupo se interesa por artesanías o montaña, organiza Metepec y el Nevado como recorridos con ritmos distintos.",
+      "confirmar": "Verifica condiciones y acceso al Nevado antes de ofrecerlo. Pide talla del grupo y expectativas de caminata."
+    }
   },
   {
     "slug": "santiago-de-chile",
@@ -7910,6 +8708,16 @@
         "ancho": 675,
         "alto": 900,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Fuente de Neptuno, cerro Santa Lucía, Santiago",
+        "titulo": "Fuente Neptuno en la Terraza del Cerro Santa Lucía",
+        "autor": "Rjcastillo",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Fuente_Neptuno_en_la_Terraza_del_Cerro_Santa_Luc%C3%ADa.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "itinerario": [
@@ -7948,7 +8756,11 @@
         "lugar": "Santiago de Chile",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara Centro, Providencia o Las Condes según los paseos y el transporte que usará el viajero. Separa un viñedo o el Cajón del Maipo del recorrido urbano.",
+      "confirmar": "Confirma recogida y qué incluye la visita de campo. Ajusta el horario si el grupo también quiere subir a un cerro de la ciudad."
+    }
   },
   {
     "slug": "acapulco",
@@ -8035,6 +8847,16 @@
         "ancho": 960,
         "alto": 643,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Fuerte de San Diego, Acapulco",
+        "titulo": "Acapulco - Fuerte de San Diego",
+        "autor": "Mitrush",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Acapulco_-_Fuerte_de_San_Diego.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -8073,7 +8895,11 @@
         "lugar": "Acapulco",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara el tramo de la Costera con una estancia centrada en Puerto Marqués. Organiza La Quebrada y el centro en un bloque con tiempo para volver.",
+      "confirmar": "Verifica el horario del espectáculo y cómo llegar desde el hotel. Confirma acceso y servicios en la playa que interese al grupo."
+    }
   },
   {
     "slug": "maranello",
@@ -8160,6 +8986,16 @@
         "ancho": 500,
         "alto": 750,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Museo Ferrari, Maranello",
+        "titulo": "FerrariMaranelloWestEntry1",
+        "autor": "SurfAst",
+        "fuente": "https://commons.wikimedia.org/wiki/File:FerrariMaranelloWestEntry1.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 560
       }
     ],
     "itinerario": [
@@ -8198,7 +9034,11 @@
         "lugar": "Maranello",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Distingue Museo Ferrari en Maranello del museo en Módena. Propón tiempo para cocina o balsámico si el grupo quiere añadir una experiencia distinta al automóvil.",
+      "confirmar": "Calcula el traslado entre ciudades y confirma qué entradas cubren los museos. Consulta duración y punto de salida de las degustaciones."
+    }
   },
   {
     "slug": "china",
@@ -8295,6 +9135,16 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 960,
         "alto": 721
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Templo del Cielo, Pekín",
+        "titulo": "Temple-of-heaven",
+        "autor": "Khushwant8693",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Temple-of-heaven.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -8333,7 +9183,11 @@
         "lugar": "China",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Organiza Pekín y Shanghái como bases separadas. Si la prioridad es la Gran Muralla, evita juntar ese traslado con los principales recintos del centro.",
+      "confirmar": "Verifica rutas entre ciudades, acceso a los recintos y si cada traslado incluye al grupo completo y su equipaje."
+    }
   },
   {
     "slug": "costa-mujeres",
@@ -8430,6 +9284,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Playa Norte, Isla Mujeres, frente a la costa de Cancún",
+        "titulo": "Playa Norte on Isla Mujeres, Mexico (41791715860)",
+        "autor": "dronepicr",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Playa_Norte_on_Isla_Mujeres,_Mexico_(41791715860).jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 1120,
+        "alto": 839
       }
     ],
     "itinerario": [
@@ -8468,7 +9332,11 @@
         "lugar": "Costa Mujeres",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Elige el resort según el tiempo que los viajeros desean pasar dentro. Si harán salidas, reserva una jornada para Isla Mujeres o El Meco y Puerto Juárez.",
+      "confirmar": "Comprueba acceso a playa, régimen de todo incluido y terminal del ferry. Cuadra la recogida con el resort específico."
+    }
   },
   {
     "slug": "bolonia",
@@ -8565,6 +9433,16 @@
         "licencia": "https://creativecommons.org/licenses/by/3.0",
         "ancho": 960,
         "alto": 541
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Mercato di Mezzo, Bolonia",
+        "titulo": "Mercato di Mezzo Bologna",
+        "autor": "Saggittarius A",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Mercato_di_Mezzo_Bologna.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 690,
+        "alto": 920
       }
     ],
     "itinerario": [
@@ -8603,7 +9481,11 @@
         "lugar": "Bolonia",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Una base en el centro permite combinar plazas, pórticos y mercados. Haz de San Luca una salida breve o un paseo más largo según el ritmo del grupo.",
+      "confirmar": "Confirma si prefieren subir caminando o en transporte. Distingue los recorridos de comida de las entradas de museo."
+    }
   },
   {
     "slug": "florencia",
@@ -8700,6 +9582,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Ponte Vecchio, Florencia",
+        "titulo": "Ponte Vecchio Firenze",
+        "autor": "Markus Bernet",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_Firenze.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.5",
+        "ancho": 1120,
+        "alto": 677
       }
     ],
     "itinerario": [
@@ -8738,7 +9630,11 @@
         "lugar": "Florencia",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara Duomo y Oltrarno según qué orilla quieran recorrer más. Separa Uffizi y las plazas principales en bloques que permitan cruzar el Arno a pie.",
+      "confirmar": "Revisa disponibilidad de museos antes de fijar el hotel o un tren. Pide el horario aproximado de llegada si sólo tienen una tarde."
+    }
   },
   {
     "slug": "ginebra",
@@ -8825,6 +9721,16 @@
         "ancho": 960,
         "alto": 636,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Parc des Bastions, Ginebra",
+        "titulo": "Parc des Bastions @ Geneva (23881146632)",
+        "autor": "Guilhem Vellut from Annecy, France",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Parc_des_Bastions_%40_Geneva_(23881146632).jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "itinerario": [
@@ -8863,7 +9769,11 @@
         "lugar": "Ginebra",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Escoge base junto a la estación para conexiones interurbanas o junto al lago para pasear. Divide la ciudad vieja y el distrito internacional en dos bloques.",
+      "confirmar": "Confirma el acceso público de los sitios que quieran visitar. Aclara cómo se llega al hotel desde el aeropuerto."
+    }
   },
   {
     "slug": "grecia",
@@ -8960,6 +9870,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 638
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Barrio de Plaka, Atenas",
+        "titulo": "Plaka district-Athens 22",
+        "autor": "Spyrosdrakopoulos",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Plaka_district-Athens_22.JPG",
+        "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "ancho": 1120,
+        "alto": 747
       }
     ],
     "itinerario": [
@@ -8998,7 +9918,11 @@
         "lugar": "Grecia",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Combina Atenas con un día en Delfos o una isla con noches suficientes. Elige entre una ruta cultural y otra orientada a costa antes de sumar escalas.",
+      "confirmar": "Aclara puerto, ferry y equipaje por tramo. Para recintos arqueológicos, comprueba qué horarios se pueden reservar."
+    }
   },
   {
     "slug": "california",
@@ -9095,6 +10019,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
         "ancho": 960,
         "alto": 640
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Puente Bixby Creek, Big Sur",
+        "titulo": "Bixby Creek Bridge",
+        "autor": "Astronautilus",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Bixby_Creek_Bridge.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 1120,
+        "alto": 749
       }
     ],
     "itinerario": [
@@ -9133,7 +10067,11 @@
         "lugar": "California",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Decide primero si será una ruta con coche o una escapada a una sola ciudad. Para un recorrido costero, deja margen entre bases y evita encadenar muchas paradas cortas.",
+      "confirmar": "Verifica el estado de la carretera y servicios del coche antes de cerrar una ruta por Big Sur. Separa estacionamiento y peajes del hotel."
+    }
   },
   {
     "slug": "el-calafate",
@@ -9219,6 +10157,16 @@
         "ancho": 960,
         "alto": 641,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Caminata sobre el glaciar Perito Moreno",
+        "titulo": "Los Glaciares - Glaciar Perito Moreno 010",
+        "autor": "Gedankenstuecke@VicunaUploader",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Los_Glaciares_-_Glaciar_Perito_Moreno_010.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 746
       }
     ],
     "itinerario": [
@@ -9257,7 +10205,11 @@
         "lugar": "El Calafate",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Usa El Calafate como base para las pasarelas y programa una navegación distinta si interesa acercarse a los glaciares por agua.",
+      "confirmar": "Pregunta qué distancia quiere caminar el grupo y desde qué puerto sale el barco. Comprueba entradas y traslados de cada salida."
+    }
   },
   {
     "slug": "seattle",
@@ -9344,6 +10296,16 @@
         "ancho": 960,
         "alto": 638,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Seattle Great Wheel, waterfront de Seattle",
+        "titulo": "Seattle Great Wheel",
+        "autor": "Compdude123",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Seattle_Great_Wheel.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -9382,7 +10344,11 @@
         "lugar": "Seattle",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Combina Pike Place y el waterfront a pie y separa Seattle Center o un ferry en otro bloque. Una base céntrica simplifica recorridos cortos.",
+      "confirmar": "Confirma terminal de ferry y tiempos de ida y vuelta. Si se añade un mirador, verifica la hora de entrada."
+    }
   },
   {
     "slug": "sidney",
@@ -9469,6 +10435,16 @@
         "ancho": 960,
         "alto": 640,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Puerto de Sídney desde el Jardín Botánico Real",
+        "titulo": "Sydney harbour from botanical gardens",
+        "autor": "The original uploader was TheFelix at English Wikipedia .",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Sydney_harbour_from_botanical_gardens.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 1120,
+        "alto": 291
       }
     ],
     "itinerario": [
@@ -9507,7 +10483,11 @@
         "lugar": "Sídney",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Usa Circular Quay para la Ópera y el Jardín Botánico. Deja Bondi o Manly como plan costero separado según el tiempo disponible.",
+      "confirmar": "Confirma el embarcadero de Manly y la duración del paseo por la costa. Pide la hora de llegada para calcular el traslado."
+    }
   },
   {
     "slug": "san-luis-potosi",
@@ -9604,6 +10584,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Plaza de Armas, San Luis Potosí",
+        "titulo": "Plaza de Armas SLP",
+        "autor": "AG05G7B",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_SLP.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 848
       }
     ],
     "itinerario": [
@@ -9642,7 +10632,11 @@
         "lugar": "San Luis Potosí",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Separa el recorrido del centro de una estancia en la Huasteca. Si el cliente quiere cascadas, elige una base más próxima a las actividades principales.",
+      "confirmar": "Verifica acceso y nivel de esfuerzo en Tamul con la fecha prevista. Coteja cuál es la base de recogida en cada itinerario."
+    }
   },
   {
     "slug": "bogota",
@@ -9739,6 +10733,16 @@
         "ancho": 500,
         "alto": 890,
         "archivo": "galeria-3.webp"
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Museo del Oro, Bogotá",
+        "titulo": "BOG Museo del Oro",
+        "autor": "Felipe Restrepo Acosta",
+        "fuente": "https://commons.wikimedia.org/wiki/File:BOG_Museo_del_Oro.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -9777,7 +10781,11 @@
         "lugar": "Bogotá",
         "foto": "galeria-3.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Agrupa La Candelaria y el Museo del Oro. Reserva otro bloque para Monserrate o el mercado cuando el grupo quiera explorar gastronomía y miradores.",
+      "confirmar": "Confirma el modo de subida y los horarios de acceso. Para grupo con llegada temprana, evita comprometer reservas sin margen."
+    }
   },
   {
     "slug": "bacalar",
@@ -9864,6 +10872,16 @@
         "ancho": 1120,
         "alto": 778,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Canal de los Piratas, laguna de Bacalar",
+        "titulo": "Bacalar 2020 - Pirates Channel, view from Fuerte San Felipe",
+        "autor": "Bernard DUPONT",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Bacalar_2020_-_Pirates_Channel,_view_from_Fuerte_San_Felipe.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 1120,
+        "alto": 446
       }
     ],
     "itinerario": [
@@ -9902,7 +10920,11 @@
         "lugar": "Bacalar",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Elige hospedaje cerca del centro o el acceso al agua según el tiempo que quieren pasar en la laguna. Deja el fuerte y el paseo en kayak en horarios distintos.",
+      "confirmar": "Aclara si el hotel tiene acceso propio y dónde inicia el remado. Pregunta por condiciones y por el equipo de seguridad que se incluye."
+    }
   },
   {
     "slug": "austin",
@@ -9989,6 +11011,16 @@
         "ancho": 960,
         "alto": 640,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Manantial en Zilker Park, Austin",
+        "titulo": "Old Mill Spring Austin",
+        "autor": "Fredlyfish4",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Old_Mill_Spring_Austin.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -10027,7 +11059,11 @@
         "lugar": "Austin",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara Downtown para el Capitolio con South Congress para cenas y música. Un itinerario corto puede reunir lago y parque sin atravesar la ciudad varias veces.",
+      "confirmar": "Consulta si llegan durante un evento y si el estacionamiento se cobra aparte. Confirma edad mínima del recinto de música si viajan menores."
+    }
   },
   {
     "slug": "atlanta",
@@ -10114,6 +11150,16 @@
         "ancho": 500,
         "alto": 667,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Atlanta BeltLine, Eastside Trail",
+        "titulo": "Atlanta Beltline Eastside Trail, Inman Park GA",
+        "autor": "John Phelan",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Atlanta_Beltline_Eastside_Trail,_Inman_Park_GA.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -10152,7 +11198,11 @@
         "lugar": "Atlanta",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Reúne Sweet Auburn con un bloque histórico y reserva otra franja para BeltLine y Ponce City Market. Elige el hotel según el tipo de movilidad del grupo.",
+      "confirmar": "Verifica traslados al aeropuerto y estacionamiento. Confirma los recintos que requieren entrada, especialmente si los combinan con un evento."
+    }
   },
   {
     "slug": "ankara",
@@ -10239,6 +11289,16 @@
         "ancho": 500,
         "alto": 667,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Museo de las Civilizaciones de Anatolia, Ankara",
+        "titulo": "Musem Of Anatolian Civilisations Ankara",
+        "autor": "Bjørn Christian Tørrissen",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Musem_Of_Anatolian_Civilisations_Ankara.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 879
       }
     ],
     "itinerario": [
@@ -10277,7 +11337,11 @@
         "lugar": "Ankara",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Combina el museo y la ciudadela con una pausa en Hamamönü. Organiza Anıtkabir en otro bloque si el cliente quiere dedicar más tiempo a la historia.",
+      "confirmar": "Ajusta los trayectos y la caminata en la ciudadela según la movilidad del grupo. Consulta horarios de museos antes de confirmar."
+    }
   },
   {
     "slug": "anaheim",
@@ -10374,6 +11438,16 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-3.webp"
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Entrada de Disney California Adventure, Anaheim",
+        "titulo": "Entrance to Disney California Adventure",
+        "autor": "Neon Tommy",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Entrance_to_Disney_California_Adventure.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 1120,
+        "alto": 742
       }
     ],
     "itinerario": [
@@ -10412,7 +11486,11 @@
         "lugar": "Anaheim",
         "foto": "galeria-3.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara hoteles por distancia real a pie a la entrada y decide qué parque corresponde a cada día. Reserva tiempo para Downtown Disney o Packing District.",
+      "confirmar": "Confirma qué cubre el boleto, horarios del parque y estacionamiento. Antes de cotizar, pide edades de los menores."
+    }
   },
   {
     "slug": "ushuaia",
@@ -10509,6 +11587,16 @@
         "licencia": "https://creativecommons.org/licenses/by/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Faro Les Éclaireurs, canal Beagle",
+        "titulo": "Les Eclaireurs Lighthouse Ushuaia",
+        "autor": "Justraveling.com",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Les_Eclaireurs_Lighthouse_Ushuaia.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 1120,
+        "alto": 630
       }
     ],
     "itinerario": [
@@ -10547,7 +11635,11 @@
         "lugar": "Ushuaia",
         "foto": "portada.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Separa navegación por el Beagle y Parque Nacional Tierra del Fuego. Conserva una jornada flexible para mover una excursión si el clima cambia.",
+      "confirmar": "Aclara hora de embarque, duración y punto de salida. Para senderos, pregunta qué distancia y condiciones espera el cliente."
+    }
   },
   {
     "slug": "shanghai",
@@ -10644,6 +11736,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 630
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Nanjing Road de noche, Shanghái",
+        "titulo": "NanjingRoad1",
+        "autor": "http2007",
+        "fuente": "https://commons.wikimedia.org/wiki/File:NanjingRoad1.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -10682,7 +11784,11 @@
         "lugar": "Shanghái",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Compara una base próxima al Bund con otra en Pudong según el tramo del río que interese. Dedica un bloque distinto al casco antiguo y Yuyuan.",
+      "confirmar": "Confirma aeropuerto, hora de llegada y acceso a los miradores. Reserva tiempo para cruzar el río antes de añadir otra visita."
+    }
   },
   {
     "slug": "ontario",
@@ -10779,6 +11885,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 945,
         "alto": 900
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Esclusas del canal Rideau, Ottawa",
+        "titulo": "Rideau Canal",
+        "autor": "Bobak Ha'Eri",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Rideau_Canal.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.5",
+        "ancho": 1120,
+        "alto": 840
       }
     ],
     "itinerario": [
@@ -10817,6 +11933,10 @@
         "lugar": "Ontario",
         "foto": "galeria-2.webp"
       }
-    ]
+    ],
+    "cotizacion": {
+      "propuesta": "Decide entre Toronto, Niágara y Ottawa según cuántas noches tiene el grupo. Si el objetivo es naturaleza, compara esa ruta con una base para Algonquin.",
+      "confirmar": "Aclara si harán la ruta en coche o con traslados. Separa el estacionamiento y verifica qué salidas parten del hotel."
+    }
   }
 ]

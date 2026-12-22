@@ -123,3 +123,75 @@ if (gallery.length && typeof dialog?.showModal === "function") {
   });
   image.addEventListener("pointercancel", () => { startX = undefined; });
 }
+
+const quoteForm = document.querySelector("[data-destination-quote]");
+if (quoteForm) {
+  const status = quoteForm.querySelector("[data-quote-status]");
+  const preview = quoteForm.querySelector("[data-quote-preview]");
+  const arrival = quoteForm.elements.namedItem("ida");
+  const departure = quoteForm.elements.namedItem("regreso");
+  const originField = quoteForm.elements.namedItem("origen");
+
+  function buildQuote() {
+    originField.setCustomValidity(originField.value.trim() ? "" : "Escribe la ciudad de salida.");
+    departure.setCustomValidity(arrival.value && departure.value && departure.value < arrival.value
+      ? "La fecha de regreso debe ser igual o posterior a la de ida." : "");
+    if (!quoteForm.reportValidity()) return null;
+    const fields = new FormData(quoteForm);
+    const activity = fields.get("actividad");
+    const notes = fields.get("notas").trim();
+    const services = fields.getAll("servicio");
+    const rooms = fields.get("habitaciones");
+    return [
+      `Hola, quiero cotizar un viaje a ${quoteForm.dataset.destination} con deviaje.mx.`,
+      `Ciudad de salida: ${fields.get("origen").trim()}`,
+      `Ida: ${fields.get("ida") || "por definir"} · Regreso: ${fields.get("regreso") || "por definir"} · Fechas: ${fields.get("flexibilidad")}`,
+      `Adultos: ${fields.get("adultos")} · Menores: ${fields.get("menores")}${rooms ? ` · Habitaciones: ${rooms}` : ""}`,
+      `Servicios: ${services.length ? services.join(", ") : "por definir"}`,
+      activity && `Actividad: ${activity}`,
+      notes && `Notas: ${notes}`,
+      `Guía: ${location.origin}${location.pathname}`,
+    ].filter(Boolean).join("\n");
+  }
+
+  quoteForm.addEventListener("input", () => {
+    originField.setCustomValidity("");
+    departure.setCustomValidity("");
+    preview.hidden = true;
+    status.textContent = "";
+  });
+
+  quoteForm.addEventListener("submit", event => {
+    event.preventDefault();
+    const message = buildQuote();
+    if (!message) return;
+    const url = new URL(`https://wa.me/${quoteForm.elements.namedItem("sucursal").value}`);
+    url.searchParams.set("text", message);
+    location.assign(url.href);
+  });
+
+  quoteForm.querySelector("[data-copy-quote]").addEventListener("click", async () => {
+    const message = buildQuote();
+    if (!message) return;
+    try {
+      await navigator.clipboard.writeText(message);
+      status.textContent = "Solicitud copiada.";
+    } catch {
+      preview.value = message;
+      preview.hidden = false;
+      preview.focus();
+      preview.select();
+      status.textContent = "Selecciona y copia la solicitud.";
+    }
+  });
+
+  document.querySelectorAll("[data-quote-activity]").forEach(link => {
+    link.addEventListener("click", () => {
+      quoteForm.elements.namedItem("actividad").value = link.dataset.quoteActivity;
+      quoteForm.querySelector('input[name="servicio"][value="Actividades"]').checked = true;
+      status.textContent = "Actividad añadida a la solicitud.";
+    });
+  });
+
+  quoteForm.hidden = false;
+}

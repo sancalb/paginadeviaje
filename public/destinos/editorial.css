@@ -155,3 +155,24 @@
 
 .destination-editorial .galeria-foto:only-child { grid-column: 1 / -1; }
 .destination-editorial .lightbox-controls[hidden] { display: none; }
+
+.editorial-quote { background: var(--cream); }
+.quote-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 24px; margin-top: 20px; }
+.quote-guide { display: grid; align-content: start; gap: 12px; }
+.quote-guide article, .quote-panel { padding: clamp(16px, 3vw, 26px); background: #fff; border: 1px solid #e9dfd6; border-radius: 16px; min-width: 0; }
+.quote-guide article p, .quote-panel form > p { margin: .35rem 0 0; }
+.quote-panel h3 { margin: 0; }
+.quote-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; margin-top: 14px; }
+.quote-panel label { display: grid; gap: 3px; min-width: 0; font-size: .89rem; font-weight: 700; }
+.quote-panel form > label { margin-top: 12px; }
+.quote-panel label small { font-weight: 500; }
+.quote-panel :is(input:not([type=checkbox]), select, textarea) { box-sizing: border-box; width: 100%; min-width: 0; padding: 8px 10px; min-height: 42px; border: 1px solid #a99d94; border-radius: 7px; color: #24212a; background: #fff; font: inherit; font-weight: 500; }
+.quote-options { display: flex; flex-wrap: wrap; gap: 6px 15px; border: 0; padding: 0; margin: 14px 0 0; }
+.quote-options legend { font-weight: 700; margin-bottom: 4px; }
+.quote-options label { display: inline-flex; align-items: center; }
+.quote-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.quote-panel .button-secondary { color: #24212a; border: 1px solid #9e9088; background: #fff; }
+.quote-status:not(:empty) { padding: 4px 0; }
+@media (max-width: 760px) { .quote-layout { grid-template-columns: 1fr; gap: 14px; } }
+@media (max-width: 390px) { .quote-fields { grid-template-columns: 1fr; } }
+.destination-editorial .tour-quote { font-size: .9rem; font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
