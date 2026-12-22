@@ -94,3 +94,5 @@ details>summary{cursor:pointer;list-style:none}details>summary::-webkit-details-
 .city-card-copy p{font-size:.86rem;margin:4px 0 8px;color:var(--muted);overflow-wrap:anywhere}
 .city-card-copy .text-link{margin-top:auto}
 @media(max-width:580px){.city-grid{grid-template-columns:1fr}.city-card .trip-photo img{aspect-ratio:16/9}}
+.city-card-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px 11px;margin-top:auto;padding-top:4px}
+.city-card-actions .button{min-height:38px;font-size:.77rem;padding:6px 9px}
