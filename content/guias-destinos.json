@@ -342,6 +342,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
         "ancho": 1280,
         "alto": 719
+      },
+      {
+        "archivo": "galeria-2.webp",
+        "lugar": "Playa Macao, Punta Cana",
+        "titulo": "Playa Macao.jpg",
+        "autor": "Carolinarondon",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Playa_Macao.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "ancho": 960,
+        "alto": 578
       }
     ],
     "tours": [
