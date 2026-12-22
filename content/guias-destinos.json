@@ -36,17 +36,20 @@
         "fuente": {
           "titulo": "Travel Nevada: Fremont East",
           "url": "https://travelnevada.com/arts-culture/fremont-east-district/"
-        }
+        },
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Un espectáculo dentro del presupuesto",
-        "texto": "compara el precio total con cargos y elige una función antes de organizar la cena o pagar traslados."
+        "texto": "compara el precio total con cargos y elige una función antes de organizar la cena o pagar traslados.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Medio día en Red Rock",
-        "texto": "si te hospedas en el Strip, deja libre una mañana para la ruta panorámica y elige de antemano un sendero corto o dos miradores."
+        "texto": "si te hospedas en el Strip, deja libre una mañana para la ruta panorámica y elige de antemano un sendero corto o dos miradores.",
+        "foto": "galeria-5.webp"
       }
     ],
     "galeria": [
@@ -79,6 +82,36 @@
         "ancho": 960,
         "alto": 616,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Fremont East, Las Vegas",
+        "titulo": "Fremont East view from ElCortez",
+        "autor": "Mike Russell",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Fremont_East_view_from_ElCortez.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 715
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "The Colosseum, teatro del Caesars Palace en Las Vegas",
+        "titulo": "Colosseum at Caesars Palace in Las Vegas",
+        "autor": "Supercarwaar",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Colosseum_at_Caesars_Palace_in_Las_Vegas.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 638
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Ruta panorámica de Red Rock Canyon, Nevada",
+        "titulo": "2012.09.09.103127 View scenic drive Red Rock Canyon Nevada",
+        "autor": "Hermann Luyken",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3A2012.09.09.103127_View_scenic_drive_Red_Rock_Canyon_Nevada.jpg",
+        "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "tours": [
@@ -151,7 +184,8 @@
       {
         "personaje": "Chente",
         "titulo": "Cena en el centro",
-        "texto": "dedica una noche al Parque de las Palapas o busca antojitos yucatecos en el centro después de tu día de playa."
+        "texto": "dedica una noche al Parque de las Palapas o busca antojitos yucatecos en el centro después de tu día de playa.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Diana",
@@ -160,12 +194,14 @@
         "fuente": {
           "titulo": "INAH: Museo Maya de Cancún",
           "url": "https://lugares.inah.gob.mx/es/node/4284"
-        }
+        },
+        "foto": "galeria-1.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Un día en Isla Mujeres",
-        "texto": "compara cruzar por tu cuenta para caminar y descansar en Playa Norte con un paseo en barco. Elige según cuánto tiempo quieras pasar en el agua."
+        "texto": "compara cruzar por tu cuenta para caminar y descansar en Playa Norte con un paseo en barco. Elige según cuánto tiempo quieras pasar en el agua.",
+        "foto": "galeria-5.webp"
       }
     ],
     "galeria": [
@@ -208,6 +244,26 @@
         "ancho": 960,
         "alto": 511,
         "archivo": "galeria-3.webp"
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Paleta en el Parque de las Palapas, Cancún",
+        "titulo": "Parque de las Palapas 1",
+        "autor": "City Foodsters",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AParque_de_las_Palapas_1.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 640
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Playa Norte, Isla Mujeres",
+        "titulo": "Playa norte isla mujeres",
+        "autor": "User: (WT-shared) Johnycanal at  wts wikivoyage",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APlaya_norte_isla_mujeres.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 500,
+        "alto": 375
       }
     ],
     "tours": [
@@ -284,12 +340,14 @@
         "fuente": {
           "titulo": "Riotur: itinerario por Río",
           "url": "https://www.riotur.rio/colecoes/rio-em-8-dias"
-        }
+        },
+        "foto": "galeria-1.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Una jornada sin miradores de pago",
-        "texto": "organiza el paseo por el litoral entre Copacabana y Arpoador y reserva el presupuesto para el mirador que más te interese."
+        "texto": "organiza el paseo por el litoral entre Copacabana y Arpoador y reserva el presupuesto para el mirador que más te interese.",
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Tenoch",
@@ -298,7 +356,8 @@
         "fuente": {
           "titulo": "Riotur: Parque Nacional de Tijuca",
           "url": "https://www.riotur.rio/o-que-fazer/parquenacionaldatijuca"
-        }
+        },
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -331,6 +390,16 @@
         "ancho": 960,
         "alto": 640,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Costa de Arpoador, Río de Janeiro",
+        "titulo": "Arpoador Ipanema Rio",
+        "autor": "nico normand",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AArpoador_Ipanema_Rio.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -405,12 +474,14 @@
       {
         "personaje": "Chente",
         "titulo": "Una comida en Macao",
-        "texto": "pide pescado de la zona y reserva tiempo para caminar por la orilla después de comer."
+        "texto": "pide pescado de la zona y reserva tiempo para caminar por la orilla después de comer.",
+        "foto": "galeria-2.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Excursión con precio completo",
-        "texto": "para Saona, compara si se incluyen traslado desde el hotel, comida y embarcación. Revisa el importe final junto con las horas efectivas de playa."
+        "texto": "para Saona, compara si se incluyen traslado desde el hotel, comida y embarcación. Revisa el importe final junto con las horas efectivas de playa.",
+        "foto": "galeria-1.webp"
       },
       {
         "personaje": "Tenoch",
@@ -419,7 +490,8 @@
         "fuente": {
           "titulo": "Turismo de República Dominicana: Ojos Indígenas",
           "url": "https://www.godominicanrepublic.com/things-to-do/parque-ecologico-ojos-indigenas"
-        }
+        },
+        "foto": "galeria-5.webp"
       }
     ],
     "galeria": [
@@ -472,6 +544,17 @@
         "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Ejemplo de nado en agua dulce, fotografiado en Halatun, Campeche",
+        "titulo": "Nado en un cenote",
+        "autor": "Ali Alcántara",
+        "fuente": "https://www.pexels.com/photo/people-swimming-in-cave-lake-11447571/",
+        "licencia": "https://www.pexels.com/license/",
+        "ancho": 600,
+        "alto": 900,
+        "soloRecomendacion": true
       }
     ],
     "tours": [
@@ -564,12 +647,14 @@
       {
         "personaje": "Chente",
         "titulo": "Una tarde de plazas y música",
-        "texto": "recorre la Habana Vieja y pregunta en tu alojamiento por una presentación de música en vivo cerca de donde cenas."
+        "texto": "recorre la Habana Vieja y pregunta en tu alojamiento por una presentación de música en vivo cerca de donde cenas.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Centro a pie",
-        "texto": "agrupa La Habana Vieja y el Prado en un solo recorrido, y separa el presupuesto de los traslados a Trinidad o Viñales."
+        "texto": "agrupa La Habana Vieja y el Prado en un solo recorrido, y separa el presupuesto de los traslados a Trinidad o Viñales.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Tenoch",
@@ -578,7 +663,8 @@
         "fuente": {
           "titulo": "UNESCO: Valle de Viñales",
           "url": "https://whc.unesco.org/en/list/840/"
-        }
+        },
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -601,6 +687,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
         "ancho": 1440,
         "alto": 960
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Plaza Vieja, La Habana",
+        "titulo": "Plaza Vieja de La Habana, Cuba",
+        "autor": "Soniasantana",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APlaza_Vieja_de_La_Habana%2C_Cuba.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Paseo del Prado, La Habana",
+        "titulo": "Paseo del Prado, Havana",
+        "autor": "Tacorontey",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APaseo_del_Prado%2C_Havana.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -673,12 +779,14 @@
       {
         "personaje": "Chente",
         "titulo": "Plazas de Getsemaní",
-        "texto": "termina un día en Cartagena con un paseo por el barrio y cena cerca de la plaza de la Trinidad."
+        "texto": "termina un día en Cartagena con un paseo por el barrio y cena cerca de la plaza de la Trinidad.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Entradas para un solo barrio",
-        "texto": "en Bogotá, agrupa el Museo del Oro y La Candelaria. Si tu estancia es corta, compara el gasto de un segundo vuelo con el de quedarte un día más en la misma región."
+        "texto": "en Bogotá, agrupa el Museo del Oro y La Candelaria. Si tu estancia es corta, compara el gasto de un segundo vuelo con el de quedarte un día más en la misma región.",
+        "foto": "galeria-6.webp"
       },
       {
         "personaje": "Tenoch",
@@ -687,7 +795,8 @@
         "fuente": {
           "titulo": "Colombia Travel: Valle del Cocora",
           "url": "https://colombia.travel/es/armenia/conoce-el-valle-del-cocora"
-        }
+        },
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -720,6 +829,26 @@
         "ancho": 500,
         "alto": 667,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Plaza de la Trinidad, Getsemaní, Cartagena",
+        "titulo": "Plaza Trinidad, Getsemani Street Scene, Cartagena, Colombia (24503272541)",
+        "autor": "Joe Ross from Lansing, Michigan",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APlaza_Trinidad%2C_Getsemani_Street_Scene%2C_Cartagena%2C_Colombia_%2824503272541%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 636
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Parque Nacional de Tijuca",
+        "titulo": "Floresta da Tijuca 60",
+        "autor": "Halley Pacheco de Oliveira",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Floresta_da_Tijuca_60.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "tours": [
@@ -792,12 +921,14 @@
       {
         "personaje": "Chente",
         "titulo": "Café en Laureles",
-        "texto": "elige una comida o café en el barrio y combina el plan con una caminata cerca de sus parques."
+        "texto": "elige una comida o café en el barrio y combina el plan con una caminata cerca de sus parques.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Arte en una misma parada",
-        "texto": "reúne Plaza Botero y Museo de Antioquia en una mañana. Compara el costo con una visita guiada sólo si te interesa profundizar en el centro."
+        "texto": "reúne Plaza Botero y Museo de Antioquia en una mañana. Compara el costo con una visita guiada sólo si te interesa profundizar en el centro.",
+        "foto": "galeria-6.webp"
       },
       {
         "personaje": "Tenoch",
@@ -806,7 +937,8 @@
         "fuente": {
           "titulo": "Alcaldía de Medellín: planes en la ciudad",
           "url": "https://www.medellin.gov.co/es/?p=493770"
-        }
+        },
+        "foto": "galeria-7.webp"
       }
     ],
     "galeria": [
@@ -839,6 +971,36 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Barrio Laureles, Medellín",
+        "titulo": "Laureles",
+        "autor": "Jorge Gomez ( Kroyf )",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALaureles.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 960,
+        "alto": 720
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Plaza Botero, Medellín",
+        "titulo": "PLAZA BOTERO MEDELLIN",
+        "autor": "Margarita María Echavarría Ruiz",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APLAZA_BOTERO_MEDELLIN.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 500,
+        "alto": 751
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Metrocable hacia el Parque Arví, Medellín",
+        "titulo": "Metrocable del Parque Arví - Medellín",
+        "autor": "Alejandro Rojas (SajoR)",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMetrocable_del_Parque_Arv%C3%AD_-_Medell%C3%ADn.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 540
       }
     ],
     "tours": [
@@ -911,7 +1073,8 @@
       {
         "personaje": "Chente",
         "titulo": "Comida para un grupo en Chelsea",
-        "texto": "elige puestos distintos en Chelsea Market y continúa por High Line si el grupo quiere caminar después."
+        "texto": "elige puestos distintos en Chelsea Market y continúa por High Line si el grupo quiere caminar después.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Diana",
@@ -920,7 +1083,8 @@
         "fuente": {
           "titulo": "NYC DOT: ferry de Staten Island",
           "url": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml"
-        }
+        },
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Tenoch",
@@ -929,7 +1093,8 @@
         "fuente": {
           "titulo": "NYC Ferry: ruta a Governors Island",
           "url": "https://www.ferry.nyc/routes-and-schedules/governors-island/"
-        }
+        },
+        "foto": "galeria-6.webp"
       }
     ],
     "galeria": [
@@ -962,6 +1127,26 @@
         "ancho": 500,
         "alto": 766,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Chelsea Market, Nueva York",
+        "titulo": "15th St 9th Av td (2022-02-09) 31 - Chelsea Market",
+        "autor": "Tdorante10",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3A15th_St_9th_Av_td_%282022-02-09%29_31_-_Chelsea_Market.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 500,
+        "alto": 750
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Paseo en bicicleta en Governors Island, Nueva York",
+        "titulo": "Biking on the Island",
+        "autor": "Jared Kofsky",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABiking_on_the_Island.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 800,
+        "alto": 600
       }
     ],
     "tours": [
@@ -1034,12 +1219,14 @@
       {
         "personaje": "Chente",
         "titulo": "Cena entre el Malecón y el río Cuale",
-        "texto": "cruza hacia la Zona Romántica al atardecer y escoge una mesa en las calles interiores si quieres seguir paseando después."
+        "texto": "cruza hacia la Zona Romántica al atardecer y escoge una mesa en las calles interiores si quieres seguir paseando después.",
+        "foto": "galeria-7.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Un día a pie",
-        "texto": "junta el Malecón, el centro y la isla del río Cuale. Deja el presupuesto de lancha para un día en el que puedas pasar varias horas fuera."
+        "texto": "junta el Malecón, el centro y la isla del río Cuale. Deja el presupuesto de lancha para un día en el que puedas pasar varias horas fuera.",
+        "foto": "galeria-8.webp"
       },
       {
         "personaje": "Tenoch",
@@ -1048,7 +1235,8 @@
         "fuente": {
           "titulo": "Visit Puerto Vallarta: Yelapa",
           "url": "https://visitpuertovallarta.com/things-to-do/beaches/yelapa"
-        }
+        },
+        "foto": "galeria-5.webp"
       }
     ],
     "galeria": [
@@ -1081,6 +1269,26 @@
         "ancho": 960,
         "alto": 638,
         "archivo": "galeria-6.webp"
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Costa de la Zona Romántica, Puerto Vallarta",
+        "titulo": "Puerto Vallarta, Jalisco, 2025 - 004",
+        "autor": "Another Believer",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APuerto_Vallarta%2C_Jalisco%2C_2025_-_004.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
+      },
+      {
+        "archivo": "galeria-8.webp",
+        "lugar": "Río Cuale, Puerto Vallarta",
+        "titulo": "Rio Cuale (16267677544)",
+        "autor": "David Stanley from Nanaimo, Canada",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Rio_Cuale_(16267677544).jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -1157,17 +1365,20 @@
         "fuente": {
           "titulo": "Visit Los Cabos: arte y galerías",
           "url": "https://www.visitloscabos.travel/blog/post/a-guide-to-los-cabos-art-districts-galleries/"
-        }
+        },
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Precio por persona o por lancha",
-        "texto": "para El Arco, compara ambas modalidades según el tamaño del grupo y pregunta si hay cargos de marina."
+        "texto": "para El Arco, compara ambas modalidades según el tamaño del grupo y pregunta si hay cargos de marina.",
+        "foto": "portada.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Snorkel en Santa María",
-        "texto": "compara una salida desde la marina con llegar a la bahía por tierra. Antes de reservar, pregunta si el plan incluye equipo y cuánto tiempo se pasa en el agua."
+        "texto": "compara una salida desde la marina con llegar a la bahía por tierra. Antes de reservar, pregunta si el plan incluye equipo y cuánto tiempo se pasa en el agua.",
+        "foto": "galeria-4.webp"
       }
     ],
     "galeria": [
@@ -1190,6 +1401,17 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0/",
         "ancho": 800,
         "alto": 531
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Ejemplo de snorkel en el mar",
+        "titulo": "Persona practicando snorkel",
+        "autor": "Brent Keane",
+        "fuente": "https://www.pexels.com/photo/a-person-in-a-swimsuit-snorkeling-7814170/",
+        "licencia": "https://www.pexels.com/license/",
+        "ancho": 1120,
+        "alto": 840,
+        "soloRecomendacion": true
       }
     ],
     "tours": [
@@ -1261,12 +1483,14 @@
       {
         "personaje": "Chente",
         "titulo": "Antojitos en Coyoacán",
-        "texto": "camina entre el jardín central y el mercado. Deja el café para después del paseo por las calles alrededor de Santa Catarina."
+        "texto": "camina entre el jardín central y el mercado. Deja el café para después del paseo por las calles alrededor de Santa Catarina.",
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Un museo por zona",
-        "texto": "elige entre el Castillo y Antropología para la mañana de Chapultepec. Si quieres visitar la Casa Azul otro día, revisa disponibilidad antes de cruzar la ciudad."
+        "texto": "elige entre el Castillo y Antropología para la mañana de Chapultepec. Si quieres visitar la Casa Azul otro día, revisa disponibilidad antes de cruzar la ciudad.",
+        "foto": "galeria-1.webp"
       },
       {
         "personaje": "Tenoch",
@@ -1275,7 +1499,8 @@
         "fuente": {
           "titulo": "Turismo CDMX: Chapultepec y Reforma",
           "url": "https://mexicocity.cdmx.gob.mx/category/imperdibles/chapultepec-imperdibles/"
-        }
+        },
+        "foto": "galeria-4.webp"
       }
     ],
     "galeria": [
@@ -1308,6 +1533,26 @@
         "ancho": 598,
         "alto": 900,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Mercado de Coyoacán, Ciudad de México",
+        "titulo": "Mercado de Coyoacan",
+        "autor": "Sebastianwsk",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMercado_de_Coyoacan.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 500,
+        "alto": 667
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Lago de Chapultepec, Ciudad de México",
+        "titulo": "Lago de Chapultepec - panoramio",
+        "autor": "jc_castaneda",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALago_de_Chapultepec_-_panoramio.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -1379,12 +1624,14 @@
       {
         "personaje": "Chente",
         "titulo": "Café y sobremesa en Calle Ocho",
-        "texto": "detente por un café cubano y camina hacia el Parque del Dominó para ver el ambiente del barrio."
+        "texto": "detente por un café cubano y camina hacia el Parque del Dominó para ver el ambiente del barrio.",
+        "foto": "portada.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Un día por lado de la bahía",
-        "texto": "reúne Ocean Drive y la playa en una fecha y reserva Little Havana u otros barrios de Miami para otra. Así puedes comparar traslados por jornada."
+        "texto": "reúne Ocean Drive y la playa en una fecha y reserva Little Havana u otros barrios de Miami para otra. Así puedes comparar traslados por jornada.",
+        "foto": "galeria-6.webp"
       },
       {
         "personaje": "Tenoch",
@@ -1393,7 +1640,8 @@
         "fuente": {
           "titulo": "National Park Service: Shark Valley",
           "url": "https://www.nps.gov/ever/planyourvisit/svdirections.htm"
-        }
+        },
+        "foto": "galeria-4.webp"
       }
     ],
     "galeria": [
@@ -1426,6 +1674,16 @@
         "ancho": 960,
         "alto": 640,
         "archivo": "galeria-5.webp"
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Ocean Drive, Miami Beach",
+        "titulo": "Ocean Drive - Miami Beach",
+        "autor": "Elbert Hampton",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AOcean_Drive_-_Miami_Beach.jpg",
+        "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "ancho": 960,
+        "alto": 432
       }
     ],
     "tours": [
@@ -1497,7 +1755,8 @@
       {
         "personaje": "Chente",
         "titulo": "Comer a dos cuadras del paseo principal",
-        "texto": "recorre Quinta Avenida al final del día y explora las calles hacia el centro para elegir dónde cenar."
+        "texto": "recorre Quinta Avenida al final del día y explora las calles hacia el centro para elegir dónde cenar.",
+        "foto": "galeria-6.webp"
       },
       {
         "personaje": "Diana",
@@ -1506,12 +1765,14 @@
         "fuente": {
           "titulo": "Xcaret Xailing: ferry a Cozumel",
           "url": "https://www.xcaret.com/es/xailing/ferry-cozumel/"
-        }
+        },
+        "foto": "galeria-7.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Cenote de medio día",
-        "texto": "si ya planeas una excursión al sur, comprueba qué cenotes quedan cerca de tu ruta y cuánto tiempo toma regresar a Playa del Carmen."
+        "texto": "si ya planeas una excursión al sur, comprueba qué cenotes quedan cerca de tu ruta y cuánto tiempo toma regresar a Playa del Carmen.",
+        "foto": "galeria-4.webp"
       }
     ],
     "galeria": [
@@ -1554,6 +1815,26 @@
         "licencia": "https://creativecommons.org/licenses/by/2.0",
         "ancho": 1120,
         "alto": 711
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Quinta Avenida, Playa del Carmen",
+        "titulo": "Quinta Avenida (2026)",
+        "autor": "Northwest",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AQuinta_Avenida_%282026%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0",
+        "ancho": 960,
+        "alto": 640
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Terminal de ferris de Playa del Carmen",
+        "titulo": "Terminal Maritima Playa del Carmen",
+        "autor": "TampAGS , for AGS Media",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ATerminal_Maritima_Playa_del_Carmen.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -1625,7 +1906,8 @@
       {
         "personaje": "Chente",
         "titulo": "Mercados para una pausa entre museos",
-        "texto": "elige un barrio para comer en cada parada, como Las Letras en Madrid o Testaccio en Roma, en vez de encadenar visitas en extremos de la ciudad."
+        "texto": "elige un barrio para comer en cada parada, como Las Letras en Madrid o Testaccio en Roma, en vez de encadenar visitas en extremos de la ciudad.",
+        "foto": "galeria-6.webp"
       },
       {
         "personaje": "Diana",
@@ -1634,12 +1916,14 @@
         "fuente": {
           "titulo": "Eurail: condiciones del pase y reservas",
           "url": "https://www.eurail.com/content/dam/_new-structure/doc/terms/Pass%20Conditions%20of%20Use%20%28updated%2030%20October%202025%29.pdf#page=16"
-        }
+        },
+        "foto": "galeria-7.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Una excursión desde la ciudad base",
-        "texto": "si tienes varios días en Roma, dedica una mañana a la Vía Apia. Desde Madrid puedes reservar otro día completo para un paseo fuera de la capital."
+        "texto": "si tienes varios días en Roma, dedica una mañana a la Vía Apia. Desde Madrid puedes reservar otro día completo para un paseo fuera de la capital.",
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -1682,6 +1966,26 @@
         "ancho": 960,
         "alto": 575,
         "archivo": "galeria-5.webp"
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Mercado de Testaccio, Roma",
+        "titulo": "Testaccio - nuovo mercato P1040531.JPG",
+        "autor": "Lalupa",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ATestaccio_-_nuovo_mercato_P1040531.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Tren en la estación de Atocha, Madrid",
+        "titulo": "Madrid Atocha aankomst I",
+        "autor": "Smiley.toerist",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMadrid_Atocha_aankomst_I.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -1759,12 +2063,14 @@
       {
         "personaje": "Chente",
         "titulo": "Tapas por La Latina",
-        "texto": "después de la Plaza Mayor, sigue hacia Cava Baja y decide si prefieres varias paradas breves o una mesa para todo el grupo."
+        "texto": "después de la Plaza Mayor, sigue hacia Cava Baja y decide si prefieres varias paradas breves o una mesa para todo el grupo.",
+        "foto": "galeria-6.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Prado o Palacio Real",
-        "texto": "consulta primero las entradas y franjas de cada recinto. Si quieres ajustarte a un presupuesto, combina una visita de pago con el Retiro o una caminata por el centro."
+        "texto": "consulta primero las entradas y franjas de cada recinto. Si quieres ajustarte a un presupuesto, combina una visita de pago con el Retiro o una caminata por el centro.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Tenoch",
@@ -1773,7 +2079,8 @@
         "fuente": {
           "titulo": "Ayuntamiento de Madrid: Madrid Río",
           "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Infancia-y-familia/Normativa/Parque-Madrid-Rio/?vgnextchannel=c491b7dd3f7fe410VgnVCM1000000b205a0aRCRD&vgnextfmt=default&vgnextoid=4fec1d25e5356310VgnVCM2000000c205a0aRCRD"
-        }
+        },
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -1816,6 +2123,16 @@
         "ancho": 960,
         "alto": 636,
         "archivo": "galeria-5.webp"
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Calle Cava Baja, Madrid",
+        "titulo": "Calle Cava Baja 12",
+        "autor": "Manuel Onieva",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACalle_Cava_Baja_12.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "tours": [
@@ -1887,12 +2204,14 @@
       {
         "personaje": "Chente",
         "titulo": "Sobremesa en La Crucecita",
-        "texto": "dedica una noche a la plaza y pregunta por los platos oaxaqueños que ofrece cada cocina antes de elegir dónde cenar."
+        "texto": "dedica una noche a la plaza y pregunta por los platos oaxaqueños que ofrece cada cocina antes de elegir dónde cenar.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Lancha compartida frente a privada",
-        "texto": "compara qué bahías se visitan, cuánto dura cada parada y si el equipo de snorkel está incluido."
+        "texto": "compara qué bahías se visitan, cuánto dura cada parada y si el equipo de snorkel está incluido.",
+        "foto": "portada.webp"
       },
       {
         "personaje": "Tenoch",
@@ -1901,7 +2220,8 @@
         "fuente": {
           "titulo": "CONANP: Parque Nacional Huatulco",
           "url": "https://descubreanp.conanp.gob.mx/es/conanp/ANP?suri=69"
-        }
+        },
+        "foto": "galeria-5.webp"
       }
     ],
     "galeria": [
@@ -1924,6 +2244,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "La Crucecita, Huatulco",
+        "titulo": "Monumental Letters in Huatulco",
+        "autor": "Gzzz",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Monumental_Letters_in_Huatulco.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 600
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Costa de las bahías de Huatulco",
+        "titulo": "Bahías de Huatulco Foto 1",
+        "autor": "Montoya cer",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABah%C3%ADas_de_Huatulco_Foto_1.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 538
       }
     ],
     "tours": [
@@ -1999,12 +2339,14 @@
         "fuente": {
           "titulo": "Yucatán.Travel: Mérida",
           "url": "https://yucatan.travel/region/merida/"
-        }
+        },
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Tiempo para elegir un museo",
-        "texto": "revisa si te conviene el Museo Regional de Antropología sobre Paseo de Montejo o el Gran Museo del Mundo Maya en el norte antes de sumar otro traslado."
+        "texto": "revisa si te conviene el Museo Regional de Antropología sobre Paseo de Montejo o el Gran Museo del Mundo Maya en el norte antes de sumar otro traslado.",
+        "foto": "galeria-6.webp"
       },
       {
         "personaje": "Tenoch",
@@ -2013,7 +2355,8 @@
         "fuente": {
           "titulo": "INAH: zona arqueológica de Uxmal",
           "url": "https://lugares.inah.gob.mx/es/node/4482"
-        }
+        },
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -2046,6 +2389,26 @@
         "ancho": 960,
         "alto": 540,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Mercado Lucas de Gálvez, Mérida",
+        "titulo": "Lucas de Galvez Mercado",
+        "autor": "https://www.flickr.com/photos/ryanready/",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALucas_de_Galvez_Mercado.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 900,
+        "alto": 900
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Palacio Cantón, Mérida",
+        "titulo": "Palacio Cantón, Mérida, Yucatán. - panoramio",
+        "autor": "Misael Lavadores",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APalacio_Cant%C3%B3n%2C_M%C3%A9rida%2C_Yucat%C3%A1n._-_panoramio.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 500,
+        "alto": 667
       }
     ],
     "tours": [
@@ -2121,17 +2484,20 @@
         "fuente": {
           "titulo": "Grand Central Market: cómo visitar",
           "url": "https://grandcentralmarket.com/visit-the-market/"
-        }
+        },
+        "foto": "galeria-1.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Evita pagar dos veces el cruce de la ciudad",
-        "texto": "fija un día para Downtown y otro para la costa. Compara metro, estacionamiento o viaje compartido antes de comprar entradas."
+        "texto": "fija un día para Downtown y otro para la costa. Compara metro, estacionamiento o viaje compartido antes de comprar entradas.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Tarde en Griffith Park",
-        "texto": "reserva tiempo para el trayecto hasta el Observatorio y elige una caminata cercana si tu prioridad es ver la ciudad desde arriba."
+        "texto": "reserva tiempo para el trayecto hasta el Observatorio y elige una caminata cercana si tu prioridad es ver la ciudad desde arriba.",
+        "foto": "portada.webp"
       }
     ],
     "galeria": [
@@ -2174,6 +2540,16 @@
         "ancho": 960,
         "alto": 640,
         "archivo": "galeria-3.webp"
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Venice Beach, Los Ángeles",
+        "titulo": "Venice beach LosAngeles",
+        "autor": "Mindtravelfitness",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AVenice_beach_LosAngeles.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -2245,12 +2621,14 @@
       {
         "personaje": "Chente",
         "titulo": "Mesa local en La Fortuna",
-        "texto": "busca una soda y prueba un casado. Es una parada fácil entre el paseo por el pueblo y el regreso al alojamiento."
+        "texto": "busca una soda y prueba un casado. Es una parada fácil entre el paseo por el pueblo y el regreso al alojamiento.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Termales o senderos",
-        "texto": "decide cuál quieres priorizar en Arenal y compara pases con o sin comida y transporte antes de contratar un paquete."
+        "texto": "decide cuál quieres priorizar en Arenal y compara pases con o sin comida y transporte antes de contratar un paquete.",
+        "foto": "portada.webp"
       },
       {
         "personaje": "Tenoch",
@@ -2259,7 +2637,8 @@
         "fuente": {
           "titulo": "Visit Costa Rica: Reserva de Monteverde",
           "url": "https://www.visitcostarica.com/blog/visit-monteverde-cloud-forest-biological-reserve"
-        }
+        },
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -2279,6 +2658,16 @@
         "titulo": "Arenal volcano from the northeast - Costa Rica - panoramio.jpg",
         "autor": "belemita@gmail.com",
         "fuente": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_from_the_northeast_-_Costa_Rica_-_panoramio.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/3.0",
+        "ancho": 960,
+        "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "La Fortuna y el volcán Arenal, Costa Rica",
+        "titulo": "La Fortuna town, Arenal volcano, Costa Rica - panoramio",
+        "autor": "Erick Hidalgo",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALa_Fortuna_town%2C_Arenal_volcano%2C_Costa_Rica_-_panoramio.jpg",
         "licencia": "https://creativecommons.org/licenses/by/3.0",
         "ancho": 960,
         "alto": 720
@@ -2357,17 +2746,20 @@
         "fuente": {
           "titulo": "Visit Mazatlán: Centro Histórico",
           "url": "https://visitmazatlan.mx/centro-historico/"
-        }
+        },
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Centro y costa en una misma tarde",
-        "texto": "planea a pie desde la catedral por el Centro Histórico hasta Olas Altas y reserva el transporte para el regreso si tu hotel queda en la Zona Dorada."
+        "texto": "planea a pie desde la catedral por el Centro Histórico hasta Olas Altas y reserva el transporte para el regreso si tu hotel queda en la Zona Dorada.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Una salida a Isla de la Piedra",
-        "texto": "pregunta por el cruce y dónde te deja antes de elegir entre ir por tu cuenta o contratar un paseo que incluya playa y comida."
+        "texto": "pregunta por el cruce y dónde te deja antes de elegir entre ir por tu cuenta o contratar un paseo que incluya playa y comida.",
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -2390,6 +2782,26 @@
         "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "ancho": 1280,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Plazuela Machado, Mazatlán",
+        "titulo": "Plazuela Machado Mazatlán",
+        "autor": "Gzzz",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APlazuela_Machado_Mazatl%C3%A1n.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 640
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Paseo de Olas Altas, Mazatlán",
+        "titulo": "Olas Altas, Mazatlán",
+        "autor": "David Adame",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AOlas_Altas%2C_Mazatl%C3%A1n.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 638
       }
     ],
     "tours": [
@@ -2461,7 +2873,8 @@
       {
         "personaje": "Chente",
         "titulo": "Una tarde de barrio en Lincoln Park",
-        "texto": "combina el paseo por el parque con una comida en las calles residenciales cercanas."
+        "texto": "combina el paseo por el parque con una comida en las calles residenciales cercanas.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Diana",
@@ -2470,12 +2883,14 @@
         "fuente": {
           "titulo": "Lincoln Park Zoo: visita y entrada",
           "url": "https://www.lpzoo.org/visit/"
-        }
+        },
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Arquitectura desde el agua",
-        "texto": "compara recorridos por el río con un paseo autoguiado por el Riverwalk si quieres dedicar más tiempo a puentes y edificios concretos."
+        "texto": "compara recorridos por el río con un paseo autoguiado por el Riverwalk si quieres dedicar más tiempo a puentes y edificios concretos.",
+        "foto": "portada.webp"
       }
     ],
     "galeria": [
@@ -2508,6 +2923,16 @@
         "ancho": 960,
         "alto": 715,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Lincoln Park, Chicago",
+        "titulo": "Lincoln Park Chicago",
+        "autor": "Mahargg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALincoln_Park_Chicago.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -2579,12 +3004,14 @@
       {
         "personaje": "Chente",
         "titulo": "Comida junto al mar",
-        "texto": "para un día con amigos, combina el paseo por el pueblo de Akumal con una comida tranquila y deja la última hora para volver al alojamiento."
+        "texto": "para un día con amigos, combina el paseo por el pueblo de Akumal con una comida tranquila y deja la última hora para volver al alojamiento.",
+        "foto": "galeria-2.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Un cenote por ruta",
-        "texto": "compara acceso, equipo y traslado. Aprovecha la cercanía entre tu actividad principal y el cenote antes de elegir un paquete de varias paradas."
+        "texto": "compara acceso, equipo y traslado. Aprovecha la cercanía entre tu actividad principal y el cenote antes de elegir un paquete de varias paradas.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Tenoch",
@@ -2593,7 +3020,8 @@
         "fuente": {
           "titulo": "Visit México: Sian Ka’an",
           "url": "https://visitmexico.com/en/destino/17918/sian-kaan"
-        }
+        },
+        "foto": "galeria-5.webp"
       }
     ],
     "galeria": [
@@ -2626,6 +3054,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
         "ancho": 1600,
         "alto": 902
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Cenote Dos Ojos, Riviera Maya",
+        "titulo": "Dos Ojos Cenote (4315896721)",
+        "autor": "Serge Melki from Indianapolis, USA",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Dos_Ojos_Cenote_(4315896721).jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 540
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Zona arqueológica de Muyil, Quintana Roo",
+        "titulo": "Muyil - 1820 - Castel.jpg",
+        "autor": "Pierre-Selim Huard",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Muyil_-_1820_-_Castel.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0/",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "tours": [
@@ -2701,17 +3149,20 @@
         "fuente": {
           "titulo": "Turismo Guadalajara: guía de barrios",
           "url": "https://tequiero.guadalajara.gob.mx/planea-tu-viaje/explora/guia-de-barrios"
-        }
+        },
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Museo en un día de centro",
-        "texto": "junta el Cabañas con las plazas del centro y deja el transporte para Tlaquepaque o la salida a Tequila."
+        "texto": "junta el Cabañas con las plazas del centro y deja el transporte para Tlaquepaque o la salida a Tequila.",
+        "foto": "galeria-1.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Agaves y proceso artesanal",
-        "texto": "elige una salida al paisaje agavero que incluya el campo y una explicación del proceso si eso te interesa más que una degustación extensa."
+        "texto": "elige una salida al paisaje agavero que incluya el campo y una explicación del proceso si eso te interesa más que una degustación extensa.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -2744,6 +3195,16 @@
         "licencia": "https://creativecommons.org/licenses/by/4.0",
         "ancho": 1600,
         "alto": 1067
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Mercado San Juan de Dios, Guadalajara",
+        "titulo": "MercadodeSanJuandeDios",
+        "autor": "Christian Frausto Bernal from Tepic, Nayarit, MEXICO",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMercadodeSanJuandeDios.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "tours": [
@@ -2815,12 +3276,14 @@
       {
         "personaje": "Chente",
         "titulo": "Atardecer en La Punta",
-        "texto": "organiza la cena cerca de Zicatela si quieres terminar el día sin cruzar de nuevo la ciudad."
+        "texto": "organiza la cena cerca de Zicatela si quieres terminar el día sin cruzar de nuevo la ciudad.",
+        "foto": "portada.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Un día de playa por tu cuenta",
-        "texto": "elige Carrizalillo o Zicatela según lo que quieras hacer y reserva el presupuesto de excursión para una salida fuera del centro."
+        "texto": "elige Carrizalillo o Zicatela según lo que quieras hacer y reserva el presupuesto de excursión para una salida fuera del centro.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Tenoch",
@@ -2829,7 +3292,8 @@
         "fuente": {
           "titulo": "Puerto Escondido: laguna de Manialtepec",
           "url": "https://www.puerto-escondido.mx/es/destinations/laguna-de-maniatepec/"
-        }
+        },
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -2852,6 +3316,16 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Playa Carrizalillo, Puerto Escondido",
+        "titulo": "Playa Carrizalillo Puerto Escondido",
+        "autor": "https://www.flickr.com/photos/elfidomx/",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APlaya_Carrizalillo_Puerto_Escondido.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 638
       }
     ],
     "tours": [
@@ -2923,7 +3397,8 @@
       {
         "personaje": "Chente",
         "titulo": "Comida de mercado",
-        "texto": "combina el centro con una visita al Mercado El Carmen y prueba una cemita o elige un sitio para comer mole."
+        "texto": "combina el centro con una visita al Mercado El Carmen y prueba una cemita o elige un sitio para comer mole.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Diana",
@@ -2932,12 +3407,14 @@
         "fuente": {
           "titulo": "Museos Puebla: Biblioteca Palafoxiana",
           "url": "https://museospuebla.puebla.gob.mx/museos/item/11-biblioteca-palafoxiana"
-        }
+        },
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Cholula con tiempo para caminar",
-        "texto": "alterna la zona arqueológica y el santuario con la plaza de San Pedro. Si el grupo tiene ritmos distintos, acuerden dónde encontrarse después."
+        "texto": "alterna la zona arqueológica y el santuario con la plaza de San Pedro. Si el grupo tiene ritmos distintos, acuerden dónde encontrarse después.",
+        "foto": "galeria-4.webp"
       }
     ],
     "galeria": [
@@ -2970,6 +3447,16 @@
         "ancho": 645,
         "alto": 900,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Cemita poblana",
+        "titulo": "Cemita poblana",
+        "autor": "Wotancito",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACemita_poblana.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 900,
+        "alto": 900
       }
     ],
     "tours": [
@@ -3041,12 +3528,14 @@
       {
         "personaje": "Chente",
         "titulo": "Una noche en Barrio Antiguo",
-        "texto": "busca cena o música después de recorrer la Macroplaza. Deja Fundidora para otra jornada si quieres detenerte en sus museos."
+        "texto": "busca cena o música después de recorrer la Macroplaza. Deja Fundidora para otra jornada si quieres detenerte en sus museos.",
+        "foto": "galeria-6.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Santa Lucía a pie o en bote",
-        "texto": "si el grupo quiere controlar el gasto, compara el paseo caminando con el recorrido guiado en embarcación y decide en qué tramo subir."
+        "texto": "si el grupo quiere controlar el gasto, compara el paseo caminando con el recorrido guiado en embarcación y decide en qué tramo subir.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Tenoch",
@@ -3055,7 +3544,8 @@
         "fuente": {
           "titulo": "Visit México: Nuevo León, naturaleza y aventura",
           "url": "https://visitmexico.com/es/itinerario/25/nuevo-leon-naturaleza-y-aventura"
-        }
+        },
+        "foto": "galeria-5.webp"
       }
     ],
     "galeria": [
@@ -3098,6 +3588,16 @@
         "ancho": 600,
         "alto": 900,
         "archivo": "galeria-5.webp"
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Barrio Antiguo, Monterrey",
+        "titulo": "Barrio Antiguo Mty",
+        "autor": "Gabriela Sánchez Cortés",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABarrio_Antiguo_Mty.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "tours": [
@@ -3170,12 +3670,14 @@
       {
         "personaje": "Chente",
         "titulo": "Comida en San Miguel",
-        "texto": "dedica un rato al centro y al malecón antes de volver al ferry. Si te hospedas en la isla, deja la cena para después del recorrido costero."
+        "texto": "dedica un rato al centro y al malecón antes de volver al ferry. Si te hospedas en la isla, deja la cena para después del recorrido costero.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Transporte por el sur",
-        "texto": "si viajan varias personas, compara el costo de una excursión, un traslado acordado o un vehículo de alquiler para visitar Punta Sur."
+        "texto": "si viajan varias personas, compara el costo de una excursión, un traslado acordado o un vehículo de alquiler para visitar Punta Sur.",
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Tenoch",
@@ -3184,7 +3686,8 @@
         "fuente": {
           "titulo": "Cozumel Parks: Punta Sur",
           "url": "https://cozumelparks.com/es/punta-sur"
-        }
+        },
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -3217,6 +3720,16 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Malecón de San Miguel de Cozumel",
+        "titulo": "Malecón San Miguel, San Miguel de Cozumel, Quintana Roo, Mexico",
+        "autor": "Sharon Hahn Darlin",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMalec%C3%B3n_San_Miguel%2C_San_Miguel_de_Cozumel%2C_Quintana_Roo%2C_Mexico.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 500,
+        "alto": 627
       }
     ],
     "tours": [
@@ -3288,12 +3801,14 @@
       {
         "personaje": "Chente",
         "titulo": "Sobremesa en la Zona Colonial",
-        "texto": "recorre Calle Las Damas antes de elegir un lugar para cenar cerca de la Plaza de España."
+        "texto": "recorre Calle Las Damas antes de elegir un lugar para cenar cerca de la Plaza de España.",
+        "foto": "portada.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Elige una sola costa si tienes pocos días",
-        "texto": "compara el dinero y el tiempo de los traslados si intentas combinar Punta Cana y Samaná en una estancia corta."
+        "texto": "compara el dinero y el tiempo de los traslados si intentas combinar Punta Cana y Samaná en una estancia corta.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Tenoch",
@@ -3302,7 +3817,8 @@
         "fuente": {
           "titulo": "Turismo de República Dominicana: Samaná",
           "url": "https://www.godominicanrepublic.com/destinations/samana"
-        }
+        },
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -3335,6 +3851,16 @@
         "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Bahía de Samaná, República Dominicana",
+        "titulo": "Samana-Laslovarga (1)",
+        "autor": "Laslovarga",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ASamana-Laslovarga_%281%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "tours": [
@@ -3410,17 +3936,20 @@
         "fuente": {
           "titulo": "GO TOKYO: itinerario de tres días",
           "url": "https://www.gotokyo.org/en/story/walks-and-tours/best-of-tokyo/index.html"
-        }
+        },
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Compara tarjetas por trayecto",
-        "texto": "un pase de metro puede convenir si casi todo tu itinerario usa la red incluida. Cuantifica por separado los tramos de tren o del aeropuerto."
+        "texto": "un pase de metro puede convenir si casi todo tu itinerario usa la red incluida. Cuantifica por separado los tramos de tren o del aeropuerto.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Un paseo largo por el este de Tokio",
-        "texto": "une Sensō-ji, Kappabashi y el parque Ueno a pie si quieres disfrutar los cambios de barrio sin depender de una visita guiada."
+        "texto": "une Sensō-ji, Kappabashi y el parque Ueno a pie si quieres disfrutar los cambios de barrio sin depender de una visita guiada.",
+        "foto": "portada.webp"
       }
     ],
     "galeria": [
@@ -3453,6 +3982,16 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Interior de un tren del metro de Tokio",
+        "titulo": "Tokyo-metro-13000 Inside",
+        "autor": "MaedaAkihiko",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ATokyo-metro-13000_Inside.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "tours": [
@@ -3528,12 +4067,14 @@
         "fuente": {
           "titulo": "Turismo de Buenos Aires: San Telmo",
           "url": "https://turismo.buenosaires.gob.ar/es/recorrido/san-telmo"
-        }
+        },
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Buenos Aires más una región",
-        "texto": "antes de sumar otro vuelo, compara qué puedes hacer con más noches en una sola base. Revisa qué equipaje permite cada tramo doméstico."
+        "texto": "antes de sumar otro vuelo, compara qué puedes hacer con más noches en una sola base. Revisa qué equipaje permite cada tramo doméstico.",
+        "foto": "portada.webp"
       },
       {
         "personaje": "Tenoch",
@@ -3542,7 +4083,8 @@
         "fuente": {
           "titulo": "Parques Nacionales de Argentina: cómo llegar a Iguazú",
           "url": "https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/horarios-como-llegar"
-        }
+        },
+        "foto": "galeria-6.webp"
       }
     ],
     "galeria": [
@@ -3585,6 +4127,16 @@
         "ancho": 960,
         "alto": 686,
         "archivo": "galeria-5.webp"
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Cataratas del Iguazú, lado argentino",
+        "titulo": "Cataratas del Iguazú",
+        "autor": "Mel 23",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACataratas_del_Iguaz%C3%BA.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 716
       }
     ],
     "tours": [
@@ -3656,12 +4208,14 @@
       {
         "personaje": "Chente",
         "titulo": "Comida bahiana en Salvador",
-        "texto": "si visitas el Pelourinho, reserva tiempo para probar acarajé en el barrio o elegir una comida más larga en otra parte de la ciudad."
+        "texto": "si visitas el Pelourinho, reserva tiempo para probar acarajé en el barrio o elegir una comida más larga en otra parte de la ciudad.",
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Una región con menos vuelos",
-        "texto": "compara quedarte en Río y sus alrededores con sumar Foz o Salvador. Asegúrate de contar el viaje entre el aeropuerto y el hospedaje."
+        "texto": "compara quedarte en Río y sus alrededores con sumar Foz o Salvador. Asegúrate de contar el viaje entre el aeropuerto y el hospedaje.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Tenoch",
@@ -3670,7 +4224,8 @@
         "fuente": {
           "titulo": "Visit Brasil: Foz do Iguaçu",
           "url": "https://visitbrasil.com/location/foz-do-iguacu-pt"
-        }
+        },
+        "foto": "galeria-6.webp"
       }
     ],
     "galeria": [
@@ -3703,6 +4258,26 @@
         "ancho": 600,
         "alto": 900,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Bahía de Botafogo y Pan de Azúcar vistos desde lo alto en Río de Janeiro",
+        "titulo": "Rio-panorama-Botafogo-Sugarloaf.jpg",
+        "autor": "Acediscovery",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Rio-panorama-Botafogo-Sugarloaf.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0/",
+        "ancho": 960,
+        "alto": 720
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Pasarela de las cataratas del Iguazú, lado brasileño",
+        "titulo": "Passarela sobre as Cataratas do Iguaçu, Paraná",
+        "autor": "Maffessoni",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APassarela_sobre_as_Cataratas_do_Igua%C3%A7u%2C_Paran%C3%A1.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 500,
+        "alto": 667
       }
     ],
     "tours": [
@@ -3774,12 +4349,14 @@
       {
         "personaje": "Chente",
         "titulo": "Una parada para comer en Testaccio",
-        "texto": "explora un mercado o una trattoria del barrio en un día en el que no tengas dos visitas con horario fijo."
+        "texto": "explora un mercado o una trattoria del barrio en un día en el que no tengas dos visitas con horario fijo.",
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Entradas por separado o combinadas",
-        "texto": "lee qué circuito ofrece cada boleto del Coliseo y el Foro. Completa el día a pie por las plazas si prefieres limitar el número de entradas."
+        "texto": "lee qué circuito ofrece cada boleto del Coliseo y el Foro. Completa el día a pie por las plazas si prefieres limitar el número de entradas.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Tenoch",
@@ -3788,7 +4365,8 @@
         "fuente": {
           "titulo": "Turismo Roma: paseo por la Vía Apia",
           "url": "https://www.turismoroma.it/it/itinerari/la-appia-antica"
-        }
+        },
+        "foto": "galeria-6.webp"
       }
     ],
     "galeria": [
@@ -3831,6 +4409,16 @@
         "ancho": 960,
         "alto": 640,
         "archivo": "galeria-5.webp"
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Vía Apia Antica, Roma",
+        "titulo": "Via Appia Antica a Roma.jpg",
+        "autor": "Gidipa",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AVia_Appia_Antica_a_Roma.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "ancho": 250,
+        "alto": 333
       }
     ],
     "tours": [
@@ -3902,12 +4490,14 @@
       {
         "personaje": "Chente",
         "titulo": "Un almuerzo en Pearl",
-        "texto": "dedica una tarde al distrito y camina junto al río antes de regresar al tramo central del River Walk."
+        "texto": "dedica una tarde al distrito y camina junto al río antes de regresar al tramo central del River Walk.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Caminar o tomar un barco",
-        "texto": "recorre gratis el paseo peatonal y compara el precio de un paseo guiado si prefieres escuchar la historia de la zona."
+        "texto": "recorre gratis el paseo peatonal y compara el precio de un paseo guiado si prefieres escuchar la historia de la zona.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Tenoch",
@@ -3916,7 +4506,8 @@
         "fuente": {
           "titulo": "Visit San Antonio: misiones históricas",
           "url": "https://www.visitsanantonio.com/things-to-do/san-antonio-missions/"
-        }
+        },
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -3939,6 +4530,26 @@
         "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
         "ancho": 600,
         "alto": 900
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Distrito Pearl, San Antonio",
+        "titulo": "Gustavs Geysers Pearl Brewery San Antonio 2021",
+        "autor": "Larry D. Moore",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AGustavs_Geysers_Pearl_Brewery_San_Antonio_2021.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0",
+        "ancho": 500,
+        "alto": 750
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Paseo en barco por el River Walk, San Antonio",
+        "titulo": "RiverWalk",
+        "autor": "Henry Camacho",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ARiverWalk.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -4010,12 +4621,14 @@
       {
         "personaje": "Chente",
         "titulo": "Comida en Kensington Market",
-        "texto": "compara los puestos y pequeños restaurantes del barrio y sigue a Chinatown si quieres recorrer dos zonas a pie."
+        "texto": "compara los puestos y pequeños restaurantes del barrio y sigue a Chinatown si quieres recorrer dos zonas a pie.",
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Escoge un mirador",
-        "texto": "puedes reservar una entrada para subir a la CN Tower o dedicar el gasto al ferry y fotografiar la ciudad desde las islas."
+        "texto": "puedes reservar una entrada para subir a la CN Tower o dedicar el gasto al ferry y fotografiar la ciudad desde las islas.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Tenoch",
@@ -4024,7 +4637,8 @@
         "fuente": {
           "titulo": "Destination Ontario: Toronto Islands",
           "url": "https://www.destinationontario.com/en-ca/attractions/toronto-islands"
-        }
+        },
+        "foto": "portada.webp"
       }
     ],
     "galeria": [
@@ -4057,6 +4671,16 @@
         "titulo": "Niagara Falls, Canada.jpg",
         "ancho": 960,
         "alto": 720
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Torre CN, Toronto",
+        "titulo": "CN Tower - Toronto",
+        "autor": "Ryan Hodnett",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACN_Tower_-_Toronto.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 219,
+        "alto": 900
       }
     ],
     "tours": [
@@ -4128,12 +4752,14 @@
       {
         "personaje": "Chente",
         "titulo": "Una tarde en Granville Island",
-        "texto": "si tu ruta pasa por Vancouver, combina el mercado con un paseo por False Creek. Es una parada cómoda si el grupo quiere elegir comidas diferentes."
+        "texto": "si tu ruta pasa por Vancouver, combina el mercado con un paseo por False Creek. Es una parada cómoda si el grupo quiere elegir comidas diferentes.",
+        "foto": "galeria-4.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Compara bases en las Rocosas",
-        "texto": "suma hospedaje, vehículo o transporte y estacionamiento antes de elegir Banff o Lake Louise. Decide con qué excursiones quieres llenar cada día."
+        "texto": "suma hospedaje, vehículo o transporte y estacionamiento antes de elegir Banff o Lake Louise. Decide con qué excursiones quieres llenar cada día.",
+        "foto": "portada.webp"
       },
       {
         "personaje": "Tenoch",
@@ -4142,7 +4768,8 @@
         "fuente": {
           "titulo": "Parks Canada: acceso a Lake Louise y Moraine Lake",
           "url": "https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/louise"
-        }
+        },
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -4250,17 +4877,20 @@
         "fuente": {
           "titulo": "Escape to Mexico: Tijuana",
           "url": "https://escapetomexico.com/es/tijuana-es/"
-        }
+        },
+        "foto": "galeria-6.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Entradas del CECUT",
-        "texto": "consulta qué exposición, función o espacio te interesa. Agrúpalo con una parada cerca del mercado para evitar otro traslado."
+        "texto": "consulta qué exposición, función o espacio te interesa. Agrúpalo con una parada cerca del mercado para evitar otro traslado.",
+        "foto": "galeria-7.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Costa al final de la tarde",
-        "texto": "combina el paseo por Playas de Tijuana con una parada para observar el Pacífico. Deja margen para volver desde la costa si cenas en el centro."
+        "texto": "combina el paseo por Playas de Tijuana con una parada para observar el Pacífico. Deja margen para volver desde la costa si cenas en el centro.",
+        "foto": "galeria-8.webp"
       }
     ],
     "galeria": [
@@ -4293,6 +4923,36 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-5.webp"
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Mercado Hidalgo, Tijuana",
+        "titulo": "Interior Mercado Hidalgo",
+        "autor": "Edmacsos",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AInterior_Mercado_Hidalgo.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 500,
+        "alto": 667
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Centro Cultural Tijuana",
+        "titulo": "CECUT Tijuana",
+        "autor": "Agomga14",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACECUT_Tijuana.jpg",
+        "licencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "ancho": 960,
+        "alto": 720
+      },
+      {
+        "archivo": "galeria-8.webp",
+        "lugar": "Paseo de Playas de Tijuana",
+        "titulo": "Playas de Tijuana",
+        "autor": "Cbjorquez",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APlayas_de_Tijuana.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "ancho": 960,
+        "alto": 768
       }
     ],
     "tours": [
@@ -4364,7 +5024,8 @@
       {
         "personaje": "Chente",
         "titulo": "Comida en Bucerías",
-        "texto": "organiza una salida para pasear por el pueblo y comer frente al mar, y deja el regreso abierto si vas por tu cuenta."
+        "texto": "organiza una salida para pasear por el pueblo y comer frente al mar, y deja el regreso abierto si vas por tu cuenta.",
+        "foto": "galeria-3.webp"
       },
       {
         "personaje": "Diana",
@@ -4373,12 +5034,14 @@
         "fuente": {
           "titulo": "Turismo de Bahía de Banderas: Playa Nuevo Nayarit",
           "url": "https://turismo.bahiadebanderas.gob.mx/playas/playa-nuevo-nayarit/"
-        }
+        },
+        "foto": "portada.webp"
       },
       {
         "personaje": "Tenoch",
         "titulo": "Paseo desde la marina",
-        "texto": "para una salida por Bahía de Banderas, confirma el punto de embarque, cuánto dura la navegación y qué paradas están previstas."
+        "texto": "para una salida por Bahía de Banderas, confirma el punto de embarque, cuánto dura la navegación y qué paradas están previstas.",
+        "foto": "galeria-6.webp"
       }
     ],
     "galeria": [
@@ -4419,6 +5082,16 @@
         "autor": "Christian Frausto Bernal",
         "fuente": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Islas_Marietas_%289372569469%29.jpg",
         "licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "ancho": 960,
+        "alto": 720
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "Faro de la marina de Nuevo Vallarta",
+        "titulo": "Faro de la Marina de Nvo Vallarta (1)",
+        "autor": "Ferfive",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Faro_de_la_Marina_de_Nvo_Vallarta_(1).jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0",
         "ancho": 960,
         "alto": 720
       }
@@ -4492,12 +5165,14 @@
       {
         "personaje": "Chente",
         "titulo": "Una tarde en El Anclote",
-        "texto": "combina un paseo por la costa del pueblo con una comida de mar y deja la excursión en barco para una mañana aparte."
+        "texto": "combina un paseo por la costa del pueblo con una comida de mar y deja la excursión en barco para una mañana aparte.",
+        "foto": "galeria-6.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Compara el recorrido ofrecido",
-        "texto": "algunas salidas a Marietas se centran en navegación o snorkel. Antes de pagar, confirma si una visita a Playa del Amor está incluida y autorizada."
+        "texto": "algunas salidas a Marietas se centran en navegación o snorkel. Antes de pagar, confirma si una visita a Playa del Amor está incluida y autorizada.",
+        "foto": "galeria-7.webp"
       },
       {
         "personaje": "Tenoch",
@@ -4506,7 +5181,8 @@
         "fuente": {
           "titulo": "CONANP: Parque Nacional Islas Marietas",
           "url": "https://www.gob.mx/conanp/documentos/parque-nacional-islas-marietas?state=published"
-        }
+        },
+        "foto": "galeria-7.webp"
       }
     ],
     "galeria": [
@@ -4539,6 +5215,26 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-5.webp"
+      },
+      {
+        "archivo": "galeria-6.webp",
+        "lugar": "El Anclote, Punta Mita",
+        "titulo": "Anclote, Punta de Mita - panoramio",
+        "autor": "Lynx Burgos",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AAnclote%2C_Punta_de_Mita_-_panoramio.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 1120,
+        "alto": 840
+      },
+      {
+        "archivo": "galeria-7.webp",
+        "lugar": "Playa del Amor, Parque Nacional Islas Marietas",
+        "titulo": "Parque Nacional Islas Marietas (9374952820)",
+        "autor": "Christian Frausto Bernal from Tepic, Nayarit, MEXICO",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AParque_Nacional_Islas_Marietas_%289374952820%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "tours": [
@@ -4610,12 +5306,14 @@
       {
         "personaje": "Chente",
         "titulo": "Café y paseo por el puerto",
-        "texto": "después del malecón, busca un café lechero y deja tiempo para recorrer Los Portales o cenar cerca del Zócalo."
+        "texto": "después del malecón, busca un café lechero y deja tiempo para recorrer Los Portales o cenar cerca del Zócalo.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Diana",
         "titulo": "Un día por el centro",
-        "texto": "agrupa los portales, el malecón y una comida en el mercado Hidalgo. Deja el traslado a Boca del Río para otra jornada."
+        "texto": "agrupa los portales, el malecón y una comida en el mercado Hidalgo. Deja el traslado a Boca del Río para otra jornada.",
+        "foto": "galeria-5.webp"
       },
       {
         "personaje": "Tenoch",
@@ -4624,7 +5322,8 @@
         "fuente": {
           "titulo": "INAH: Fuerte de San Juan de Ulúa",
           "url": "https://lugares.inah.gob.mx/es/node/4903"
-        }
+        },
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -4667,6 +5366,16 @@
         "ancho": 960,
         "alto": 576,
         "archivo": "galeria-4.webp"
+      },
+      {
+        "archivo": "galeria-5.webp",
+        "lugar": "Gran Café de la Parroquia, Veracruz",
+        "titulo": "Gran café de la Parroquia 06",
+        "autor": "WendyAvilesR",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Gran_caf%C3%A9_de_la_Parroquia_06.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 500,
+        "alto": 667
       }
     ],
     "tours": [
@@ -4738,7 +5447,8 @@
       {
         "personaje": "Chente",
         "titulo": "Una comida en el pueblo",
-        "texto": "después de la zona arqueológica, compara dónde comer en el centro según lo que planees hacer por la tarde."
+        "texto": "después de la zona arqueológica, compara dónde comer en el centro según lo que planees hacer por la tarde.",
+        "foto": "galeria-8.webp"
       },
       {
         "personaje": "Diana",
@@ -4747,7 +5457,8 @@
         "fuente": {
           "titulo": "INAH: visita a Tulum",
           "url": "https://lugares.inah.gob.mx/es/node/5786"
-        }
+        },
+        "foto": "galeria-2.webp"
       },
       {
         "personaje": "Tenoch",
@@ -4756,7 +5467,8 @@
         "fuente": {
           "titulo": "CONANP: Arrecifes de Sian Ka’an",
           "url": "https://simec.conanp.gob.mx/informacion/ficha/84?reg=9"
-        }
+        },
+        "foto": "galeria-5.webp"
       }
     ],
     "galeria": [
@@ -4809,6 +5521,16 @@
         "ancho": 1120,
         "alto": 840,
         "archivo": "galeria-7.webp"
+      },
+      {
+        "archivo": "galeria-8.webp",
+        "lugar": "Plaza del centro de Tulum",
+        "titulo": "Tulum Central Plaza (8424833828)",
+        "autor": "Greg Willis from Denver, CO, usa",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Tulum_Central_Plaza_(8424833828).jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 707
       }
     ],
     "tours": [
@@ -4887,7 +5609,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Aprovecha una pausa en Getsemaní para probar jugos, fritos o preparaciones de la costa antes de pasar al recinto histórico."
+        "texto": "Aprovecha una pausa en Getsemaní para probar jugos, fritos o preparaciones de la costa antes de pasar al recinto histórico.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "San Felipe antes del calor",
+        "texto": "Consulta la entrada del castillo antes de combinarlo con Getsemaní. Deja las plazas y las murallas para un recorrido a pie.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Una jornada en el Rosario",
+        "texto": "Pregunta desde qué muelle sale la lancha y cuánto tiempo tendrás en la isla antes de contratar el paseo.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -4920,6 +5655,16 @@
         "ancho": 960,
         "alto": 717,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Plaza de la Trinidad, Getsemaní, Cartagena",
+        "titulo": "Plaza Trinidad, Getsemani Street Scene, Cartagena, Colombia (24503272541)",
+        "autor": "Joe Ross from Lansing, Michigan",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APlaza_Trinidad%2C_Getsemani_Street_Scene%2C_Cartagena%2C_Colombia_%2824503272541%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 636
       }
     ],
     "itinerario": [
@@ -4999,7 +5744,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Deja una noche independiente para una milonga, una obra o una parrilla según el interés del grupo."
+        "texto": "Deja una noche independiente para una milonga, una obra o una parrilla según el interés del grupo.",
+        "foto": "galeria-4.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "San Telmo a pie",
+        "texto": "Marca el mercado y las calles que quieras recorrer para concentrar el gasto en una sola visita con entrada.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Navegar por el delta",
+        "texto": "En Tigre, confirma si el recorrido continúa por canales secundarios y cuánto tiempo queda para pasear junto al río.",
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -5042,6 +5800,16 @@
         "ancho": 960,
         "alto": 717,
         "archivo": "galeria-3.webp"
+      },
+      {
+        "archivo": "galeria-4.webp",
+        "lugar": "Milonga en Buenos Aires",
+        "titulo": "Milonga, Buenos Aires",
+        "autor": "Ilan Costica",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMilonga%2C_Buenos_Aires.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "itinerario": [
@@ -5121,7 +5889,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Una pausa de té o dulces puede funcionar como transición entre las calles históricas y una tarde tranquila."
+        "texto": "Una pausa de té o dulces puede funcionar como transición entre las calles históricas y una tarde tranquila.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Templos en una misma jornada",
+        "texto": "Organiza Kinkaku-ji y Ryōan-ji por cercanía y consulta por separado el acceso a cada recinto.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Arashiyama a pie",
+        "texto": "Deja tiempo para salir del bambusal y caminar hacia el río, donde el paseo permite ajustar la distancia al ritmo del grupo.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -5154,6 +5935,16 @@
         "ancho": 960,
         "alto": 636,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Té matcha y dulce japonés en Kioto",
+        "titulo": "Matcha with wagashi by rhosoi in Kyoto",
+        "autor": "rhosoi",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Matcha_with_wagashi_by_rhosoi_in_Kyoto.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "itinerario": [
@@ -5233,7 +6024,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Reserva una comida de pescado cerca del puerto y deja una parte de la tarde para recorrer la orilla sin horario fijo."
+        "texto": "Reserva una comida de pescado cerca del puerto y deja una parte de la tarde para recorrer la orilla sin horario fijo.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Costa de Ixtapa en bicicleta",
+        "texto": "Compara el alquiler por hora con el del día y revisa dónde devolver la bicicleta antes de sumar otra parada.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Playas de Isla Ixtapa",
+        "texto": "Pregunta dónde desembarcas y elige la playa según prefieras nadar, caminar o quedarte cerca del muelle.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -5345,7 +6149,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Cierra el día del distrito de museos con una comida texana o una visita breve al centro en vez de cruzar otra vez hacia Houston Bay Area."
+        "texto": "Cierra el día del distrito de museos con una comida texana o una visita breve al centro en vez de cruzar otra vez hacia Houston Bay Area.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Entradas al Space Center",
+        "texto": "Revisa qué recorridos se reservan por separado y aparta tiempo para el traslado antes de comprar.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Senderos de Buffalo Bayou",
+        "texto": "Elige un puente de ida y otro de vuelta para ajustar la caminata y busca los miradores hacia el centro.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -5378,6 +6195,16 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Centro de Houston, Texas",
+        "titulo": "Downtown Houston",
+        "autor": "[1]",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ADowntown_Houston.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "itinerario": [
@@ -5457,7 +6284,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Busca una comida en el centro y elige una plaza para regresar por la noche, cuando el casco histórico tiene otro ambiente."
+        "texto": "Busca una comida en el centro y elige una plaza para regresar por la noche, cuando el casco histórico tiene otro ambiente.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "El acueducto por tu cuenta",
+        "texto": "Escoge un mirador y reúne el paseo con el barrio de La Cruz antes de decidir si te conviene un traslado guiado.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Una mañana en Bernal",
+        "texto": "Deja tiempo para ver la peña desde el pueblo y pregunta por el acceso al sendero si te interesa subir.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -5569,7 +6409,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Dale tiempo a una comida de mole o a un recorrido de cacao; puedes organizar esa pausa en el mismo día que caminas por los mercados."
+        "texto": "Dale tiempo a una comida de mole o a un recorrido de cacao; puedes organizar esa pausa en el mismo día que caminas por los mercados.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Santo Domingo y el centro",
+        "texto": "Reúne Santo Domingo con un mercado a pie. Consulta el horario del museo si quieres incluirlo en esa misma jornada.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "La explanada de Monte Albán",
+        "texto": "Deja margen para caminar entre los edificios y detenerte en los miradores del valle. Lleva agua para el recorrido.",
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -5602,6 +6455,16 @@
         "ancho": 960,
         "alto": 643,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Mole negro de Oaxaca",
+        "titulo": "Mole negro de Oaxaca con arroz",
+        "autor": "ProtoplasmaKid",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMole_negro_de_Oaxaca_con_arroz.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "itinerario": [
@@ -5681,7 +6544,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Reserva una tarde para comer fuera de los parques. Lake Eola permite caminar juntos sin que todo el grupo tenga que comprar otra entrada."
+        "texto": "Reserva una tarde para comer fuera de los parques. Lake Eola permite caminar juntos sin que todo el grupo tenga que comprar otra entrada.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Un parque por jornada",
+        "texto": "Antes de comprar, compara la entrada de un solo parque con los pases que permiten cambiar de recinto.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Una tarde en Winter Park",
+        "texto": "Combina un paseo por el centro con tiempo junto al agua y elige una sola actividad adicional si vas con calma.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -5793,7 +6669,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Elige un mercado o una comida de Chinatown como punto de encuentro si algunos quieren seguir hacia North Beach."
+        "texto": "Elige un mercado o una comida de Chinatown como punto de encuentro si algunos quieren seguir hacia North Beach.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Reserva para Alcatraz",
+        "texto": "Consulta el horario de salida, el muelle y la duración total de la visita antes de agregar otro recorrido.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Golden Gate desde el Presidio",
+        "texto": "Elige el mirador según el viento y el tiempo que quieras caminar. El puente se aprecia desde varios puntos del Presidio.",
+        "foto": "portada.webp"
       }
     ],
     "galeria": [
@@ -5826,6 +6715,16 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Avenida Grant, Chinatown de San Francisco",
+        "titulo": "Chinatown San Francisco (Grant Avenue)",
+        "autor": "Supercarwaar",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AChinatown_San_Francisco_%28Grant_Avenue%29.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 638
       }
     ],
     "itinerario": [
@@ -5905,7 +6804,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Devuelve el ritmo a la tarde con una cena en Little Italy o un paseo por la bahía después de Balboa Park."
+        "texto": "Devuelve el ritmo a la tarde con una cena en Little Italy o un paseo por la bahía después de Balboa Park.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Organiza Balboa Park por zonas",
+        "texto": "Marca los museos que te interesan y combina uno con los jardines y patios que puedas visitar a pie.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "La costa de La Jolla",
+        "texto": "Recorre los miradores a pie y deja espacio a la fauna de la costa. Consulta las indicaciones locales antes de acercarte a la orilla.",
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -5938,6 +6850,16 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Little Italy, San Diego",
+        "titulo": "Little Italy, San Diego",
+        "autor": "Visitor7",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALittle_Italy%2C_San_Diego.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "itinerario": [
@@ -6017,7 +6939,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Cuando visites un mercado, detente en pocos puestos y reserva otra noche para probar el barrio iluminado alrededor del canal."
+        "texto": "Cuando visites un mercado, detente en pocos puestos y reserva otra noche para probar el barrio iluminado alrededor del canal.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "El parque y el castillo",
+        "texto": "Separa la caminata por el parque de la entrada al castillo al decidir cuánto tiempo y presupuesto dedicarle.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Dōtonbori junto al canal",
+        "texto": "Camina por el canal y usa los puentes para ver el barrio desde ambas orillas. Deja tiempo para las calles de Namba.",
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -6129,7 +7064,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Busca una terraza o un patio para cenar después de caminar entre talleres y plazas. La experiencia cambia si dejas el plan sin horarios consecutivos."
+        "texto": "Busca una terraza o un patio para cenar después de caminar entre talleres y plazas. La experiencia cambia si dejas el plan sin horarios consecutivos.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Una visita a La Aurora",
+        "texto": "Elige los talleres o galerías que te interesen y consulta sus horarios antes de organizar el traslado desde el jardín.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Atotonilco desde San Miguel",
+        "texto": "Aparta una mañana para el santuario y pregunta qué espacios pueden visitarse cuando haya celebraciones.",
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -6251,7 +7199,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Una tarde de barrio en Barranco o un mercado de Cusco permiten explorar sabores distintos sin organizar una excursión larga."
+        "texto": "Una tarde de barrio en Barranco o un mercado de Cusco permiten explorar sabores distintos sin organizar una excursión larga.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Lima histórica en un solo bloque",
+        "texto": "Agrupa la catedral con las plazas cercanas y reserva otro bloque para el tramo de la costa si prefieres evitar traslados seguidos.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Terrazas del Valle Sagrado",
+        "texto": "Combina Moray con una parada cercana y confirma qué accesos cubre tu boleto antes de salir.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -6284,6 +7245,16 @@
         "ancho": 960,
         "alto": 640,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Barrio de Barranco, Lima",
+        "titulo": "Lima, Peru - Streets of Barranco",
+        "autor": "Donairesunovi",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALima%2C_Peru_-_Streets_of_Barranco.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "itinerario": [
@@ -6363,7 +7334,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Cena después de recorrer Plaza de España si quieres terminar la jornada cerca de las calles históricas."
+        "texto": "Cena después de recorrer Plaza de España si quieres terminar la jornada cerca de las calles históricas.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "La Zona Colonial a pie",
+        "texto": "Traza una ruta corta entre plazas y museos y deja el presupuesto de transporte para las paradas fuera del centro histórico.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Las lagunas de Los Tres Ojos",
+        "texto": "Cuenta las escaleras y el tiempo entre miradores antes de combinar el parque con una visita en otra zona.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -6396,6 +7380,16 @@
         "ancho": 960,
         "alto": 640,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Plaza de España, Santo Domingo",
+        "titulo": "Plaza de Espana Santo Domingo",
+        "autor": "Nveron",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APlaza_de_Espana_Santo_Domingo.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 500,
+        "alto": 669
       }
     ],
     "itinerario": [
@@ -6475,7 +7469,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Pregunta por mercados o cocina local en el centro histórico antes de escoger dónde cenar. Este plan se puede combinar con un paseo junto a la bahía."
+        "texto": "Pregunta por mercados o cocina local en el centro histórico antes de escoger dónde cenar. Este plan se puede combinar con un paseo junto a la bahía.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Qué incluye la entrada a Miraflores",
+        "texto": "Separa la entrada del transporte y revisa en qué horario te conviene visitar las esclusas.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Gamboa y el paisaje del canal",
+        "texto": "Elige una salida con tiempo para observar el bosque y revisa el punto de reunión antes de reservar.",
+        "foto": "galeria-3.webp"
       }
     ],
     "galeria": [
@@ -6597,7 +7604,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Elige un mercado o una calle de panaderías cerca de donde termines la visita. Así la comida forma parte de la ruta en lugar de obligarte a volver sobre tus pasos."
+        "texto": "Elige un mercado o una calle de panaderías cerca de donde termines la visita. Así la comida forma parte de la ruta en lugar de obligarte a volver sobre tus pasos.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Un museo con horario",
+        "texto": "Escoge Louvre u Orsay según lo que quieras ver y deja el resto del bloque para caminar a tu ritmo.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Caminar junto al Sena",
+        "texto": "Cruza hacia la Île de la Cité y elige un tramo de la ribera para seguir a pie, con la opción de acortar por el siguiente puente.",
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -6630,6 +7650,16 @@
         "ancho": 960,
         "alto": 640,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Marché des Enfants Rouges, París",
+        "titulo": "Marché des Enfants-Rouges, Paris May 2016",
+        "autor": "besopha",
+        "fuente": "https://commons.wikimedia.org/wiki/File:March%C3%A9_des_Enfants-Rouges%2C_Paris_May_2016.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "itinerario": [
@@ -6709,7 +7739,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Reserva una comida en el centro o en Metepec según dónde acabe tu ruta. Los dos funcionan mejor cuando evitas cruzar de vuelta sólo para comer."
+        "texto": "Reserva una comida en el centro o en Metepec según dónde acabe tu ruta. Los dos funcionan mejor cuando evitas cruzar de vuelta sólo para comer.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Cosmovitral en el centro",
+        "texto": "Agrupa el Cosmovitral con los Portales y consulta el acceso antes de reservar tiempo para un traslado a Metepec.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "El paisaje del Nevado",
+        "texto": "Consulta el estado del acceso y elige el sendero según la altura, el clima y el tiempo disponible.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -6821,7 +7864,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Combina un barrio de restaurantes con una subida a un cerro en vez de agrupar dos miradores."
+        "texto": "Combina un barrio de restaurantes con una subida a un cerro en vez de agrupar dos miradores.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Centro histórico en una mañana",
+        "texto": "Agrupa La Moneda con las plazas del centro y deja el transporte para el siguiente barrio.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Una jornada en el Cajón del Maipo",
+        "texto": "Compara los tiempos de carretera y paseo antes de elegir una salida que cubra el paisaje que quieres conocer.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -6933,7 +7989,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Deja un bloque para comida frente al agua y ajusta la ruta a los establecimientos que operen durante tu estancia."
+        "texto": "Deja un bloque para comida frente al agua y ajusta la ruta a los establecimientos que operen durante tu estancia.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "La Quebrada con horario",
+        "texto": "Consulta el horario de los clavados y calcula el tiempo para llegar desde tu alojamiento antes de sumar otra parada.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Una tarde en Puerto Marqués",
+        "texto": "Deja tiempo para caminar junto a la bahía y comprueba las condiciones del mar antes de entrar al agua.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -7045,7 +8114,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Haz espacio para cocina emiliana o una visita a un productor en una franja aparte; puede dar contraste a toda la parte de automovilismo."
+        "texto": "Haz espacio para cocina emiliana o una visita a un productor en una franja aparte; puede dar contraste a toda la parte de automovilismo.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Entradas del Museo Ferrari",
+        "texto": "Compara el tiempo y el costo de visitar Maranello y Módena por separado antes de añadir el segundo museo.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Una visita al productor",
+        "texto": "Pregunta si la visita incluye la zona de barricas y la explicación del envejecimiento antes de reservar una degustación.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -7157,7 +8239,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Dedica un paseo a la cocina de la ciudad que visites. Pekín y Shanghái ofrecen ambientes urbanos distintos aunque sólo recorras un par de barrios."
+        "texto": "Dedica un paseo a la cocina de la ciudad que visites. Pekín y Shanghái ofrecen ambientes urbanos distintos aunque sólo recorras un par de barrios.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Organiza el Pekín imperial",
+        "texto": "Revisa de antemano el acceso a la Ciudad Prohibida y deja otro bloque para las visitas que quedan fuera del centro.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Caminar por la Gran Muralla",
+        "texto": "Escoge el tramo según el tiempo de traslado, las pendientes y la distancia que quiera recorrer el grupo.",
+        "foto": "portada.webp"
       }
     ],
     "galeria": [
@@ -7190,6 +8285,16 @@
         "titulo": "The Bund at night.jpg",
         "ancho": 960,
         "alto": 627
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Puesto de comida en Pekín",
+        "titulo": "Beijing Street Food",
+        "autor": "A_Peach",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABeijing_Street_Food.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0",
+        "ancho": 960,
+        "alto": 721
       }
     ],
     "itinerario": [
@@ -7269,7 +8374,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Compara una comida en Puerto Juárez con comer dentro del hotel, especialmente si aprovechas la misma salida a El Meco."
+        "texto": "Compara una comida en Puerto Juárez con comer dentro del hotel, especialmente si aprovechas la misma salida a El Meco.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "El Meco y Puerto Juárez",
+        "texto": "Reúne la zona arqueológica y Puerto Juárez en un mismo traslado si quieres dedicar el resto del día a la playa.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Cruzar a Isla Mujeres",
+        "texto": "Elige el horario de vuelta antes de viajar y calcula cuánto tiempo quieres dedicar a caminar por la isla.",
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -7302,6 +8420,16 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Puerto Juárez, Cancún",
+        "titulo": "Puerto Juarez",
+        "autor": "P199",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APuerto_Juarez.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "itinerario": [
@@ -7381,7 +8509,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Deja tiempo al Quadrilatero y compara especialidades en varios puestos antes de decidir dónde comer."
+        "texto": "Deja tiempo al Quadrilatero y compara especialidades en varios puestos antes de decidir dónde comer.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Archiginnasio y alrededores",
+        "texto": "Agrupa el Archiginnasio con calles cercanas y consulta qué salas se visitan con entrada.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Subir a San Luca",
+        "texto": "Elige entre caminar bajo los pórticos o subir en transporte según cuánto quieras recorrer y dónde quieras terminar.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -7414,6 +8555,16 @@
         "ancho": 960,
         "alto": 720,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Mercado del Quadrilatero, Bolonia",
+        "titulo": "Quadrilatero, Bologna, Italy - panoramio",
+        "autor": "karel291",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AQuadrilatero%2C_Bologna%2C_Italy_-_panoramio.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/3.0",
+        "ancho": 960,
+        "alto": 541
       }
     ],
     "itinerario": [
@@ -7493,7 +8644,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Reserva un momento para conocer talleres de Oltrarno o hacer sobremesa en una plaza después de cruzar el Arno."
+        "texto": "Reserva un momento para conocer talleres de Oltrarno o hacer sobremesa en una plaza después de cruzar el Arno.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Tiempo para los Uffizi",
+        "texto": "Elige de antemano las salas que más te interesan y deja el paseo del Arno para después de la visita.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Vista desde Piazzale Michelangelo",
+        "texto": "Cuenta la subida desde el Arno y deja tiempo para ver cómo cambia la luz sobre el centro histórico.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -7526,6 +8690,16 @@
         "ancho": 640,
         "alto": 480,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Oltrarno, Florencia, desde Santo Spirito",
+        "titulo": "ITA Firenze Basilica di Santo Spirito",
+        "autor": "Grueslayer",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AITA_Firenze_Basilica_di_Santo_Spirito.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "itinerario": [
@@ -7605,7 +8779,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Una comida cerca de las plazas altas puede funcionar como pausa entre la orilla y la catedral."
+        "texto": "Una comida cerca de las plazas altas puede funcionar como pausa entre la orilla y la catedral.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Distrito internacional en un bloque",
+        "texto": "Consulta el acceso al Palacio de las Naciones antes de hacer el traslado y reserva tiempo para recorrer el sector a pie.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "El lago y el Jet d’Eau",
+        "texto": "Escoge la orilla según la distancia que quieras caminar y las vistas que te interese fotografiar.",
+        "foto": "portada.webp"
       }
     ],
     "galeria": [
@@ -7717,7 +8904,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Después de la Acrópolis, elige una comida en Plaka o Monastiraki antes de añadir otro recinto histórico."
+        "texto": "Después de la Acrópolis, elige una comida en Plaka o Monastiraki antes de añadir otro recinto histórico.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Una visita a la Acrópolis",
+        "texto": "Elige el horario de entrada y agrupa las paradas del centro para evitar traslados entre recintos cercanos.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Delfos con tiempo",
+        "texto": "Separa el tiempo de carretera del de la visita y calcula la caminata por el recinto arqueológico.",
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -7750,6 +8950,16 @@
         "ancho": 960,
         "alto": 540,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Terrazas de restaurantes en Plaka, Atenas",
+        "titulo": "Plaka Restaurants",
+        "autor": "User:Jpatokal",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APlaka_Restaurants.JPG",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 638
       }
     ],
     "itinerario": [
@@ -7829,7 +9039,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Incluye paseos de barrio o paradas para comer junto a la ruta, en vez de sumar sólo atracciones con horario."
+        "texto": "Incluye paseos de barrio o paradas para comer junto a la ruta, en vez de sumar sólo atracciones con horario.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Bahía de San Francisco por zonas",
+        "texto": "Agrupa miradores del Golden Gate en lugar de sumar traslados entre extremos de la ciudad.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Paradas a lo largo de Big Sur",
+        "texto": "Escoge los miradores según el tramo que esté accesible y deja tiempo para detenerte en más de uno.",
+        "foto": "portada.webp"
       }
     ],
     "galeria": [
@@ -7862,6 +9085,16 @@
         "titulo": "Balboa Park, San Diego.jpg",
         "ancho": 607,
         "alto": 1080
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Little Italy, San Diego",
+        "titulo": "Little Italy, San Diego",
+        "autor": "Visitor7",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALittle_Italy%2C_San_Diego.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+        "ancho": 960,
+        "alto": 640
       }
     ],
     "itinerario": [
@@ -7940,7 +9173,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Conserva una tarde en el pueblo para una comida tranquila o una caminata cerca de la laguna."
+        "texto": "Conserva una tarde en el pueblo para una comida tranquila o una caminata cerca de la laguna.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Navegación por el lago Argentino",
+        "texto": "Compara qué brazos del lago cubre cada recorrido y si incluye el traslado al puerto.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Pasarelas del Perito Moreno",
+        "texto": "Elige el circuito según la distancia que quieras caminar y deja tiempo para observar el frente del glaciar.",
+        "foto": "portada.webp"
       }
     ],
     "galeria": [
@@ -8052,7 +9298,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Dedica tiempo a recorrer los puestos de Pike Place antes de reservar otro plan; es un paseo que se presta a comer por etapas."
+        "texto": "Dedica tiempo a recorrer los puestos de Pike Place antes de reservar otro plan; es un paseo que se presta a comer por etapas.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "El mirador del Seattle Center",
+        "texto": "Consulta cuánto tiempo puedes quedarte y decide si subir al Space Needle o dedicar la jornada a recorrer los alrededores.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Ver Puget Sound desde el ferry",
+        "texto": "Escoge una salida con luz suficiente para ver el agua y las montañas. Revisa también el horario de regreso.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -8164,7 +9423,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Haz una pausa para comer cerca del muelle de Manly o junto a Bondi, según la etapa del día."
+        "texto": "Haz una pausa para comer cerca del muelle de Manly o junto a Bondi, según la etapa del día.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Ferry a Manly",
+        "texto": "Compara los horarios de ida y vuelta y deja la comida para después de cruzar, si el grupo quiere pasear por Manly.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Caminar desde Bondi",
+        "texto": "Elige cuánto avanzar por la costa y ten a mano un punto de regreso si cambia el tiempo.",
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -8276,7 +9548,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "En el centro, alterna plazas con una parada para comer y evita dejar todos los museos para el mismo bloque."
+        "texto": "En el centro, alterna plazas con una parada para comer y evita dejar todos los museos para el mismo bloque.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Consulta la agenda del Centro de las Artes",
+        "texto": "Revisa qué exposiciones coinciden con tu visita antes de decidir cuánto tiempo pasar en el recinto.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Tamul desde la Huasteca",
+        "texto": "Confirma el punto de salida, el estado del acceso y qué tramo se hace a pie o en embarcación.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -8309,6 +9594,16 @@
         "ancho": 960,
         "alto": 600,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Patio del Edificio Central de la UASLP, San Luis Potosí",
+        "titulo": "Patio del Edificio Central de la USLP",
+        "autor": "ProtoplasmaKid",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3APatio_del_Edificio_Central_de_la_USLP.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "itinerario": [
@@ -8388,7 +9683,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Deja una comida para conocer ingredientes y panaderías en vez de recorrer la ciudad sólo entre museos."
+        "texto": "Deja una comida para conocer ingredientes y panaderías en vez de recorrer la ciudad sólo entre museos.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Museo del Oro y La Candelaria",
+        "texto": "Agrupa el museo con una caminata por el barrio y deja otra franja para subir a Monserrate.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Monserrate con margen",
+        "texto": "Elige el modo de subir según el horario y el tiempo que quieras pasar en el cerro.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -8510,7 +9818,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Deja parte de la tarde para conocer la plaza o comer frente a la laguna desde un acceso permitido."
+        "texto": "Deja parte de la tarde para conocer la plaza o comer frente a la laguna desde un acceso permitido.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Fuerte y plaza en una sola vuelta",
+        "texto": "Consulta el acceso al fuerte y deja el paseo por el centro para la misma tarde.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Remar por la laguna",
+        "texto": "Pregunta en qué zona se hará el recorrido y elige un horario con condiciones adecuadas para remar.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -8622,7 +9943,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Escoge dónde comer en South Congress o cerca de tu recinto de música, de modo que puedas caminar entre ambos planes."
+        "texto": "Escoge dónde comer en South Congress o cerca de tu recinto de música, de modo que puedas caminar entre ambos planes.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Capitolio y centro",
+        "texto": "Consulta el acceso al Capitolio y reúne el paseo por el centro antes de moverte a South Congress.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Senderos junto a Lady Bird Lake",
+        "texto": "Escoge un tramo del sendero ribereño y un puente para cerrar la vuelta según el tiempo disponible.",
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -8734,7 +10068,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Una comida en Ponce City Market funciona con un tramo de BeltLine sin necesidad de cruzar la ciudad para cenar."
+        "texto": "Una comida en Ponce City Market funciona con un tramo de BeltLine sin necesidad de cruzar la ciudad para cenar.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Historia en Sweet Auburn",
+        "texto": "Agrupa la iglesia Ebenezer con los espacios históricos del barrio y revisa qué recintos podrás visitar.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Ponce City Market y BeltLine",
+        "texto": "Usa el mercado como referencia para iniciar la caminata y elige cuánto avanzar por el corredor.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -8846,7 +10193,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Dedica un rato a los cafés de Hamamönü, donde el plan puede continuar aunque hayas terminado antes la visita histórica."
+        "texto": "Dedica un rato a los cafés de Hamamönü, donde el plan puede continuar aunque hayas terminado antes la visita histórica.",
+        "foto": "galeria-2.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Cuánto tiempo dedicar a Anıtkabir",
+        "texto": "Consulta el acceso y planea el traslado antes de combinar el mausoleo con otra parada.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Subir a la ciudadela",
+        "texto": "Elige un acceso para caminar entre sus calles y deja un margen para los miradores.",
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -8958,7 +10318,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Alterna una comida en el Packing District con cenas cerca del hotel si el grupo regresa a distinta hora del parque."
+        "texto": "Alterna una comida en el Packing District con cenas cerca del hotel si el grupo regresa a distinta hora del parque.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Elige la entrada del parque",
+        "texto": "Decide qué parque quieres visitar antes de comparar entradas y traslados para el grupo.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Camina por Downtown Disney",
+        "texto": "Reserva un rato para recorrer las áreas peatonales y elegir una parada que encaje en el resto de tu jornada.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -9080,7 +10453,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Una tarde de café y museos junto a la costanera permite conocer la historia local sin sostener otra jornada larga de frío o viento."
+        "texto": "Una tarde de café y museos junto a la costanera permite conocer la historia local sin sostener otra jornada larga de frío o viento.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Antes de navegar el Beagle",
+        "texto": "Pregunta qué recorrido hace la embarcación y compara la duración con el tiempo disponible en la ciudad.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Senderos de Tierra del Fuego",
+        "texto": "Elige un sendero acorde al tiempo y al viento y confirma cómo regresarás desde el parque.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -9113,6 +10499,16 @@
         "ancho": 960,
         "alto": 638,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Avenida Maipú, Ushuaia",
+        "titulo": "Av. Maipu, Ushuaia",
+        "autor": "Raf24~commonswiki",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Av._Maipu%2C_Ushuaia.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0",
+        "ancho": 960,
+        "alto": 720
       }
     ],
     "itinerario": [
@@ -9192,7 +10588,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Reserva tiempo para un mercado o una casa de té cerca del casco antiguo, aparte del tramo de gran escala en Pudong."
+        "texto": "Reserva tiempo para un mercado o una casa de té cerca del casco antiguo, aparte del tramo de gran escala en Pudong.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Una visita al jardín Yuyuan",
+        "texto": "Consulta la entrada y agrupa la visita con las calles del casco antiguo.",
+        "foto": "galeria-1.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Pudong junto al Huangpu",
+        "texto": "Planea un paseo con vistas del perfil de Lujiazui y elige si quieres sumar un mirador en altura.",
+        "foto": "galeria-2.webp"
       }
     ],
     "galeria": [
@@ -9225,6 +10634,16 @@
         "ancho": 960,
         "alto": 540,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Casa de té Huxinting, casco antiguo de Shanghái",
+        "titulo": "Huxinting Teahouse at the Yu Garden pond, Old City, Shanghai",
+        "autor": "Peter K Burian",
+        "fuente": "https://commons.wikimedia.org/wiki/File:Huxinting_Teahouse_at_the_Yu_Garden_pond%2C_Old_City%2C_Shanghai.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 960,
+        "alto": 630
       }
     ],
     "itinerario": [
@@ -9304,7 +10723,20 @@
       {
         "personaje": "Chente",
         "titulo": "Una pausa para conocer el ambiente local",
-        "texto": "Deja uno de los mercados de Toronto como pausa urbana antes del día de cataratas. Una comida cerca del lago organiza bien una tarde corta."
+        "texto": "Deja uno de los mercados de Toronto como pausa urbana antes del día de cataratas. Una comida cerca del lago organiza bien una tarde corta.",
+        "foto": "galeria-3.webp"
+      },
+      {
+        "personaje": "Diana",
+        "titulo": "Organiza la salida a Niágara",
+        "texto": "Compara el transporte con el tiempo real de visita y decide de antemano qué paradas quieres hacer.",
+        "foto": "portada.webp"
+      },
+      {
+        "personaje": "Tenoch",
+        "titulo": "Las islas frente a Toronto",
+        "texto": "Elige el desembarco según la caminata que quieras hacer y consulta el horario de la última salida hacia la ciudad.",
+        "foto": "galeria-1.webp"
       }
     ],
     "galeria": [
@@ -9337,6 +10769,16 @@
         "ancho": 500,
         "alto": 666,
         "archivo": "galeria-2.webp"
+      },
+      {
+        "archivo": "galeria-3.webp",
+        "lugar": "Kensington Market, Toronto",
+        "titulo": "Kensington Market .jpg",
+        "autor": "Jhussin",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AKensington_Market_.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+        "ancho": 945,
+        "alto": 900
       }
     ],
     "itinerario": [

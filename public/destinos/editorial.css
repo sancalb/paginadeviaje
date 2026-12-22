@@ -90,6 +90,10 @@
 .destination-editorial .tours-grid { list-style: none; padding: 0; margin: 22px 0 0; align-items: stretch; }
 .destination-editorial .tour-carta { display: flex; flex-direction: column; align-items: start; gap: .5rem; }
 .destination-editorial .tour-carta > p { margin: 0; }
+.destination-editorial .plan-media { width: 100%; margin: .8rem 0; }
+.destination-editorial .plan-media a[data-recommendation-photo] { display: block; }
+.destination-editorial .plan-media img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 14px; }
+.destination-editorial .plan-media figcaption { display: grid; gap: .2rem; margin-top: .4rem; overflow-wrap: anywhere; }
 .destination-editorial .tour-media { width: 100%; margin: 0 0 .55rem; }
 .destination-editorial .tour-media figcaption { display: grid; gap: .2rem; overflow-wrap: anywhere; }
 .destination-editorial .tour-cover { display: block; height: auto; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 14px; margin-bottom: .4rem; }

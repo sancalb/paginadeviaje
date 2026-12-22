@@ -87,13 +87,21 @@ if (gallery.length && typeof dialog?.showModal === "function") {
     count.textContent = `${position + 1} de ${gallery.length}`;
   }
 
-  gallery.forEach((link, index) => link.addEventListener("click", event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    opener = link;
-    show(index);
-    dialog.showModal();
-  }));
+  function openPhoto(link, index) {
+    link.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      opener = link;
+      show(index);
+      dialog.showModal();
+    });
+  }
+
+  gallery.forEach(openPhoto);
+  document.querySelectorAll("[data-recommendation-photo]").forEach(link => {
+    const index = gallery.findIndex(photo => photo.href === link.href);
+    if (index !== -1) openPhoto(link, index);
+  });
   dialog.querySelector("[data-lightbox-close]").addEventListener("click", () => dialog.close());
   dialog.querySelector("[data-lightbox-prev]").addEventListener("click", () => show(position - 1));
   dialog.querySelector("[data-lightbox-next]").addEventListener("click", () => show(position + 1));

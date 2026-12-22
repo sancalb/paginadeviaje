@@ -20,15 +20,21 @@ const personajes = new Map([
   ["Tenoch", "tenoch"],
 ]);
 
-function planesDePersonajes(recomendaciones) {
-  return recomendaciones.map(({ personaje, titulo, texto, fuente }) => {
+function planesDePersonajes(recomendaciones, galeria, path) {
+  return recomendaciones.map(({ personaje, titulo, texto, fuente, foto: archivoFoto }) => {
     const imagen = personajes.get(personaje);
     if (!imagen || !titulo || !texto) throw new Error(`Recomendación inválida: ${personaje}`);
+    const foto = galeria.find(imagen => imagen.archivo === archivoFoto);
+    if (!foto) throw new Error(`Foto de recomendación inválida: ${path} ${titulo}`);
     return `        <section class="plan-personaje">
           <div class="personaje">
             <img src="/public/assets/characters/${imagen}-cutout.webp" alt="" loading="lazy" decoding="async">
             <div><p class="nota">Con ${esc(personaje)}</p><h3>${esc(titulo)}</h3></div>
           </div>
+          <figure class="plan-media">
+            <a href="${path}imagenes/${foto.archivo}" data-recommendation-photo aria-label="Ampliar foto de ${esc(foto.lugar)}"><img src="${path}imagenes/${foto.archivo}" alt="${esc(foto.lugar)}" width="${foto.ancho}" height="${foto.alto}" loading="lazy" decoding="async"></a>
+            ${pieDeFoto(foto)}
+          </figure>
           <p>${esc(texto)}</p>${fuente ? `\n          <p class="nota"><a href="${enlace(fuente.url)}">${esc(fuente.titulo)}</a></p>` : ""}
         </section>`;
   }).join("\n");
@@ -63,7 +69,7 @@ async function galeriaDeDestino(galeria, carpeta, path) {
   return `    <section class="editorial-width editorial-band" id="galeria" aria-labelledby="galeria-titulo">
       <div class="section-heading editorial-heading"><h2 id="galeria-titulo">Galería</h2></div>
       <div class="galeria-grid">
-${figuras.join("\n")}
+${figuras.filter((_, index) => !galeria[index].soloRecomendacion).join("\n")}
       </div>
     </section>`;
 }
@@ -140,7 +146,7 @@ for (const guia of guias) {
     guia, guias, home, esc, sucursales,
     galeria: await galeriaDeDestino(galeria, folder, path),
     tours: toursDeDestino(tours, nombre, path, galeria),
-    personajes: planesDePersonajes(recomendaciones),
+    personajes: planesDePersonajes(recomendaciones, galeria, path),
   });
   await writeFile(new URL("index.html", folder), editorial);
 }
