@@ -60,3 +60,14 @@ details>summary{cursor:pointer;list-style:none}details>summary::-webkit-details-
 #extras .option-grid article h4{font-size:1rem}#extras .option-grid article a{font-weight:800}
 @media(max-width:850px){.trip-leg{padding-inline:11px}.trip-flight>header{padding-inline:11px}.leg-meta,.leg-hour{font-size:.73rem}}
 @media(max-width:610px){.service-heading{align-items:start;flex-direction:column;gap:10px;margin-bottom:12px}.trip-leg,.trip-flight>header{padding-inline:14px}.stay-grid{grid-template-columns:1fr}.service-note{display:block}.service-note strong{display:block}}
+.trip-photo{margin:0;min-width:0}
+.trip-photo img{display:block;width:100%;height:auto;border-radius:8px}
+.trip-photo figcaption{display:grid;gap:2px;padding-top:6px;font-size:.74rem;line-height:1.35}
+.trip-photo figcaption span{color:var(--muted);overflow-wrap:anywhere}
+.trip-photo figcaption a{text-underline-offset:2px}
+.stay-card .trip-photo{margin:0 20px 15px}
+.stay-card .trip-photo img{aspect-ratio:16/9;object-fit:cover;object-position:center 35%}
+.stay-card .trip-photo figcaption span{color:#e3d7de}
+.day-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 16px 16px}
+.day-photos img{aspect-ratio:4/3;object-fit:cover}
+@media(max-width:430px){.day-photos{grid-template-columns:1fr;padding-inline:12px}}
