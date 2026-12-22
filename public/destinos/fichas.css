@@ -1,21 +1,102 @@
-.guia-cabecera { position: relative; }
-.guia-cabecera a:last-child { font-size: .9rem; font-weight: 800; }
-.guia { width: min(92%, 1060px); margin: 2rem auto 4rem; }
-.guia a:focus-visible { outline: 3px solid var(--orange-deep); outline-offset: 4px; }
-.guia-volver { display: inline-block; margin-bottom: 1rem; font-weight: 750; }
-.guia-portada { padding: clamp(1.5rem, 5vw, 3.5rem); background: var(--navy); color: var(--white); border-radius: 1.5rem; }
-.guia-portada h1 { margin: .2em 0; font-size: clamp(2.4rem, 8vw, 5.5rem); line-height: 1; letter-spacing: -.06em; }
-.guia-portada p { max-width: 57ch; margin: .65rem 0 0; }
-.guia-alcance { color: var(--yellow); font-size: .9rem; font-weight: 750; }
-.guia-lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); padding: 0; gap: .75rem; list-style: none; }
-.guia-lista a { display: block; height: 100%; border: 1px solid var(--line); border-radius: 1rem; padding: 1rem; background: var(--white); font-weight: 800; }
-.guia-lista a:hover, .guia-volver:hover { text-decoration: underline; }
-.guia-lista small { display: block; color: var(--muted); font-weight: 500; }
-.guia figure { margin: 1rem 0; }
-.guia figure img { width: 100%; max-height: 32rem; object-fit: cover; border-radius: 1rem; }
-.guia figcaption { margin: .35rem 0; color: var(--muted); font-size: .82rem; }
-.guia figcaption a { text-decoration: underline; }
-.guia-seccion { padding: clamp(1rem, 3vw, 2rem); margin-top: .75rem; background: var(--white); border: 1px solid var(--line); border-radius: 1rem; }
-.guia-seccion h2 { margin: 0 0 .65rem; letter-spacing: -.025em; }
-.guia-seccion ul { margin: 0; padding-inline-start: 1.25em; }
-.guia-seccion li + li { margin-top: .45rem; }
+:root {
+  color-scheme: light;
+  --papel: #f7f5ef;
+  --tinta: #162929;
+  --secundario: #52615d;
+  --borde: #dedfd5;
+  color: var(--tinta);
+  background: var(--papel);
+  font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: .18em; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #ad4b16; outline-offset: 3px; }
+.guia { width: min(100% - 32px, 960px); margin-inline: auto; }
+main.guia { padding-bottom: 3rem; }
+.bar { border-bottom: 1px solid var(--borde); }
+.bar-inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 12px; }
+.brand { font-size: 1.45rem; font-weight: 850; letter-spacing: -.08em; text-decoration: none; }
+.brand span { color: #90451e; }
+.contacto { font-size: .9rem; font-weight: 650; }
+.guia-portada {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: 215px;
+  margin-top: 24px;
+  padding: clamp(20px, 5vw, 48px);
+  padding-right: max(22%, 24px);
+  overflow: hidden;
+  border-radius: 22px;
+  color: #fff8ed;
+  background: linear-gradient(120deg, #103331 15%, #18534b 78%, #236258);
+}
+.guia-portada h1 { margin: .12em 0; font: 600 clamp(2.35rem, 7vw, 5.5rem)/1 Georgia, serif; letter-spacing: -.06em; overflow-wrap: break-word; }
+.guia-portada p { max-width: 48ch; margin: .5rem 0 0; }
+.guia-alcance { color: #f8d5a4; font-size: .86rem; }
+.explorador {
+  position: absolute;
+  z-index: -1;
+  right: clamp(8px, 3vw, 28px);
+  bottom: -6px;
+  width: 24%;
+  height: 94%;
+  object-fit: contain;
+  object-position: bottom right;
+}
+.secciones { display: flex; flex-wrap: wrap; gap: 9px; margin: 14px 0; }
+.secciones a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 7px 13px;
+  border: 1px solid var(--borde);
+  border-radius: 22px;
+  font-size: .9rem;
+  text-decoration: none;
+}
+.secciones a:hover, .guia-lista a:hover { background: #eae8dc; text-decoration: underline; }
+.ficha, .guia-lista a { border: 1px solid var(--borde); border-radius: 16px; background: #fffefa; }
+.ficha { overflow: hidden; }
+.foto { margin: 0; }
+.foto-portada {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: end;
+  min-height: clamp(245px, 39vw, 355px);
+  color: white;
+  background: #17473f;
+}
+.foto-portada img { position: absolute; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.foto-portada::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, #092d26 3%, #092d26a8 62%, #092d260d 100%); }
+.foto-portada div { max-width: 44rem; padding: clamp(18px, 4vw, 34px); }
+.foto-portada h2 { margin: 0; font: 650 clamp(1.8rem, 5vw, 3rem)/1.15 Georgia, serif; }
+.foto-portada p { margin: .5rem 0 0; }
+.nota { color: var(--secundario); font-size: .84rem; }
+figcaption { border-bottom: 1px solid var(--borde); padding: 10px clamp(16px, 4vw, 27px); }
+.guia-contenido { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; padding: clamp(16px, 4vw, 27px); }
+.personaje { display: flex; align-items: center; gap: 12px; }
+.personaje img { width: 64px; height: 70px; object-fit: contain; }
+.personaje p, .personaje h3 { margin: 0; }
+.personaje h3 { font: 650 1.4rem/1.2 Georgia, serif; }
+.guia-seccion ul { list-style: none; margin: .4rem 0 0; padding: 0; }
+.guia-seccion li { padding: .65rem 0; border-bottom: 1px solid var(--borde); }
+.guia-seccion li:last-child { border-bottom: 0; }
+.guia-seccion li p { margin: 0; }
+.guia-seccion h4 { margin: 0 0 .15rem; }
+.consejos li:has(details) { border: 0; padding: .25rem 0; }
+.consejos details { border: 1px solid var(--borde); border-radius: 9px; background: #f6f7ef; }
+.consejos summary { padding: 10px 12px; min-height: 44px; cursor: pointer; font-weight: 650; }
+.consejos details p { padding: 0 12px 12px; }
+.guia-lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); padding: 0; gap: 12px; list-style: none; }
+.guia-lista a { display: block; height: 100%; padding: .85rem 1rem; font-weight: 750; text-decoration: none; }
+.guia-lista small { display: block; color: var(--secundario); font-weight: 400; }
+@media (max-width: 620px) {
+  .guia-contenido { grid-template-columns: 1fr; }
+  .guia-portada { margin-top: 16px; min-height: 160px; padding-right: 27%; }
+  .explorador { right: 4px; width: 25%; }
+}
